@@ -1,0 +1,42 @@
+/* Vorgabe-Website: Akzentfarbe wie in der App (Augusta-Grün) statt des Standard-Blaus. */
+:root {
+  --color-primary: #006747;
+  --color-primary-hover: #00553a;
+  --color-primary-soft: #e3efe7;
+  --focus-ring: 0 0 0 3px rgb(0 103 71 / 0.35);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-primary: #4caf80;
+    --color-primary-hover: #6cc79a;
+    --color-primary-soft: #173324;
+    --color-on-primary: #0c1712;
+    --focus-ring: 0 0 0 3px rgb(76 175 128 / 0.4);
+  }
+}
+
+/* Lange deutsche Wörter („Datenschutzerklärung“) auf dem Handy trennen statt abschneiden */
+h1 { hyphens: auto; overflow-wrap: break-word; }
+
+/* Rechtstexte: schmale Lesespalte */
+.prose { max-width: 65ch; }
+.prose h2 { font-size: var(--text-lg); margin-top: var(--space-10); margin-bottom: var(--space-3); }
+.prose h2:first-child { margin-top: 0; }
+.prose p + p, .prose p + ul, .prose ul + p { margin-top: var(--space-3); }
+.prose ul { margin: 0; padding-left: var(--space-5); max-width: 65ch; }
+.prose li + li { margin-top: var(--space-2); }
+.prose address { font-style: normal; }
+
+/* Häufige Fragen */
+.faq { display: grid; gap: var(--space-4); max-width: 65ch; }
+.faq .card__title { font-size: var(--text-base); }
+
+/* Fußzeile mit den Rechtsseiten */
+.footer { border-top: 1px solid var(--color-border); padding-block: var(--space-8); font-size: var(--text-sm); }
+.footer .container { display: flex; flex-wrap: wrap; gap: var(--space-6); align-items: center; }
+.footer__links { display: flex; gap: var(--space-6); margin-left: auto; }
+.footer__links a { color: var(--color-text-muted); }
+.footer__links a[aria-current="page"] { color: var(--color-text); }
+@media (max-width: 639px) {
+  .footer__links { margin-left: 0; }
+}
