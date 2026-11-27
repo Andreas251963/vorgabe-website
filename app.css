@@ -40,3 +40,24 @@ h1 { hyphens: auto; overflow-wrap: break-word; }
 @media (max-width: 639px) {
   .footer__links { margin-left: 0; }
 }
+
+/* So funktioniert's: Schritte untereinander, Bild abwechselnd links und rechts */
+.steps { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-10); max-width: 760px; }
+.step { display: grid; gap: var(--space-5); align-items: center; }
+.step__shot {
+  width: 100%; max-width: 240px; height: auto; justify-self: center;
+  border: 1px solid var(--color-border); border-radius: var(--radius-lg);
+}
+.step__text { max-width: 65ch; }
+.step__num {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 28px; height: 28px; border-radius: var(--radius-full);
+  background: var(--color-primary-soft); color: var(--color-primary);
+  font-size: var(--text-sm); font-weight: 600; margin-bottom: var(--space-2);
+}
+.step__title { font-size: var(--text-base); margin-bottom: var(--space-2); }
+@media (min-width: 640px) {
+  .step { grid-template-columns: 240px minmax(0, 1fr); gap: var(--space-10); }
+  .step:nth-child(even) .step__shot { order: 2; }
+  .step:nth-child(even) { grid-template-columns: minmax(0, 1fr) 240px; }
+}
