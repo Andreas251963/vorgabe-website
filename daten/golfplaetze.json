@@ -3476,6 +3476,480 @@
     "source": "golf-kirchheim.de: Spielvorgabe-Tabellen (Stand 2021) und Birdiebook-Bahnbilder (2024); Loch 14 Gelb ggf. veraltet; Positionen von Abschlag und Grün © OpenStreetMap-Mitwirkende"
   },
   {
+    "id": "marhoerdt_18",
+    "name": "Golfclub Marhördt",
+    "town": "Oberrot-Marhördt",
+    "latitude": 49.04299,
+    "longitude": 9.60816,
+    "holes": [
+      {
+        "number": 1,
+        "par": 4,
+        "strokeIndex": 7
+      },
+      {
+        "number": 2,
+        "par": 4,
+        "strokeIndex": 15
+      },
+      {
+        "number": 3,
+        "par": 5,
+        "strokeIndex": 3
+      },
+      {
+        "number": 4,
+        "par": 4,
+        "strokeIndex": 13
+      },
+      {
+        "number": 5,
+        "par": 3,
+        "strokeIndex": 9
+      },
+      {
+        "number": 6,
+        "par": 5,
+        "strokeIndex": 1
+      },
+      {
+        "number": 7,
+        "par": 3,
+        "strokeIndex": 17
+      },
+      {
+        "number": 8,
+        "par": 3,
+        "strokeIndex": 11
+      },
+      {
+        "number": 9,
+        "par": 4,
+        "strokeIndex": 5
+      },
+      {
+        "number": 10,
+        "par": 4,
+        "strokeIndex": 16
+      },
+      {
+        "number": 11,
+        "par": 4,
+        "strokeIndex": 14
+      },
+      {
+        "number": 12,
+        "par": 5,
+        "strokeIndex": 4
+      },
+      {
+        "number": 13,
+        "par": 4,
+        "strokeIndex": 8
+      },
+      {
+        "number": 14,
+        "par": 4,
+        "strokeIndex": 12
+      },
+      {
+        "number": 15,
+        "par": 5,
+        "strokeIndex": 2
+      },
+      {
+        "number": 16,
+        "par": 4,
+        "strokeIndex": 6
+      },
+      {
+        "number": 17,
+        "par": 4,
+        "strokeIndex": 18
+      },
+      {
+        "number": 18,
+        "par": 3,
+        "strokeIndex": 10
+      }
+    ],
+    "tees": [
+      {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 71.7,
+        "slope": 130,
+        "meters": [
+          336,
+          282,
+          441,
+          333,
+          201,
+          525,
+          140,
+          172,
+          329,
+          280,
+          285,
+          475,
+          361,
+          310,
+          511,
+          370,
+          280,
+          185
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 73.6,
+        "slope": 133,
+        "meters": [
+          294,
+          248,
+          333,
+          278,
+          183,
+          462,
+          123,
+          152,
+          289,
+          255,
+          256,
+          425,
+          305,
+          261,
+          455,
+          322,
+          250,
+          169
+        ],
+        "colorKey": "rot"
+      }
+    ],
+    "source": "golfclub-marhoerdt.de: Bahnbilder (Birdiebook) und Platzregeln mit CR/Slope (abgerufen 28.11.2026); Loch 15 Damen 455 m statt 154 m (Tippfehler im Bahnbild, aus Teilstrecken korrigiert)"
+  },
+  {
+    "id": "pfullingerhof_18",
+    "name": "Golfoase Pfullinger Hof",
+    "town": "Schwaigern-Stetten",
+    "latitude": 49.12707,
+    "longitude": 9.01857,
+    "holes": [
+      {
+        "number": 1,
+        "par": 4,
+        "strokeIndex": 9
+      },
+      {
+        "number": 2,
+        "par": 3,
+        "strokeIndex": 13
+      },
+      {
+        "number": 3,
+        "par": 4,
+        "strokeIndex": 11
+      },
+      {
+        "number": 4,
+        "par": 4,
+        "strokeIndex": 15
+      },
+      {
+        "number": 5,
+        "par": 4,
+        "strokeIndex": 17
+      },
+      {
+        "number": 6,
+        "par": 5,
+        "strokeIndex": 1
+      },
+      {
+        "number": 7,
+        "par": 4,
+        "strokeIndex": 7
+      },
+      {
+        "number": 8,
+        "par": 4,
+        "strokeIndex": 5
+      },
+      {
+        "number": 9,
+        "par": 5,
+        "strokeIndex": 3
+      },
+      {
+        "number": 10,
+        "par": 5,
+        "strokeIndex": 6
+      },
+      {
+        "number": 11,
+        "par": 5,
+        "strokeIndex": 2
+      },
+      {
+        "number": 12,
+        "par": 5,
+        "strokeIndex": 4
+      },
+      {
+        "number": 13,
+        "par": 4,
+        "strokeIndex": 10
+      },
+      {
+        "number": 14,
+        "par": 4,
+        "strokeIndex": 8
+      },
+      {
+        "number": 15,
+        "par": 3,
+        "strokeIndex": 14
+      },
+      {
+        "number": 16,
+        "par": 3,
+        "strokeIndex": 12
+      },
+      {
+        "number": 17,
+        "par": 3,
+        "strokeIndex": 18
+      },
+      {
+        "number": 18,
+        "par": 3,
+        "strokeIndex": 16
+      }
+    ],
+    "tees": [
+      {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 71.3,
+        "slope": 135,
+        "meters": [
+          248,
+          134,
+          329,
+          264,
+          241,
+          460,
+          254,
+          377,
+          486,
+          471,
+          531,
+          496,
+          345,
+          373,
+          165,
+          178,
+          113,
+          128
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 74.4,
+        "slope": 135,
+        "meters": [
+          232,
+          122,
+          293,
+          252,
+          209,
+          401,
+          197,
+          319,
+          470,
+          455,
+          502,
+          478,
+          301,
+          356,
+          146,
+          159,
+          103,
+          118
+        ],
+        "colorKey": "rot"
+      }
+    ],
+    "source": "golfoase.de: Scorekarte und Spielvorgaben 18-Loch-Platz (abgerufen 28.11.2026); Website nennt nur Herren/Damen, als Gelb/Rot eingetragen"
+  },
+  {
+    "id": "goeppingen_18",
+    "name": "Golfclub Göppingen",
+    "town": "Göppingen",
+    "latitude": 48.7071,
+    "longitude": 9.68865,
+    "holes": [
+      {
+        "number": 1,
+        "par": 4,
+        "strokeIndex": 15
+      },
+      {
+        "number": 2,
+        "par": 4,
+        "strokeIndex": 1
+      },
+      {
+        "number": 3,
+        "par": 4,
+        "strokeIndex": 7
+      },
+      {
+        "number": 4,
+        "par": 4,
+        "strokeIndex": 5
+      },
+      {
+        "number": 5,
+        "par": 5,
+        "strokeIndex": 3
+      },
+      {
+        "number": 6,
+        "par": 4,
+        "strokeIndex": 17
+      },
+      {
+        "number": 7,
+        "par": 4,
+        "strokeIndex": 11
+      },
+      {
+        "number": 8,
+        "par": 4,
+        "strokeIndex": 13
+      },
+      {
+        "number": 9,
+        "par": 3,
+        "strokeIndex": 9
+      },
+      {
+        "number": 10,
+        "par": 4,
+        "strokeIndex": 16
+      },
+      {
+        "number": 11,
+        "par": 4,
+        "strokeIndex": 2
+      },
+      {
+        "number": 12,
+        "par": 4,
+        "strokeIndex": 8
+      },
+      {
+        "number": 13,
+        "par": 4,
+        "strokeIndex": 6
+      },
+      {
+        "number": 14,
+        "par": 5,
+        "strokeIndex": 4
+      },
+      {
+        "number": 15,
+        "par": 4,
+        "strokeIndex": 18
+      },
+      {
+        "number": 16,
+        "par": 4,
+        "strokeIndex": 12
+      },
+      {
+        "number": 17,
+        "par": 4,
+        "strokeIndex": 14
+      },
+      {
+        "number": 18,
+        "par": 3,
+        "strokeIndex": 10
+      }
+    ],
+    "tees": [
+      {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 70.5,
+        "slope": 126,
+        "meters": [
+          233,
+          339,
+          367,
+          375,
+          499,
+          231,
+          290,
+          287,
+          137,
+          233,
+          339,
+          367,
+          375,
+          499,
+          231,
+          290,
+          287,
+          137
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 73.2,
+        "slope": 131,
+        "meters": [
+          221,
+          297,
+          340,
+          359,
+          462,
+          214,
+          268,
+          266,
+          123,
+          221,
+          297,
+          340,
+          359,
+          462,
+          214,
+          268,
+          266,
+          123
+        ],
+        "colorKey": "rot"
+      }
+    ],
+    "source": "golf-gp.de: Scorecard und Spielvorgaben (abgerufen 28.11.2026); 9 Löcher, zweimal gespielt; Website nennt nur Herren/Damen, als Gelb/Rot eingetragen"
+  },
+  {
     "id": "liebenstein:liebenstein_gelb+liebenstein_rot",
     "name": "",
     "town": "",
