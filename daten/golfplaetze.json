@@ -3485,92 +3485,228 @@
       {
         "number": 1,
         "par": 4,
-        "strokeIndex": 7
+        "strokeIndex": 7,
+        "green": {
+          "latitude": 49.043143,
+          "longitude": 9.610751
+        },
+        "tee": {
+          "latitude": 49.04101,
+          "longitude": 9.610876
+        }
       },
       {
         "number": 2,
         "par": 4,
-        "strokeIndex": 15
+        "strokeIndex": 15,
+        "green": {
+          "latitude": 49.045375,
+          "longitude": 9.608687
+        },
+        "tee": {
+          "latitude": 49.043491,
+          "longitude": 9.610473
+        }
       },
       {
         "number": 3,
         "par": 5,
-        "strokeIndex": 3
+        "strokeIndex": 3,
+        "green": {
+          "latitude": 49.046167,
+          "longitude": 9.60068
+        },
+        "tee": {
+          "latitude": 49.047032,
+          "longitude": 9.605406
+        }
       },
       {
         "number": 4,
         "par": 4,
-        "strokeIndex": 13
+        "strokeIndex": 13,
+        "green": {
+          "latitude": 49.045745,
+          "longitude": 9.596823
+        },
+        "tee": {
+          "latitude": 49.046416,
+          "longitude": 9.600262
+        }
       },
       {
         "number": 5,
         "par": 3,
-        "strokeIndex": 9
+        "strokeIndex": 9,
+        "green": {
+          "latitude": 49.044247,
+          "longitude": 9.597773
+        },
+        "tee": {
+          "latitude": 49.045604,
+          "longitude": 9.596544
+        }
       },
       {
         "number": 6,
         "par": 5,
-        "strokeIndex": 1
+        "strokeIndex": 1,
+        "green": {
+          "latitude": 49.046434,
+          "longitude": 9.604505
+        },
+        "tee": {
+          "latitude": 49.044667,
+          "longitude": 9.598084
+        }
       },
       {
         "number": 7,
         "par": 3,
-        "strokeIndex": 17
+        "strokeIndex": 17,
+        "green": {
+          "latitude": 49.04533,
+          "longitude": 9.6073
+        }
       },
       {
         "number": 8,
         "par": 3,
-        "strokeIndex": 11
+        "strokeIndex": 11,
+        "green": {
+          "latitude": 49.044454,
+          "longitude": 9.610215
+        }
       },
       {
         "number": 9,
         "par": 4,
-        "strokeIndex": 5
+        "strokeIndex": 5,
+        "green": {
+          "latitude": 49.041727,
+          "longitude": 9.611634
+        },
+        "tee": {
+          "latitude": 49.044136,
+          "longitude": 9.611066
+        }
       },
       {
         "number": 10,
         "par": 4,
-        "strokeIndex": 16
+        "strokeIndex": 16,
+        "green": {
+          "latitude": 49.043791,
+          "longitude": 9.612525
+        },
+        "tee": {
+          "latitude": 49.04197,
+          "longitude": 9.612093
+        }
       },
       {
         "number": 11,
         "par": 4,
-        "strokeIndex": 14
+        "strokeIndex": 14,
+        "green": {
+          "latitude": 49.041986,
+          "longitude": 9.614126
+        },
+        "tee": {
+          "latitude": 49.043987,
+          "longitude": 9.613751
+        }
       },
       {
         "number": 12,
         "par": 5,
-        "strokeIndex": 4
+        "strokeIndex": 4,
+        "green": {
+          "latitude": 49.040382,
+          "longitude": 9.619651
+        },
+        "tee": {
+          "latitude": 49.04252,
+          "longitude": 9.615296
+        }
       },
       {
         "number": 13,
         "par": 4,
-        "strokeIndex": 8
+        "strokeIndex": 8,
+        "green": {
+          "latitude": 49.040389,
+          "longitude": 9.614807
+        },
+        "tee": {
+          "latitude": 49.040024,
+          "longitude": 9.618697
+        }
       },
       {
         "number": 14,
         "par": 4,
-        "strokeIndex": 12
+        "strokeIndex": 12,
+        "green": {
+          "latitude": 49.039457,
+          "longitude": 9.619362
+        },
+        "tee": {
+          "latitude": 49.039897,
+          "longitude": 9.61587
+        }
       },
       {
         "number": 15,
         "par": 5,
-        "strokeIndex": 2
+        "strokeIndex": 2,
+        "green": {
+          "latitude": 49.040249,
+          "longitude": 9.613654
+        },
+        "tee": {
+          "latitude": 49.039025,
+          "longitude": 9.61948
+        }
       },
       {
         "number": 16,
         "par": 4,
-        "strokeIndex": 6
+        "strokeIndex": 6,
+        "green": {
+          "latitude": 49.040379,
+          "longitude": 9.618058
+        },
+        "tee": {
+          "latitude": 49.04104,
+          "longitude": 9.614212
+        }
       },
       {
         "number": 17,
         "par": 4,
-        "strokeIndex": 18
+        "strokeIndex": 18,
+        "green": {
+          "latitude": 49.041845,
+          "longitude": 9.616132
+        },
+        "tee": {
+          "latitude": 49.04027,
+          "longitude": 9.619002
+        }
       },
       {
         "number": 18,
         "par": 3,
-        "strokeIndex": 10
+        "strokeIndex": 10,
+        "green": {
+          "latitude": 49.04133,
+          "longitude": 9.613351
+        },
+        "tee": {
+          "latitude": 49.041907,
+          "longitude": 9.615175
+        }
       }
     ],
     "tees": [
@@ -3631,7 +3767,7 @@
         "colorKey": "rot"
       }
     ],
-    "source": "golfclub-marhoerdt.de: Bahnbilder (Birdiebook) und Platzregeln mit CR/Slope (abgerufen 28.11.2026); Loch 15 Damen 455 m statt 154 m (Tippfehler im Bahnbild, aus Teilstrecken korrigiert)"
+    "source": "golfclub-marhoerdt.de: Bahnbilder (Birdiebook) und Platzregeln mit CR/Slope (abgerufen 28.11.2026); Loch 15 Damen 455 m statt 154 m (Tippfehler im Bahnbild, aus Teilstrecken korrigiert); Positionen von Abschlag und Grün © OpenStreetMap-Mitwirkende (Abschlag Loch 7 und 8 weggelassen, passt nicht zur Scorekarte)"
   },
   {
     "id": "pfullingerhof_18",
