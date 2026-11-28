@@ -4086,6 +4086,1253 @@
     "source": "golf-gp.de: Scorecard und Spielvorgaben (abgerufen 28.11.2026); 9 Löcher, zweimal gespielt; Website nennt nur Herren/Damen, als Gelb/Rot eingetragen"
   },
   {
+    "id": "schwaebischhall_18",
+    "name": "Golfclub Schwäbisch Hall",
+    "town": "Schwäbisch Hall",
+    "latitude": 49.08478,
+    "longitude": 9.85189,
+    "holes": [
+      {
+        "number": 1,
+        "par": 4,
+        "strokeIndex": 13
+      },
+      {
+        "number": 2,
+        "par": 3,
+        "strokeIndex": 9
+      },
+      {
+        "number": 3,
+        "par": 5,
+        "strokeIndex": 17
+      },
+      {
+        "number": 4,
+        "par": 4,
+        "strokeIndex": 1
+      },
+      {
+        "number": 5,
+        "par": 4,
+        "strokeIndex": 15
+      },
+      {
+        "number": 6,
+        "par": 4,
+        "strokeIndex": 11
+      },
+      {
+        "number": 7,
+        "par": 3,
+        "strokeIndex": 5
+      },
+      {
+        "number": 8,
+        "par": 4,
+        "strokeIndex": 3
+      },
+      {
+        "number": 9,
+        "par": 5,
+        "strokeIndex": 7
+      },
+      {
+        "number": 10,
+        "par": 4,
+        "strokeIndex": 8
+      },
+      {
+        "number": 11,
+        "par": 3,
+        "strokeIndex": 18
+      },
+      {
+        "number": 12,
+        "par": 4,
+        "strokeIndex": 10
+      },
+      {
+        "number": 13,
+        "par": 4,
+        "strokeIndex": 2
+      },
+      {
+        "number": 14,
+        "par": 3,
+        "strokeIndex": 14
+      },
+      {
+        "number": 15,
+        "par": 4,
+        "strokeIndex": 4
+      },
+      {
+        "number": 16,
+        "par": 4,
+        "strokeIndex": 12
+      },
+      {
+        "number": 17,
+        "par": 5,
+        "strokeIndex": 16
+      },
+      {
+        "number": 18,
+        "par": 5,
+        "strokeIndex": 6
+      }
+    ],
+    "tees": [
+      {
+        "id": "weiss",
+        "name": "Weiß",
+        "gender": "herren",
+        "courseRating": 73.5,
+        "slope": 138,
+        "meters": [
+          321,
+          177,
+          479,
+          424,
+          336,
+          316,
+          214,
+          394,
+          464,
+          327,
+          136,
+          328,
+          381,
+          174,
+          400,
+          351,
+          452,
+          568
+        ],
+        "colorKey": "weiss"
+      },
+      {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 72.9,
+        "slope": 136,
+        "meters": [
+          312,
+          165,
+          467,
+          414,
+          326,
+          306,
+          205,
+          384,
+          452,
+          322,
+          136,
+          322,
+          372,
+          174,
+          393,
+          344,
+          447,
+          562
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "blau",
+        "name": "Blau",
+        "gender": "herren",
+        "courseRating": 69.7,
+        "slope": 126,
+        "meters": [
+          281,
+          155,
+          421,
+          377,
+          296,
+          276,
+          183,
+          342,
+          407,
+          288,
+          117,
+          290,
+          340,
+          155,
+          347,
+          326,
+          403,
+          506
+        ],
+        "colorKey": "blau",
+        "par": 69
+      },
+      {
+        "id": "blau-damen",
+        "name": "Blau",
+        "gender": "damen",
+        "courseRating": 75.5,
+        "slope": 136,
+        "meters": [
+          281,
+          155,
+          421,
+          377,
+          296,
+          276,
+          183,
+          342,
+          407,
+          288,
+          117,
+          290,
+          340,
+          155,
+          347,
+          326,
+          403,
+          506
+        ],
+        "colorKey": "blau",
+        "par": 73
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 74.7,
+        "slope": 135,
+        "meters": [
+          272,
+          143,
+          410,
+          365,
+          286,
+          266,
+          177,
+          334,
+          396,
+          282,
+          117,
+          284,
+          335,
+          155,
+          347,
+          309,
+          396,
+          499
+        ],
+        "colorKey": "rot"
+      }
+    ],
+    "source": "gc-sha.de: Scorekarte 2024 und Course-Handicap-Tabelle Stand 04.06.2026 (abgerufen 28.11.2026); Herren Blau Par 69, Damen Blau Par 73 (abweichendes Loch-Par nicht abgebildet)"
+  },
+  {
+    "id": "badueberkingen_18",
+    "name": "Golfer's Club Bad Überkingen",
+    "town": "Bad Überkingen",
+    "latitude": 48.6205,
+    "longitude": 9.78687,
+    "holes": [
+      {
+        "number": 1,
+        "par": 4,
+        "strokeIndex": 11
+      },
+      {
+        "number": 2,
+        "par": 4,
+        "strokeIndex": 7
+      },
+      {
+        "number": 3,
+        "par": 4,
+        "strokeIndex": 15
+      },
+      {
+        "number": 4,
+        "par": 4,
+        "strokeIndex": 3
+      },
+      {
+        "number": 5,
+        "par": 4,
+        "strokeIndex": 17
+      },
+      {
+        "number": 6,
+        "par": 5,
+        "strokeIndex": 5
+      },
+      {
+        "number": 7,
+        "par": 4,
+        "strokeIndex": 13
+      },
+      {
+        "number": 8,
+        "par": 3,
+        "strokeIndex": 9
+      },
+      {
+        "number": 9,
+        "par": 4,
+        "strokeIndex": 1
+      },
+      {
+        "number": 10,
+        "par": 4,
+        "strokeIndex": 12
+      },
+      {
+        "number": 11,
+        "par": 3,
+        "strokeIndex": 18
+      },
+      {
+        "number": 12,
+        "par": 3,
+        "strokeIndex": 10
+      },
+      {
+        "number": 13,
+        "par": 4,
+        "strokeIndex": 4
+      },
+      {
+        "number": 14,
+        "par": 4,
+        "strokeIndex": 16
+      },
+      {
+        "number": 15,
+        "par": 3,
+        "strokeIndex": 6
+      },
+      {
+        "number": 16,
+        "par": 5,
+        "strokeIndex": 2
+      },
+      {
+        "number": 17,
+        "par": 4,
+        "strokeIndex": 14
+      },
+      {
+        "number": 18,
+        "par": 5,
+        "strokeIndex": 8
+      }
+    ],
+    "tees": [
+      {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 72.6,
+        "slope": 136,
+        "meters": [
+          360,
+          364,
+          302,
+          342,
+          281,
+          457,
+          341,
+          152,
+          365,
+          381,
+          149,
+          184,
+          348,
+          348,
+          188,
+          522,
+          345,
+          510
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "blau",
+        "name": "Blau",
+        "gender": "herren",
+        "courseRating": 71.1,
+        "slope": 134,
+        "meters": [
+          323,
+          352,
+          282,
+          331,
+          266,
+          444,
+          328,
+          152,
+          352,
+          338,
+          140,
+          177,
+          329,
+          337,
+          178,
+          510,
+          335,
+          492
+        ],
+        "colorKey": "blau"
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "herren",
+        "courseRating": 69.1,
+        "slope": 127,
+        "meters": [
+          313,
+          321,
+          268,
+          319,
+          245,
+          419,
+          305,
+          135,
+          324,
+          315,
+          124,
+          155,
+          300,
+          318,
+          155,
+          469,
+          324,
+          452
+        ],
+        "colorKey": "rot",
+        "par": 70
+      },
+      {
+        "id": "blau-damen",
+        "name": "Blau",
+        "gender": "damen",
+        "courseRating": 77.3,
+        "slope": 136,
+        "meters": [
+          323,
+          352,
+          282,
+          331,
+          266,
+          444,
+          328,
+          152,
+          352,
+          338,
+          140,
+          177,
+          329,
+          337,
+          178,
+          510,
+          335,
+          492
+        ],
+        "colorKey": "blau"
+      },
+      {
+        "id": "rot-damen",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 74.6,
+        "slope": 132,
+        "meters": [
+          313,
+          321,
+          268,
+          319,
+          245,
+          419,
+          305,
+          135,
+          324,
+          315,
+          124,
+          155,
+          300,
+          318,
+          155,
+          469,
+          324,
+          452
+        ],
+        "colorKey": "rot"
+      },
+      {
+        "id": "orange",
+        "name": "Orange",
+        "gender": "damen",
+        "courseRating": 73.6,
+        "slope": 128,
+        "meters": [
+          292,
+          309,
+          258,
+          307,
+          235,
+          409,
+          298,
+          135,
+          312,
+          304,
+          117,
+          155,
+          300,
+          311,
+          155,
+          455,
+          316,
+          441
+        ],
+        "colorKey": "orange"
+      }
+    ],
+    "source": "gc-bad-ueberkingen.de: Bahnbilder und Spielvorgabentabellen 2024 (abgerufen 28.11.2026)"
+  },
+  {
+    "id": "hohenstaufen_18",
+    "name": "Golf-Club Hohenstaufen",
+    "town": "Donzdorf",
+    "latitude": 48.69504,
+    "longitude": 9.79275,
+    "holes": [
+      {
+        "number": 1,
+        "par": 5,
+        "strokeIndex": 3
+      },
+      {
+        "number": 2,
+        "par": 4,
+        "strokeIndex": 9
+      },
+      {
+        "number": 3,
+        "par": 4,
+        "strokeIndex": 11
+      },
+      {
+        "number": 4,
+        "par": 4,
+        "strokeIndex": 13
+      },
+      {
+        "number": 5,
+        "par": 4,
+        "strokeIndex": 15
+      },
+      {
+        "number": 6,
+        "par": 3,
+        "strokeIndex": 17
+      },
+      {
+        "number": 7,
+        "par": 4,
+        "strokeIndex": 7
+      },
+      {
+        "number": 8,
+        "par": 4,
+        "strokeIndex": 5
+      },
+      {
+        "number": 9,
+        "par": 5,
+        "strokeIndex": 1
+      },
+      {
+        "number": 10,
+        "par": 4,
+        "strokeIndex": 14
+      },
+      {
+        "number": 11,
+        "par": 4,
+        "strokeIndex": 4
+      },
+      {
+        "number": 12,
+        "par": 3,
+        "strokeIndex": 12
+      },
+      {
+        "number": 13,
+        "par": 5,
+        "strokeIndex": 10
+      },
+      {
+        "number": 14,
+        "par": 4,
+        "strokeIndex": 6
+      },
+      {
+        "number": 15,
+        "par": 3,
+        "strokeIndex": 16
+      },
+      {
+        "number": 16,
+        "par": 5,
+        "strokeIndex": 8
+      },
+      {
+        "number": 17,
+        "par": 3,
+        "strokeIndex": 18
+      },
+      {
+        "number": 18,
+        "par": 4,
+        "strokeIndex": 2
+      }
+    ],
+    "tees": [
+      {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 71.2,
+        "slope": 133,
+        "meters": [
+          462,
+          329,
+          228,
+          225,
+          341,
+          147,
+          394,
+          388,
+          544,
+          295,
+          406,
+          147,
+          453,
+          314,
+          162,
+          490,
+          142,
+          372
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 73.0,
+        "slope": 133,
+        "meters": [
+          404,
+          294,
+          198,
+          202,
+          274,
+          135,
+          352,
+          340,
+          486,
+          259,
+          373,
+          132,
+          411,
+          270,
+          118,
+          448,
+          120,
+          318
+        ],
+        "colorKey": "rot"
+      }
+    ],
+    "source": "gc-hohenstaufen.de: Scorekarte April 2026 und Course-Handicap-Tabelle 08/2025 (abgerufen 28.11.2026)"
+  },
+  {
+    "id": "sinsheim_18",
+    "name": "Golfclub Sinsheim Buchenauerhof",
+    "town": "Sinsheim",
+    "latitude": 49.20834,
+    "longitude": 8.82361,
+    "holes": [
+      {
+        "number": 1,
+        "par": 4,
+        "strokeIndex": 16,
+        "green": {
+          "latitude": 49.210786,
+          "longitude": 8.823436
+        },
+        "tee": {
+          "latitude": 49.21,
+          "longitude": 8.827164
+        }
+      },
+      {
+        "number": 2,
+        "par": 3,
+        "strokeIndex": 12,
+        "green": {
+          "latitude": 49.21021,
+          "longitude": 8.820919
+        },
+        "tee": {
+          "latitude": 49.211059,
+          "longitude": 8.822895
+        }
+      },
+      {
+        "number": 3,
+        "par": 4,
+        "strokeIndex": 6,
+        "green": {
+          "latitude": 49.206246,
+          "longitude": 8.819342
+        },
+        "tee": {
+          "latitude": 49.208935,
+          "longitude": 8.819245
+        }
+      },
+      {
+        "number": 4,
+        "par": 4,
+        "strokeIndex": 4,
+        "green": {
+          "latitude": 49.208052,
+          "longitude": 8.825084
+        },
+        "tee": {
+          "latitude": 49.207308,
+          "longitude": 8.820485
+        }
+      },
+      {
+        "number": 5,
+        "par": 5,
+        "strokeIndex": 2,
+        "green": {
+          "latitude": 49.205035,
+          "longitude": 8.827924
+        },
+        "tee": {
+          "latitude": 49.208199,
+          "longitude": 8.826839
+        }
+      },
+      {
+        "number": 6,
+        "par": 3,
+        "strokeIndex": 18,
+        "green": {
+          "latitude": 49.204528,
+          "longitude": 8.831677
+        },
+        "tee": {
+          "latitude": 49.205274,
+          "longitude": 8.830436
+        }
+      },
+      {
+        "number": 7,
+        "par": 4,
+        "strokeIndex": 14,
+        "green": {
+          "latitude": 49.207209,
+          "longitude": 8.83062
+        },
+        "tee": {
+          "latitude": 49.204721,
+          "longitude": 8.832229
+        }
+      },
+      {
+        "number": 8,
+        "par": 4,
+        "strokeIndex": 10,
+        "green": {
+          "latitude": 49.204972,
+          "longitude": 8.829721
+        },
+        "tee": {
+          "latitude": 49.207042,
+          "longitude": 8.830037
+        }
+      },
+      {
+        "number": 9,
+        "par": 4,
+        "strokeIndex": 8,
+        "green": {
+          "latitude": 49.208116,
+          "longitude": 8.825974
+        },
+        "tee": {
+          "latitude": 49.205284,
+          "longitude": 8.827431
+        }
+      },
+      {
+        "number": 10,
+        "par": 4,
+        "strokeIndex": 17,
+        "green": {
+          "latitude": 49.205821,
+          "longitude": 8.826813
+        },
+        "tee": {
+          "latitude": 49.207711,
+          "longitude": 8.825052
+        }
+      },
+      {
+        "number": 11,
+        "par": 3,
+        "strokeIndex": 13,
+        "green": {
+          "latitude": 49.207262,
+          "longitude": 8.825259
+        },
+        "tee": {
+          "latitude": 49.20572,
+          "longitude": 8.826046
+        }
+      },
+      {
+        "number": 12,
+        "par": 4,
+        "strokeIndex": 11,
+        "green": {
+          "latitude": 49.206616,
+          "longitude": 8.821035
+        },
+        "tee": {
+          "latitude": 49.206157,
+          "longitude": 8.825119
+        }
+      },
+      {
+        "number": 13,
+        "par": 5,
+        "strokeIndex": 7,
+        "green": {
+          "latitude": 49.204277,
+          "longitude": 8.815791
+        },
+        "tee": {
+          "latitude": 49.206159,
+          "longitude": 8.819956
+        }
+      },
+      {
+        "number": 14,
+        "par": 4,
+        "strokeIndex": 9,
+        "green": {
+          "latitude": 49.207278,
+          "longitude": 8.818587
+        },
+        "tee": {
+          "latitude": 49.204567,
+          "longitude": 8.81526
+        }
+      },
+      {
+        "number": 15,
+        "par": 4,
+        "strokeIndex": 5,
+        "green": {
+          "latitude": 49.205252,
+          "longitude": 8.814557
+        },
+        "tee": {
+          "latitude": 49.207391,
+          "longitude": 8.81799
+        }
+      },
+      {
+        "number": 16,
+        "par": 5,
+        "strokeIndex": 1,
+        "green": {
+          "latitude": 49.208871,
+          "longitude": 8.818704
+        },
+        "tee": {
+          "latitude": 49.205485,
+          "longitude": 8.813797
+        }
+      },
+      {
+        "number": 17,
+        "par": 4,
+        "strokeIndex": 3,
+        "green": {
+          "latitude": 49.211405,
+          "longitude": 8.824109
+        },
+        "tee": {
+          "latitude": 49.210161,
+          "longitude": 8.819992
+        }
+      },
+      {
+        "number": 18,
+        "par": 4,
+        "strokeIndex": 15,
+        "green": {
+          "latitude": 49.21049,
+          "longitude": 8.827653
+        },
+        "tee": {
+          "latitude": 49.211114,
+          "longitude": 8.823625
+        }
+      }
+    ],
+    "tees": [
+      {
+        "id": "weiss",
+        "name": "Weiß",
+        "gender": "herren",
+        "courseRating": 72.2,
+        "slope": 132,
+        "meters": [
+          293,
+          176,
+          301,
+          363,
+          441,
+          134,
+          362,
+          238,
+          382,
+          298,
+          185,
+          350,
+          455,
+          393,
+          361,
+          565,
+          355,
+          319
+        ],
+        "colorKey": "weiss"
+      },
+      {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 71.2,
+        "slope": 135,
+        "meters": [
+          287,
+          171,
+          294,
+          348,
+          435,
+          127,
+          348,
+          232,
+          376,
+          279,
+          179,
+          344,
+          439,
+          389,
+          354,
+          547,
+          342,
+          312
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "blau",
+        "name": "Blau",
+        "gender": "herren",
+        "courseRating": 69.2,
+        "slope": 129,
+        "meters": [
+          266,
+          155,
+          270,
+          325,
+          392,
+          119,
+          324,
+          218,
+          350,
+          264,
+          166,
+          317,
+          398,
+          359,
+          316,
+          501,
+          317,
+          288
+        ],
+        "colorKey": "blau",
+        "par": 69
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "herren",
+        "courseRating": 68.0,
+        "slope": 124,
+        "meters": [
+          259,
+          151,
+          263,
+          316,
+          385,
+          113,
+          310,
+          213,
+          345,
+          258,
+          162,
+          303,
+          378,
+          346,
+          310,
+          467,
+          303,
+          281
+        ],
+        "colorKey": "rot",
+        "par": 69
+      },
+      {
+        "id": "blau-damen",
+        "name": "Blau",
+        "gender": "damen",
+        "courseRating": 75.0,
+        "slope": 131,
+        "meters": [
+          266,
+          155,
+          270,
+          325,
+          392,
+          119,
+          324,
+          218,
+          350,
+          264,
+          166,
+          317,
+          398,
+          359,
+          316,
+          501,
+          317,
+          288
+        ],
+        "colorKey": "blau"
+      },
+      {
+        "id": "rot-damen",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 73.5,
+        "slope": 129,
+        "meters": [
+          259,
+          151,
+          263,
+          316,
+          385,
+          113,
+          310,
+          213,
+          345,
+          258,
+          162,
+          303,
+          378,
+          346,
+          310,
+          467,
+          303,
+          281
+        ],
+        "colorKey": "rot"
+      }
+    ],
+    "source": "golfclubsinsheim.de: Scorekarte 2021 und Spielvorgabentabelle 03/2021 (abgerufen 28.11.2026); Positionen von Abschlag und Grün © OpenStreetMap-Mitwirkende"
+  },
+  {
+    "id": "kressbach_18",
+    "name": "Golfclub Schloss Kressbach",
+    "town": "Tübingen",
+    "latitude": 48.47103,
+    "longitude": 9.04123,
+    "holes": [
+      {
+        "number": 1,
+        "par": 4,
+        "strokeIndex": 15
+      },
+      {
+        "number": 2,
+        "par": 5,
+        "strokeIndex": 3
+      },
+      {
+        "number": 3,
+        "par": 4,
+        "strokeIndex": 13
+      },
+      {
+        "number": 4,
+        "par": 4,
+        "strokeIndex": 5
+      },
+      {
+        "number": 5,
+        "par": 3,
+        "strokeIndex": 11
+      },
+      {
+        "number": 6,
+        "par": 5,
+        "strokeIndex": 1
+      },
+      {
+        "number": 7,
+        "par": 4,
+        "strokeIndex": 7
+      },
+      {
+        "number": 8,
+        "par": 3,
+        "strokeIndex": 17
+      },
+      {
+        "number": 9,
+        "par": 4,
+        "strokeIndex": 9
+      },
+      {
+        "number": 10,
+        "par": 4,
+        "strokeIndex": 6
+      },
+      {
+        "number": 11,
+        "par": 3,
+        "strokeIndex": 10
+      },
+      {
+        "number": 12,
+        "par": 5,
+        "strokeIndex": 12
+      },
+      {
+        "number": 13,
+        "par": 4,
+        "strokeIndex": 14
+      },
+      {
+        "number": 14,
+        "par": 4,
+        "strokeIndex": 4
+      },
+      {
+        "number": 15,
+        "par": 4,
+        "strokeIndex": 18
+      },
+      {
+        "number": 16,
+        "par": 5,
+        "strokeIndex": 2
+      },
+      {
+        "number": 17,
+        "par": 3,
+        "strokeIndex": 8
+      },
+      {
+        "number": 18,
+        "par": 4,
+        "strokeIndex": 16
+      }
+    ],
+    "tees": [
+      {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 72.9,
+        "slope": 131,
+        "meters": [
+          299,
+          475,
+          332,
+          375,
+          172,
+          530,
+          348,
+          138,
+          336,
+          359,
+          200,
+          438,
+          349,
+          382,
+          319,
+          541,
+          161,
+          354
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 75.0,
+        "slope": 131,
+        "meters": [
+          277,
+          445,
+          293,
+          334,
+          165,
+          475,
+          300,
+          118,
+          282,
+          319,
+          175,
+          379,
+          287,
+          332,
+          279,
+          502,
+          151,
+          311
+        ],
+        "colorKey": "rot"
+      }
+    ],
+    "source": "gc-schloss-kressbach.de: Course-Handicap-Tabelle AB 1-18 und Scorekarte (Längen Stand 2015) (abgerufen 28.11.2026); Herren-Längen als Gelb, Damen als Rot"
+  },
+  {
     "id": "liebenstein:liebenstein_gelb+liebenstein_rot",
     "name": "",
     "town": "",
