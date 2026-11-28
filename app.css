@@ -61,3 +61,11 @@ h1 { hyphens: auto; overflow-wrap: break-word; }
   .step:nth-child(even) .step__shot { order: 2; }
   .step:nth-child(even) { grid-template-columns: minmax(0, 1fr) 240px; }
 }
+
+/* Für Golfclubs: Querformat-Bilder (Ausschnitte) breiter als die Handy-Bilder */
+.step--wide .step__shot { max-width: 360px; border-radius: var(--radius-lg); }
+@media (min-width: 640px) {
+  .step.step--wide { grid-template-columns: 360px minmax(0,1fr); }
+  .step.step--wide:nth-child(even) { grid-template-columns: minmax(0,1fr) 360px; }
+}
+.club-note { font-size: var(--text-sm); margin-top: var(--space-6); }
