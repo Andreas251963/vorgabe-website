@@ -3,6 +3,7 @@
     "id": "kaiserhoehe_18",
     "name": "Golfclub Kaiserhöhe",
     "town": "Ravenstein",
+    "country": "DE",
     "latitude": 49.3957,
     "longitude": 9.4793,
     "holes": [
@@ -389,6 +390,7 @@
     "id": "kaiserhoehe_9",
     "name": "Golfclub Kaiserhöhe (9-Loch-Platz)",
     "town": "Ravenstein",
+    "country": "DE",
     "latitude": 49.3957,
     "longitude": 9.4793,
     "holes": [
@@ -683,6 +685,7 @@
     "id": "neckartal_18",
     "name": "Golfclub Neckartal",
     "town": "Kornwestheim",
+    "country": "DE",
     "latitude": 48.8716,
     "longitude": 9.2115,
     "holes": [
@@ -1041,6 +1044,7 @@
     "id": "nippenburg_18",
     "name": "Golf Nippenburg",
     "town": "Schwieberdingen",
+    "country": "DE",
     "latitude": 48.86252,
     "longitude": 9.06618,
     "holes": [
@@ -1455,6 +1459,7 @@
     "id": "talheimerhof_18",
     "name": "Golfclub Talheimer Hof",
     "town": "Talheim",
+    "country": "DE",
     "latitude": 49.08853,
     "longitude": 9.23207,
     "holes": [
@@ -1641,6 +1646,7 @@
     "id": "liebenstein_gelb",
     "name": "Golf- und Landclub Schloss Liebenstein",
     "town": "Neckarwestheim",
+    "country": "DE",
     "latitude": 49.035,
     "longitude": 9.2026,
     "holes": [
@@ -1814,6 +1820,7 @@
     "id": "liebenstein_rot",
     "name": "Golf- und Landclub Schloss Liebenstein",
     "town": "Neckarwestheim",
+    "country": "DE",
     "latitude": 49.035,
     "longitude": 9.2026,
     "holes": [
@@ -1987,6 +1994,7 @@
     "id": "liebenstein_blau",
     "name": "Golf- und Landclub Schloss Liebenstein",
     "town": "Neckarwestheim",
+    "country": "DE",
     "latitude": 49.035,
     "longitude": 9.2026,
     "holes": [
@@ -2160,6 +2168,7 @@
     "id": "monrepos_18",
     "name": "Golfclub Schloss Monrepos",
     "town": "Ludwigsburg",
+    "country": "DE",
     "latitude": 48.92072,
     "longitude": 9.16369,
     "holes": [
@@ -2434,6 +2443,7 @@
     "id": "haghof_18",
     "name": "Golf- und Landclub Haghof",
     "town": "Alfdorf-Haghof",
+    "country": "DE",
     "latitude": 48.85333,
     "longitude": 9.63915,
     "holes": [
@@ -2822,6 +2832,7 @@
     "id": "cleebronn_18",
     "name": "Golfclub Cleebronn",
     "town": "Cleebronn",
+    "country": "DE",
     "latitude": 49.04477,
     "longitude": 9.05285,
     "holes": [
@@ -3095,6 +3106,7 @@
     "id": "kirchheim_18",
     "name": "Golfclub Kirchheim-Wendlingen",
     "town": "Kirchheim unter Teck",
+    "country": "DE",
     "latitude": 48.67031,
     "longitude": 9.41938,
     "holes": [
@@ -3511,6 +3523,7 @@
     "id": "marhoerdt_18",
     "name": "Golfclub Marhördt",
     "town": "Oberrot-Marhördt",
+    "country": "DE",
     "latitude": 49.04299,
     "longitude": 9.60816,
     "holes": [
@@ -3805,6 +3818,7 @@
     "id": "pfullingerhof_18",
     "name": "Golfoase Pfullinger Hof",
     "town": "Schwaigern-Stetten",
+    "country": "DE",
     "latitude": 49.12707,
     "longitude": 9.01857,
     "holes": [
@@ -3963,6 +3977,7 @@
     "id": "goeppingen_18",
     "name": "Golfclub Göppingen",
     "town": "Göppingen",
+    "country": "DE",
     "latitude": 48.7071,
     "longitude": 9.68865,
     "holes": [
@@ -4121,6 +4136,7 @@
     "id": "schwaebischhall_18",
     "name": "Golfclub Schwäbisch Hall",
     "town": "Schwäbisch Hall",
+    "country": "DE",
     "latitude": 49.08478,
     "longitude": 9.85189,
     "holes": [
@@ -4365,6 +4381,7 @@
     "id": "badueberkingen_18",
     "name": "Golfer's Club Bad Überkingen",
     "town": "Bad Überkingen",
+    "country": "DE",
     "latitude": 48.6205,
     "longitude": 9.78687,
     "holes": [
@@ -4636,6 +4653,7 @@
     "id": "hohenstaufen_18",
     "name": "Golf-Club Hohenstaufen",
     "town": "Donzdorf",
+    "country": "DE",
     "latitude": 48.69504,
     "longitude": 9.79275,
     "holes": [
@@ -4794,6 +4812,7 @@
     "id": "sinsheim_18",
     "name": "Golfclub Sinsheim Buchenauerhof",
     "town": "Sinsheim",
+    "country": "DE",
     "latitude": 49.20834,
     "longitude": 8.82361,
     "holes": [
@@ -5210,6 +5229,7 @@
     "id": "kressbach_18",
     "name": "Golfclub Schloss Kressbach",
     "town": "Tübingen",
+    "country": "DE",
     "latitude": 48.47103,
     "longitude": 9.04123,
     "holes": [
@@ -5464,6 +5484,7 @@
     "id": "stleonrot_stleon",
     "name": "Golf Club St. Leon-Rot (Platz St. Leon)",
     "town": "St. Leon-Rot",
+    "country": "DE",
     "latitude": 49.24896,
     "longitude": 8.6226,
     "holes": [
@@ -5822,6 +5843,7 @@
     "id": "stleonrot_rot",
     "name": "Golf Club St. Leon-Rot (Platz Rot)",
     "town": "St. Leon-Rot",
+    "country": "DE",
     "latitude": 49.24896,
     "longitude": 8.6226,
     "holes": [
@@ -6036,6 +6058,7 @@
     "id": "badenbaden_18",
     "name": "Golf Club Baden-Baden",
     "town": "Baden-Baden",
+    "country": "DE",
     "latitude": 48.74617,
     "longitude": 8.2111,
     "holes": [
@@ -6338,6 +6361,7 @@
     "id": "lobenfeld_18",
     "name": "Golfclub Heidelberg-Lobenfeld",
     "town": "Lobbach-Lobenfeld",
+    "country": "DE",
     "latitude": 49.36668,
     "longitude": 8.867,
     "holes": [
@@ -6771,6 +6795,7 @@
     "id": "bruchsal_18",
     "name": "Golfclub Bruchsal",
     "town": "Bruchsal",
+    "country": "DE",
     "latitude": 49.10672,
     "longitude": 8.61319,
     "holes": [
@@ -7121,6 +7146,7 @@
     "id": "hochstatt_18",
     "name": "Golf-Club Hochstatt Härtsfeld-Ries",
     "town": "Neresheim",
+    "country": "DE",
     "latitude": 48.72489,
     "longitude": 10.34845,
     "holes": [
@@ -7363,6 +7389,7 @@
     "id": "batzenhof_18",
     "name": "Golfpark Karlsruhe Gut Batzenhof",
     "town": "Karlsruhe",
+    "country": "DE",
     "latitude": 48.95779,
     "longitude": 8.48579,
     "holes": [
@@ -7550,6 +7577,7 @@
     "id": "hechingen_18",
     "name": "Golfclub Hechingen",
     "town": "Hechingen",
+    "country": "DE",
     "latitude": 48.35494,
     "longitude": 8.93789,
     "holes": [
@@ -7764,6 +7792,7 @@
     "id": "mudau_18",
     "name": "Golfclub Mudau",
     "town": "Mudau",
+    "country": "DE",
     "latitude": 49.54628,
     "longitude": 9.19577,
     "holes": [
@@ -8026,6 +8055,7 @@
     "id": "mergentheim_18",
     "name": "Golf-Club Bad Mergentheim",
     "town": "Bad Mergentheim",
+    "country": "DE",
     "latitude": 49.50172,
     "longitude": 9.7985,
     "holes": [
@@ -8184,6 +8214,7 @@
     "id": "herrenalb_18",
     "name": "Golfclub Bad Herrenalb-Bernbach",
     "town": "Bad Herrenalb",
+    "country": "DE",
     "latitude": 48.81364,
     "longitude": 8.43162,
     "holes": [
@@ -8342,6 +8373,7 @@
     "id": "ulm_18",
     "name": "Golf Club Ulm",
     "town": "Illerrieden",
+    "country": "DE",
     "latitude": 48.28727,
     "longitude": 10.04475,
     "holes": [
@@ -8756,6 +8788,7 @@
     "id": "saulgau_18",
     "name": "Golf-Club Bad Saulgau",
     "town": "Bad Saulgau",
+    "country": "DE",
     "latitude": 47.97956,
     "longitude": 9.48372,
     "holes": [
@@ -9027,6 +9060,7 @@
     "id": "sigmaringen_18",
     "name": "Golf-Club Sigmaringen Zollern-Alb",
     "town": "Inzigkofen",
+    "country": "DE",
     "latitude": 48.05509,
     "longitude": 9.17983,
     "holes": [
@@ -9299,6 +9333,7 @@
     "id": "konstanz_18",
     "name": "Golf-Club Konstanz",
     "town": "Allensbach-Langenrain",
+    "country": "DE",
     "latitude": 47.75965,
     "longitude": 9.09245,
     "holes": [
@@ -9715,6 +9750,7 @@
     "id": "groebernhof_18",
     "name": "Golfclub Gröbernhof",
     "town": "Zell am Harmersbach",
+    "country": "DE",
     "latitude": 48.33568,
     "longitude": 8.05934,
     "holes": [
@@ -10133,6 +10169,7 @@
     "id": "ravensburg_18",
     "name": "Golfclub Ravensburg",
     "town": "Ravensburg",
+    "country": "DE",
     "latitude": 47.79775,
     "longitude": 9.55489,
     "holes": [
@@ -10292,6 +10329,7 @@
     "id": "rheinblick_18",
     "name": "Golfclub Rheinblick",
     "town": "Lottstetten-Nack",
+    "country": "DE",
     "latitude": 47.60294,
     "longitude": 8.57656,
     "holes": [
@@ -10660,6 +10698,7 @@
     "id": "golfer_18",
     "name": "Golf-ER Club Schwaben",
     "town": "Hausen am Tann",
+    "country": "DE",
     "latitude": 48.20075,
     "longitude": 8.82661,
     "holes": [
@@ -10818,6 +10857,7 @@
     "id": "owingen_18",
     "name": "Golfclub Owingen-Überlingen",
     "town": "Owingen",
+    "country": "DE",
     "latitude": 47.79387,
     "longitude": 9.16916,
     "holes": [
@@ -11176,6 +11216,7 @@
     "id": "rochushof_18",
     "name": "Golfclub Rochushof",
     "town": "Deggenhausertal",
+    "country": "DE",
     "latitude": 47.81688,
     "longitude": 9.42705,
     "holes": [
@@ -11366,6 +11407,7 @@
     "id": "guetermann_18",
     "name": "Golfclub Gütermann Gutach",
     "town": "Gutach im Breisgau",
+    "country": "DE",
     "latitude": 48.11193,
     "longitude": 7.98542,
     "holes": [
@@ -11581,6 +11623,7 @@
     "id": "alpenseehof_18",
     "name": "Golfanlage Alpenseehof",
     "town": "Nesselwang",
+    "country": "DE",
     "latitude": 47.63849,
     "longitude": 10.53652,
     "holes": [
@@ -11739,6 +11782,7 @@
     "id": "augsburg_18",
     "name": "Golfclub Augsburg e.V.",
     "town": "Bobingen-Burgwalden",
+    "country": "DE",
     "latitude": 48.28598,
     "longitude": 10.75698,
     "holes": [
@@ -11925,6 +11969,7 @@
     "id": "dillingen_18",
     "name": "Golfclub Dillingen Nusser-Alm GmbH",
     "town": "Dillingen",
+    "country": "DE",
     "latitude": 48.54172,
     "longitude": 10.5072,
     "holes": [
@@ -12083,6 +12128,7 @@
     "id": "donauwoerth_18",
     "name": "Golfpark Donauwörth Gut Lederstatt",
     "town": "Donauwörth",
+    "country": "DE",
     "latitude": 48.73954,
     "longitude": 10.80213,
     "holes": [
@@ -12497,6 +12543,7 @@
     "id": "gsteig_18",
     "name": "Golfanlage Auf der Gsteig (Auf der Gsteig GmbH)",
     "town": "Lechbruck am See",
+    "country": "DE",
     "latitude": 47.70544,
     "longitude": 10.77822,
     "holes": [
@@ -12655,6 +12702,7 @@
     "id": "hellengerst_18",
     "name": "Golfclub Hellengerst-Allgäuer Voralpen e.V.",
     "town": "Weitnau-Hellengerst (Allgäu)",
+    "country": "DE",
     "latitude": 47.65844,
     "longitude": 10.19302,
     "holes": [
@@ -12986,6 +13034,7 @@
     "id": "klingenburg_18",
     "name": "Golf Club Schloß Klingenburg e.V.",
     "town": "Jettingen-Scheppach",
+    "country": "DE",
     "latitude": 48.35503,
     "longitude": 10.41643,
     "holes": [
@@ -13458,6 +13507,7 @@
     "id": "koenigsbrunn_18",
     "name": "Golfclub Königsbrunn e.V.",
     "town": "Königsbrunn",
+    "country": "DE",
     "latitude": 48.24129,
     "longitude": 10.89235,
     "holes": [
@@ -13674,6 +13724,7 @@
     "id": "lenzfried_18",
     "name": "Golfpark Schloßgut Lenzfried GmbH & Co. KG",
     "town": "Kempten",
+    "country": "DE",
     "latitude": 47.72455,
     "longitude": 10.3437,
     "holes": [
@@ -13832,6 +13883,7 @@
     "id": "ludwigsberg_18",
     "name": "Golfclub zu Gut Ludwigsberg e.V.",
     "town": "Türkheim",
+    "country": "DE",
     "latitude": 48.07581,
     "longitude": 10.63433,
     "holes": [
@@ -14047,6 +14099,7 @@
     "id": "memmingen_18",
     "name": "Golfclub Memmingen Gut Westerhart e.V.",
     "town": "Buxheim",
+    "country": "DE",
     "latitude": 47.96647,
     "longitude": 10.1248,
     "holes": [
@@ -14333,6 +14386,7 @@
     "id": "neuulm_18",
     "name": "New Golf Club Neu-Ulm",
     "town": "Neu-Ulm",
+    "country": "DE",
     "latitude": 48.41364,
     "longitude": 10.02521,
     "holes": [
@@ -14620,6 +14674,7 @@
     "id": "ottobeuren_18",
     "name": "Allgäuer Golf- und Landclub e.V.",
     "town": "Ottobeuren",
+    "country": "DE",
     "latitude": 47.91862,
     "longitude": 10.31932,
     "holes": [
@@ -14778,6 +14833,7 @@
     "id": "sonnenalp_18",
     "name": "Golfresort Sonnenalp",
     "town": "Ofterschwang",
+    "country": "DE",
     "latitude": 47.48305,
     "longitude": 10.23967,
     "holes": [
@@ -15048,6 +15104,7 @@
     "id": "steibis_18",
     "name": "Golfclub Oberstaufen-Steibis e.V.",
     "town": "Oberstaufen-Steibis",
+    "country": "DE",
     "latitude": 47.52212,
     "longitude": 10.02817,
     "holes": [
@@ -15462,6 +15519,7 @@
     "id": "tegernbach_18",
     "name": "Golfclub Tegernbach e.V.",
     "town": "Tegernbach",
+    "country": "DE",
     "latitude": 48.26856,
     "longitude": 11.08326,
     "holes": [
@@ -15804,6 +15862,7 @@
     "id": "weiherhof_18",
     "name": "Golfanlage Weiherhof",
     "town": "Weiherhof-Gessertshausen",
+    "country": "DE",
     "latitude": 48.29557,
     "longitude": 10.70806,
     "holes": [
@@ -15962,6 +16021,7 @@
     "id": "wiggensbach_18",
     "name": "Golfclub Waldegg-Wiggensbach e.V.",
     "town": "Wiggensbach",
+    "country": "DE",
     "latitude": 47.74834,
     "longitude": 10.19681,
     "holes": [
@@ -16120,6 +16180,7 @@
     "id": "dachau_18",
     "name": "Golfclub Dachau e.V.",
     "town": "Dachau",
+    "country": "DE",
     "latitude": 48.2761,
     "longitude": 11.45785,
     "holes": [
@@ -16307,6 +16368,7 @@
     "id": "ebersberg_18",
     "name": "Golf-Club Ebersberg e.V.",
     "town": "Steinhöring",
+    "country": "DE",
     "latitude": 48.11212,
     "longitude": 12.02247,
     "holes": [
@@ -16669,6 +16731,7 @@
     "id": "egmating_18",
     "name": "Golfclub Schloß Egmating e.V.",
     "town": "Egmating",
+    "country": "DE",
     "latitude": 48.00006,
     "longitude": 11.80416,
     "holes": [
@@ -17136,6 +17199,7 @@
     "id": "eichenried_18",
     "name": "Golfclub München Eichenried",
     "town": "Eichenried",
+    "country": "DE",
     "latitude": 48.27072,
     "longitude": 11.76906,
     "holes": [
@@ -17382,6 +17446,7 @@
     "id": "eicherloh_18",
     "name": "Bavarian Golfclub München-Eicherloh",
     "town": "Eicherloh (Gemeinde Finsing)",
+    "country": "DE",
     "latitude": 48.23222,
     "longitude": 11.77074,
     "holes": [
@@ -17540,6 +17605,7 @@
     "id": "eschenried_18",
     "name": "Golfclub Eschenried e.V. / Münchner Golf Eschenried (Platz: Eschenried, 18 Loch)",
     "town": "Eschenried (bei Dachau)",
+    "country": "DE",
     "latitude": 48.21753,
     "longitude": 11.41384,
     "holes": [
@@ -17831,6 +17897,7 @@
     "id": "feldafing_18",
     "name": "Golf-Club Feldafing e.V.",
     "town": "Feldafing",
+    "country": "DE",
     "latitude": 47.94006,
     "longitude": 11.30026,
     "holes": [
@@ -18047,6 +18114,7 @@
     "id": "germering_18",
     "name": "GolfRange München-Germering",
     "town": "Germering",
+    "country": "DE",
     "latitude": 48.11368,
     "longitude": 11.34599,
     "holes": [
@@ -18253,6 +18321,7 @@
     "id": "grasbrunn_18",
     "name": "Golfanlage Harthausen",
     "town": "Harthausen (Gemeinde Grasbrunn)",
+    "country": "DE",
     "latitude": 48.0554,
     "longitude": 11.76403,
     "holes": [
@@ -18540,6 +18609,7 @@
     "id": "gutrieden_18",
     "name": "Golfanlage Gut Rieden (Gut Rieden Sport und Freizeit GmbH)",
     "town": "Starnberg",
+    "country": "DE",
     "latitude": 48.02513,
     "longitude": 11.35099,
     "holes": [
@@ -18846,6 +18916,7 @@
     "id": "haeusern_18",
     "name": "Golfpark Gut Häusern",
     "town": "Markt Indersdorf",
+    "country": "DE",
     "latitude": 48.34782,
     "longitude": 11.4187,
     "holes": [
@@ -19260,6 +19331,7 @@
     "id": "igling_18",
     "name": "Golfclub Schloss Igling e.V.",
     "town": "Igling",
+    "country": "DE",
     "latitude": 48.06666,
     "longitude": 10.80667,
     "holes": [
@@ -19475,6 +19547,7 @@
     "id": "riem_18",
     "name": "GC München-Riem",
     "town": "München",
+    "country": "DE",
     "latitude": 48.15029,
     "longitude": 11.67725,
     "holes": [
@@ -19761,6 +19834,7 @@
     "id": "starnberg_18",
     "name": "Golfclub Starnberg e.V.",
     "town": "Starnberg",
+    "country": "DE",
     "latitude": 48.01471,
     "longitude": 11.2747,
     "holes": [
@@ -20033,6 +20107,7 @@
     "id": "tutzing_18",
     "name": "Golf-Club Tutzing e.V.",
     "town": "Tutzing",
+    "country": "DE",
     "latitude": 47.93029,
     "longitude": 11.25627,
     "holes": [
@@ -20191,6 +20266,7 @@
     "id": "altmuehl_18",
     "name": "Altmühlgolf Beilngries GmbH",
     "town": "Beilngries",
+    "country": "DE",
     "latitude": 49.04404,
     "longitude": 11.49715,
     "holes": [
@@ -20406,6 +20482,7 @@
     "id": "altoetting_falkenhof_18",
     "name": "Golfclub Altötting-Burghausen e.V.",
     "town": "Marktl",
+    "country": "DE",
     "latitude": 48.2671,
     "longitude": 12.81442,
     "holes": [
@@ -20593,6 +20670,7 @@
     "id": "altoetting_piesing_18",
     "name": "Golfclub Altötting-Burghausen e.V.",
     "town": "Haiming",
+    "country": "DE",
     "latitude": 48.21119,
     "longitude": 12.86229,
     "holes": [
@@ -20838,6 +20916,7 @@
     "id": "anthal_18",
     "name": "Bavaria Golf Anthal (Golfanlage Anthal, Max Aicher Golfanlage GmbH)",
     "town": "Fridolfing",
+    "country": "DE",
     "latitude": 47.99027,
     "longitude": 12.80032,
     "holes": [
@@ -21068,6 +21147,7 @@
     "id": "aschaffenburg_18",
     "name": "Aschaffenburger Golfclub e.V.",
     "town": "Hösbach",
+    "country": "DE",
     "latitude": 50.0324,
     "longitude": 9.21066,
     "holes": [
@@ -21319,6 +21399,7 @@
     "id": "bad_kissingen_18",
     "name": "Golfclub Bad Kissingen e.V.",
     "town": "Bad Kissingen",
+    "country": "DE",
     "latitude": 50.17662,
     "longitude": 10.06874,
     "holes": [
@@ -21607,6 +21688,7 @@
     "id": "bad_toelz_18",
     "name": "Tölzer Golfclub e.V.",
     "town": "Wackersberg",
+    "country": "DE",
     "latitude": 47.76008,
     "longitude": 11.52418,
     "holes": [
@@ -21765,6 +21847,7 @@
     "id": "bad_windsheim_18",
     "name": "Golfclub Reichsstadt Bad Windsheim e.V.",
     "town": "Bad Windsheim",
+    "country": "DE",
     "latitude": 49.51056,
     "longitude": 10.38734,
     "holes": [
@@ -22096,6 +22179,7 @@
     "id": "bella_vista_18",
     "name": "Bella Vista Golfpark Bad Birnbach",
     "town": "Bad Birnbach",
+    "country": "DE",
     "latitude": 48.45025,
     "longitude": 13.08049,
     "holes": [
@@ -22404,6 +22488,7 @@
     "id": "berchtesgadener_land_18",
     "name": "Golfanlage Berchtesgadener Land",
     "town": "Ainring",
+    "country": "DE",
     "latitude": 47.84478,
     "longitude": 12.90818,
     "holes": [
@@ -22783,6 +22868,7 @@
     "id": "bergkramerhof_18",
     "name": "Golfclub Bergkramerhof",
     "town": "Wolfratshausen",
+    "country": "DE",
     "latitude": 47.91063,
     "longitude": 11.40713,
     "holes": [
@@ -23199,6 +23285,7 @@
     "id": "chieming_18",
     "name": "Golf-Club Chieming e.V.",
     "town": "Chieming",
+    "country": "DE",
     "latitude": 47.93528,
     "longitude": 12.55447,
     "holes": [
@@ -23599,6 +23686,7 @@
     "id": "coburg_18",
     "name": "Golf-Club Coburg e.V. Schloß Tambach",
     "town": "Weitramsdorf",
+    "country": "DE",
     "latitude": 50.23497,
     "longitude": 10.85565,
     "holes": [
@@ -23842,6 +23930,7 @@
     "id": "dinkelsbuehl_18",
     "name": "Golfclub Dinkelsbühl e.V. (Golfpark Romantische Straße)",
     "town": "Dinkelsbühl",
+    "country": "DE",
     "latitude": 49.07806,
     "longitude": 10.28613,
     "holes": [
@@ -24029,6 +24118,7 @@
     "id": "fahrenbach_18",
     "name": "Golfclub Fahrenbach im Fichtelgebirge e.V. (Club-Nr. 8897)",
     "town": "Tröstau",
+    "country": "DE",
     "latitude": 50.00626,
     "longitude": 11.95691,
     "holes": [
@@ -24274,6 +24364,7 @@
     "id": "fuerth_18",
     "name": "1. Golf Club Fürth e.V.",
     "town": "Fürth",
+    "country": "DE",
     "latitude": 49.50323,
     "longitude": 10.95996,
     "holes": [
@@ -24662,6 +24753,7 @@
     "id": "garmisch_partenkirchen_18",
     "name": "Golfclub Garmisch-Partenkirchen e.V.",
     "town": "Oberau",
+    "country": "DE",
     "latitude": 47.55045,
     "longitude": 11.14637,
     "holes": [
@@ -25078,6 +25170,7 @@
     "id": "guttenburg_18",
     "name": "Golfclub Schloss Guttenburg e.V.",
     "town": "Kraiburg",
+    "country": "DE",
     "latitude": 48.19399,
     "longitude": 12.47085,
     "holes": [
@@ -25380,6 +25473,7 @@
     "id": "herrnhof_18",
     "name": "Golf-Club Neumarkt e.V. (GC Herrnhof)",
     "town": "Neumarkt i.d.OPf.",
+    "country": "DE",
     "latitude": 49.2987,
     "longitude": 11.38751,
     "holes": [
@@ -25680,6 +25774,7 @@
     "id": "hof_18",
     "name": "Golfclub Hof e.V.",
     "town": "Gattendorf",
+    "country": "DE",
     "latitude": 50.34739,
     "longitude": 11.96006,
     "holes": [
@@ -25895,6 +25990,7 @@
     "id": "hohenpaehl_18",
     "name": "Golf Club Hohenpähl e.V.",
     "town": "Pähl",
+    "country": "DE",
     "latitude": 47.91483,
     "longitude": 11.19096,
     "holes": [
@@ -26138,6 +26234,7 @@
     "id": "ingolstadt_18",
     "name": "Golf-Club Ingolstadt e.V.",
     "town": "Ingolstadt",
+    "country": "DE",
     "latitude": 48.76382,
     "longitude": 11.36862,
     "holes": [
@@ -26495,6 +26592,7 @@
     "id": "kirchroth_18",
     "name": "Golf-Club Straubing Stadt und Land e.V.",
     "town": "Kirchroth",
+    "country": "DE",
     "latitude": 48.94095,
     "longitude": 12.55685,
     "holes": [
@@ -26863,6 +26961,7 @@
     "id": "kitzingen_18",
     "name": "Golf Club Kitzingen e.V.",
     "town": "Kitzingen",
+    "country": "DE",
     "latitude": 49.72968,
     "longitude": 10.12999,
     "holes": [
@@ -27219,6 +27318,7 @@
     "id": "kronach_18",
     "name": "Golfclub Kronach e.V.",
     "town": "Küps (Oberlangenstadt), Gut Nagel",
+    "country": "DE",
     "latitude": 50.19077,
     "longitude": 11.23667,
     "holes": [
@@ -27461,6 +27561,7 @@
     "id": "landshut_18",
     "name": "Golfclub Landshut e.V.",
     "town": "Furth bei Landshut",
+    "country": "DE",
     "latitude": 48.59533,
     "longitude": 12.07018,
     "holes": [
@@ -27931,6 +28032,7 @@
     "id": "lauterhofen_18",
     "name": "Golfclub Lauterhofen e.V.",
     "town": "Lauterhofen",
+    "country": "DE",
     "latitude": 49.3816,
     "longitude": 11.5782,
     "holes": [
@@ -28175,6 +28277,7 @@
     "id": "leonhardshaun_18",
     "name": "Golfplatz Leonhardshaun",
     "town": "Ergoldsbach",
+    "country": "DE",
     "latitude": 48.66589,
     "longitude": 12.2261,
     "holes": [
@@ -28518,6 +28621,7 @@
     "id": "mainsondheim_18",
     "name": "Golfclub Schloss Mainsondheim e.V.",
     "town": "Mainsondheim",
+    "country": "DE",
     "latitude": 49.79261,
     "longitude": 10.17133,
     "holes": [
@@ -28705,6 +28809,7 @@
     "id": "mangfalltal_18",
     "name": "Golfclub Mangfalltal e.V.",
     "town": "Feldkirchen-Westerham",
+    "country": "DE",
     "latitude": 47.91863,
     "longitude": 11.84158,
     "holes": [
@@ -29004,6 +29109,7 @@
     "id": "maxlrain_18",
     "name": "Golfclub Schloss Maxlrain e.V.",
     "town": "Maxlrain",
+    "country": "DE",
     "latitude": 47.89908,
     "longitude": 11.99644,
     "holes": [
@@ -29411,6 +29517,7 @@
     "id": "miltenberg_erftal_18",
     "name": "Golfclub Miltenberg-Erftal e. V.",
     "town": "Eichenbühl (OT Guggenberg)",
+    "country": "DE",
     "latitude": 49.65694,
     "longitude": 9.383,
     "holes": [
@@ -29723,6 +29830,7 @@
     "id": "muenchen_riedhof_18",
     "name": "Golfclub München-Riedhof e.V. (Verbands-Nr. 8844)",
     "town": "Egling",
+    "country": "DE",
     "latitude": 47.92612,
     "longitude": 11.46739,
     "holes": [
@@ -30023,6 +30131,7 @@
     "id": "oberfranken_18",
     "name": "Golf Club Oberfranken e.V.",
     "town": "Thurnau",
+    "country": "DE",
     "latitude": 50.03146,
     "longitude": 11.37952,
     "holes": [
@@ -30209,6 +30318,7 @@
     "id": "obinger_see_18",
     "name": "Der Golfclub am Obinger See",
     "town": "Obing OT Kleinornach",
+    "country": "DE",
     "latitude": 48.00824,
     "longitude": 12.43168,
     "holes": [
@@ -30423,6 +30533,7 @@
     "id": "panorama_18",
     "name": "Panorama Golf Passau",
     "town": "Fürstenzell",
+    "country": "DE",
     "latitude": 48.54388,
     "longitude": 13.34248,
     "holes": [
@@ -30666,6 +30777,7 @@
     "id": "patting_18",
     "name": "Golfanlage Patting-Hochriesblick",
     "town": "Riedering",
+    "country": "DE",
     "latitude": 47.81953,
     "longitude": 12.23521,
     "holes": [
@@ -30856,6 +30968,7 @@
     "id": "pfaffing_18",
     "name": "Golfclub Pfaffing Wasserburger Land e.V.",
     "town": "Pfaffing",
+    "country": "DE",
     "latitude": 48.04629,
     "longitude": 12.10191,
     "holes": [
@@ -31158,6 +31271,7 @@
     "id": "regensburg_18",
     "name": "Golf- und Land-Club Regensburg e.V.",
     "town": "Jagdschloss Thiergarten",
+    "country": "DE",
     "latitude": 49.03802,
     "longitude": 12.26205,
     "holes": [
@@ -31457,6 +31571,7 @@
     "id": "reichertshausen_18",
     "name": "Golfclub Schloss Reichertshausen e.V.",
     "town": "Reichertshausen",
+    "country": "DE",
     "latitude": 48.45996,
     "longitude": 11.49672,
     "holes": [
@@ -31759,6 +31874,7 @@
     "id": "reichswald_18",
     "name": "Golf-Club am Reichswald e.V. Nürnberg",
     "town": "Nürnberg",
+    "country": "DE",
     "latitude": 49.5045,
     "longitude": 11.08114,
     "holes": [
@@ -32230,6 +32346,7 @@
     "id": "reit_winkl_18",
     "name": "Golfclub Reit im Winkl e.V.",
     "town": "Reit im Winkl",
+    "country": "DE",
     "latitude": 47.67406,
     "longitude": 12.44835,
     "holes": [
@@ -32444,6 +32561,7 @@
     "id": "rothenburg_18",
     "name": "Golfpark Rothenburg-Schönbronn",
     "town": "Buch am Wald",
+    "country": "DE",
     "latitude": 49.32124,
     "longitude": 10.28061,
     "holes": [
@@ -32858,6 +32976,7 @@
     "id": "sagmuehle_18",
     "name": "Golfclub Sagmühle e.V.",
     "town": "Bad Griesbach",
+    "country": "DE",
     "latitude": 48.41348,
     "longitude": 13.16677,
     "holes": [
@@ -33153,6 +33272,7 @@
     "id": "schlossberg_18",
     "name": "Golfclub Schloßberg e.V.",
     "town": "Reisbach",
+    "country": "DE",
     "latitude": 48.60419,
     "longitude": 12.65325,
     "holes": [
@@ -33440,6 +33560,7 @@
     "id": "schmidmuehlen_18",
     "name": "Golf- und Landclub Schmidmühlen e. V.",
     "town": "Schmidmühlen",
+    "country": "DE",
     "latitude": 49.26657,
     "longitude": 11.93632,
     "holes": [
@@ -33627,6 +33748,7 @@
     "id": "schwanhof_18",
     "name": "Golfclub Schwanhof e.V.",
     "town": "Luhe-Wildenau",
+    "country": "DE",
     "latitude": 49.58876,
     "longitude": 12.11328,
     "holes": [
@@ -33985,6 +34107,7 @@
     "id": "schweinfurt_18",
     "name": "Golf Club Schweinfurt e.V.",
     "town": "Löffelsterz",
+    "country": "DE",
     "latitude": 50.09646,
     "longitude": 10.35783,
     "holes": [
@@ -34227,6 +34350,7 @@
     "id": "steinbach_schoenbach_18",
     "name": "Golfclub Haßberge e.V.",
     "town": "Ebelsbach-Steinbach",
+    "country": "DE",
     "latitude": 49.99728,
     "longitude": 10.65261,
     "holes": [
@@ -34556,6 +34680,7 @@
     "id": "tegernseer_gc_18",
     "name": "Tegernseer Golf-Club Bad Wiessee e.V.",
     "town": "Bad Wiessee",
+    "country": "DE",
     "latitude": 47.72603,
     "longitude": 11.71085,
     "holes": [
@@ -34801,6 +34926,7 @@
     "id": "unbekannt_ndb_18",
     "name": "Golfclub Gäuboden",
     "town": "Aiterhofen",
+    "country": "DE",
     "latitude": 48.8661,
     "longitude": 12.66704,
     "holes": [
@@ -35236,6 +35362,7 @@
     "id": "vilsbiburg_18",
     "name": "Golfclub Vilsbiburg e.V.",
     "town": "Vilsbiburg",
+    "country": "DE",
     "latitude": 48.41393,
     "longitude": 12.33334,
     "holes": [
@@ -35423,6 +35550,7 @@
     "id": "werdenfels_18",
     "name": "Land- und Golfclub Werdenfels e. V.",
     "town": "Garmisch-Partenkirchen",
+    "country": "DE",
     "latitude": 47.51418,
     "longitude": 11.0981,
     "holes": [
@@ -35730,6 +35858,7 @@
     "id": "wuerzburg_18",
     "name": "Golf Club Würzburg e.V. (GC Würzburg 1-18, Verbandsnr. 8898)",
     "town": "Würzburg",
+    "country": "DE",
     "latitude": 49.74296,
     "longitude": 9.93923,
     "holes": [
@@ -36258,6 +36387,7 @@
     "id": "wutzschleife_18",
     "name": "Golf Club am Eixendorfer See (früher Wutzschleife)",
     "town": "Rötz",
+    "country": "DE",
     "latitude": 49.33865,
     "longitude": 12.49051,
     "holes": [
@@ -36416,6 +36546,7 @@
     "id": "zollmuehle_18",
     "name": "Golfanlage Zollmühle",
     "town": "Ellingen",
+    "country": "DE",
     "latitude": 49.08276,
     "longitude": 10.96908,
     "holes": [
@@ -36775,6 +36906,7 @@
     "id": "rottaler_18",
     "name": "Rottaler Golf- und Country-Club e.V.",
     "town": "Hebertsfelden",
+    "country": "DE",
     "latitude": 48.4198,
     "longitude": 12.86318,
     "holes": [
@@ -37076,6 +37208,7 @@
     "id": "altenstadt_18",
     "name": "Golfplatz Altenstadt GmbH & Co. KG",
     "town": "Altenstadt",
+    "country": "DE",
     "latitude": 50.29778,
     "longitude": 8.91329,
     "holes": [
@@ -37292,6 +37425,7 @@
     "id": "bachgrund_18",
     "name": "Golfpark Bachgrund (Golfclub Bachgrund, Betreiber Golfanlagen Weiland GmbH)",
     "town": "Büttelborn-Worfelden",
+    "country": "DE",
     "latitude": 49.9407,
     "longitude": 8.55298,
     "holes": [
@@ -37530,6 +37664,7 @@
     "id": "bad_neuenahr_ahrweil_18",
     "name": "Golf- und Landclub Bad Neuenahr-Ahrweiler",
     "town": "Bad Neuenahr-Ahrweiler",
+    "country": "DE",
     "latitude": 50.56429,
     "longitude": 7.19185,
     "holes": [
@@ -37832,6 +37967,7 @@
     "id": "bad_orb_jossgrund_18",
     "name": "ALEA GOLF Bad Orb Jossgrund e.V.",
     "town": "Jossgrund-Spessart",
+    "country": "DE",
     "latitude": 50.17545,
     "longitude": 9.39361,
     "holes": [
@@ -38046,6 +38182,7 @@
     "id": "barbarossa_kaisersla_18",
     "name": "Golfclub Barbarossa Kaiserslautern e.V.",
     "town": "Mackenbach",
+    "country": "DE",
     "latitude": 49.47839,
     "longitude": 7.57523,
     "holes": [
@@ -38348,6 +38485,7 @@
     "id": "biblis_wattenheim_18",
     "name": "Golfpark Biblis-Wattenheim (Golf absolute, Rotationsgolf)",
     "town": "Biblis-Wattenheim",
+    "country": "DE",
     "latitude": 49.67794,
     "longitude": 8.40662,
     "holes": [
@@ -38618,6 +38756,7 @@
     "id": "bitburger_land_18",
     "name": "Golf-Resort Bitburger Land",
     "town": "Wißmannsdorf",
+    "country": "DE",
     "latitude": 49.99942,
     "longitude": 6.46475,
     "holes": [
@@ -38885,6 +39024,7 @@
     "id": "bonn_godesberg_in_wa_18",
     "name": "Golfclub Bonn-Godesberg in Wachtberg e.V.",
     "town": "Wachtberg",
+    "country": "DE",
     "latitude": 50.6214,
     "longitude": 7.17223,
     "holes": [
@@ -39245,6 +39385,7 @@
     "id": "darmstadt_traisa_18",
     "name": "Golf-Club Darmstadt Traisa e.V.",
     "town": "Mühltal",
+    "country": "DE",
     "latitude": 49.84251,
     "longitude": 8.72091,
     "holes": [
@@ -39548,6 +39689,7 @@
     "id": "domtal_mommenheim_18",
     "name": "Golfclub Domtal Mommenheim e.V.",
     "town": "Mommenheim",
+    "country": "DE",
     "latitude": 49.87361,
     "longitude": 8.29332,
     "holes": [
@@ -39994,6 +40136,7 @@
     "id": "dreihof_18",
     "name": "Golfanlage Landgut Dreihof (Golfclub Landgut Dreihof Südliche Weinstraße)",
     "town": "Essingen bei Landau",
+    "country": "DE",
     "latitude": 49.21792,
     "longitude": 8.19593,
     "holes": [
@@ -40181,6 +40324,7 @@
     "id": "eifel_18",
     "name": "Golf-Club Eifel e.V.",
     "town": "Hillesheim",
+    "country": "DE",
     "latitude": 50.31299,
     "longitude": 6.67171,
     "holes": [
@@ -40482,6 +40626,7 @@
     "id": "erster_westpfalz_sch_18",
     "name": "Erster Golfclub Westpfalz e.V. (frueher Schwarzbachtal e.V.)",
     "town": "Maßweiler",
+    "country": "DE",
     "latitude": 49.25364,
     "longitude": 7.52943,
     "holes": [
@@ -40781,6 +40926,7 @@
     "id": "hanau_wilhelmsbad_18",
     "name": "Golf Club Hanau-Wilhelmsbad e.V.",
     "town": "Hanau-Wilhelmsbad",
+    "country": "DE",
     "latitude": 50.1502,
     "longitude": 8.89372,
     "holes": [
@@ -41111,6 +41257,7 @@
     "id": "health_club_maasberg_18",
     "name": "Golf & Health Club Maasberg Bad Sobernheim e.V.",
     "town": "Bad Sobernheim",
+    "country": "DE",
     "latitude": 49.80175,
     "longitude": 7.65161,
     "holes": [
@@ -41297,6 +41444,7 @@
     "id": "hof_hausen_vor_der_s_18",
     "name": "Hof Hausen vor der Sonne Golf Club",
     "town": "Hofheim am Taunus",
+    "country": "DE",
     "latitude": 50.11151,
     "longitude": 8.46157,
     "holes": [
@@ -41649,6 +41797,7 @@
     "id": "hofbieber_18",
     "name": "Golfclub Fulda Rhön e.V.",
     "town": "Hofbieber",
+    "country": "DE",
     "latitude": 50.58528,
     "longitude": 9.82494,
     "holes": [
@@ -41864,6 +42013,7 @@
     "id": "hofgut_georgenthal_18",
     "name": "Hofgut Georgenthal",
     "town": "Hohenstein",
+    "country": "DE",
     "latitude": 50.18393,
     "longitude": 8.14964,
     "holes": [
@@ -42135,6 +42285,7 @@
     "id": "hofgut_praforst_18",
     "name": "Golfclub Hofgut Praforst Hünfeld e.V.",
     "town": "Hünfeld",
+    "country": "DE",
     "latitude": 50.65236,
     "longitude": 9.73182,
     "holes": [
@@ -42439,6 +42590,7 @@
     "id": "idstein_18",
     "name": "Golfpark Idstein",
     "town": "Idstein-Wörsdorf",
+    "country": "DE",
     "latitude": 50.26281,
     "longitude": 8.26115,
     "holes": [
@@ -42770,6 +42922,7 @@
     "id": "kassel_wilhelmshoehe_18",
     "name": "Golf Club Kassel-Wilhelmshöhe e. V.",
     "town": "Kassel",
+    "country": "DE",
     "latitude": 51.31284,
     "longitude": 9.37472,
     "holes": [
@@ -43101,6 +43254,7 @@
     "id": "katharinenhof_18",
     "name": "Golf Club Katharinenhof e.V.",
     "town": "Gersheim-Rubenheim",
+    "country": "DE",
     "latitude": 49.17999,
     "longitude": 7.19041,
     "holes": [
@@ -43345,6 +43499,7 @@
     "id": "kiawah_riedstadt_18",
     "name": "Kiawah Golfpark Riedstadt",
     "town": "Riedstadt",
+    "country": "DE",
     "latitude": 49.86182,
     "longitude": 8.467,
     "holes": [
@@ -43692,6 +43847,7 @@
     "id": "kurhessischer_oberau_18",
     "name": "Kurhessischer Golfclub Oberaula/Bad Hersfeld e.V.",
     "town": "Oberaula",
+    "country": "DE",
     "latitude": 50.83874,
     "longitude": 9.46787,
     "holes": [
@@ -43906,6 +44062,7 @@
     "id": "kurpfalz_18",
     "name": "Golfpark Kurpfalz (Golfplatz Kurpfalz GmbH & Co. KG)",
     "town": "Limburgerhof",
+    "country": "DE",
     "latitude": 49.40386,
     "longitude": 8.38376,
     "holes": [
@@ -44101,6 +44258,7 @@
     "id": "lindenhof_18",
     "name": "Bad Vilbeler Golfclub Lindenhof e.V.",
     "town": "Bad Vilbel-Dortelweil",
+    "country": "DE",
     "latitude": 50.20595,
     "longitude": 8.76664,
     "holes": [
@@ -44528,6 +44686,7 @@
     "id": "main_taunus_18",
     "name": "Golf-Club Main-Taunus e.V.",
     "town": "Wiesbaden-Delkenheim",
+    "country": "DE",
     "latitude": 50.03571,
     "longitude": 8.36365,
     "holes": [
@@ -44914,6 +45073,7 @@
     "id": "mainzer_18",
     "name": "Mainzer Golfclub",
     "town": "Budenheim",
+    "country": "DE",
     "latitude": 50.02176,
     "longitude": 8.18826,
     "holes": [
@@ -45379,6 +45539,7 @@
     "id": "maximilianenhof_18",
     "name": "Oberhessischer Golf-Club Marburg e.V.",
     "town": "Cölbe-Bernsdorf",
+    "country": "DE",
     "latitude": 50.86799,
     "longitude": 8.81161,
     "holes": [
@@ -45646,6 +45807,7 @@
     "id": "nahetal_18",
     "name": "Golfclub Nahetal e.V.",
     "town": "Bad Kreuznach",
+    "country": "DE",
     "latitude": 49.79472,
     "longitude": 7.81017,
     "holes": [
@@ -46078,6 +46240,7 @@
     "id": "natur_geierstal_18",
     "name": "Natur Golfclub Geierstal e.V.",
     "town": "Michelstadt-Vielbrunn",
+    "country": "DE",
     "latitude": 49.70778,
     "longitude": 9.12046,
     "holes": [
@@ -46236,6 +46399,7 @@
     "id": "new_course_18",
     "name": "Royal Homburger Golf Club",
     "town": "Bad Homburg v.d.H.",
+    "country": "DE",
     "latitude": 50.25353,
     "longitude": 8.57538,
     "holes": [
@@ -46636,6 +46800,7 @@
     "id": "odenwald_18",
     "name": "Golf-Club Odenwald e.V.",
     "town": "Brombachtal",
+    "country": "DE",
     "latitude": 49.72916,
     "longitude": 8.9432,
     "holes": [
@@ -46794,6 +46959,7 @@
     "id": "pfaelzerwald_18",
     "name": "Golfplatz Pfälzerwald (GolfClub Pfälzerwald)",
     "town": "Waldfischbach-Burgalben",
+    "country": "DE",
     "latitude": 49.30014,
     "longitude": 7.66698,
     "holes": [
@@ -47036,6 +47202,7 @@
     "id": "pfalz_neustadt_18",
     "name": "Golf-Club Pfalz Neustadt a.d. Weinstraße e.V.",
     "town": "Neustadt-Geinsheim",
+    "country": "DE",
     "latitude": 49.3155,
     "longitude": 8.27006,
     "holes": [
@@ -47364,6 +47531,7 @@
     "id": "rhein_wied_18",
     "name": "Golf Club Rhein-Wied e.V.",
     "town": "Neuwied",
+    "country": "DE",
     "latitude": 50.46645,
     "longitude": 7.55756,
     "holes": [
@@ -47837,6 +48005,7 @@
     "id": "saarbruecken_18",
     "name": "Golfclub Saarbrücken e.V. (Golf-Club 1961 Saarbrücken e.V.)",
     "town": "Wallerfangen-Gisingen",
+    "country": "DE",
     "latitude": 49.34066,
     "longitude": 6.6631,
     "holes": [
@@ -48079,6 +48248,7 @@
     "id": "schloss_braunfels_18",
     "name": "Golf Club Schloss Braunfels e.V.",
     "town": "Braunfels",
+    "country": "DE",
     "latitude": 50.52132,
     "longitude": 8.36745,
     "holes": [
@@ -48458,6 +48628,7 @@
     "id": "spessart_18",
     "name": "Golf-Club Spessart e.V.",
     "town": "Bad Soden-Salmünster OT Alsberg",
+    "country": "DE",
     "latitude": 50.27306,
     "longitude": 9.44199,
     "holes": [
@@ -48756,6 +48927,7 @@
     "id": "stromberg_schindeldo_18",
     "name": "Golf-Club Stromberg-Schindeldorf e.V.",
     "town": "Stromberg",
+    "country": "DE",
     "latitude": 49.93029,
     "longitude": 7.77234,
     "holes": [
@@ -48943,6 +49115,7 @@
     "id": "suedeifel_18",
     "name": "Golfclub Südeifel",
     "town": "Baustert",
+    "country": "DE",
     "latitude": 49.97986,
     "longitude": 6.3767,
     "holes": [
@@ -49101,6 +49274,7 @@
     "id": "trier_18",
     "name": "Golf Club Trier e.V.",
     "town": "Ensch-Birkenheck",
+    "country": "DE",
     "latitude": 49.84346,
     "longitude": 6.81795,
     "holes": [
@@ -49538,6 +49712,7 @@
     "id": "unbenannt_18",
     "name": "Golf- und Land-Club Kronberg",
     "town": "Kronberg im Taunus",
+    "country": "DE",
     "latitude": 50.18913,
     "longitude": 8.51111,
     "holes": [
@@ -49860,6 +50035,7 @@
     "id": "unbenannt2_18",
     "name": "Golfclub Bad Wildungen",
     "town": "Bad Wildungen",
+    "country": "DE",
     "latitude": 51.10239,
     "longitude": 9.10366,
     "holes": [
@@ -50074,6 +50250,7 @@
     "id": "wendelinus_18",
     "name": "Wendelinus Golfpark St. Wendel",
     "town": "St. Wendel",
+    "country": "DE",
     "latitude": 49.47465,
     "longitude": 7.13101,
     "holes": [
@@ -50261,6 +50438,7 @@
     "id": "worms_18",
     "name": "Golfclub Worms e.V.",
     "town": "Hamm (Rhein)",
+    "country": "DE",
     "latitude": 49.75871,
     "longitude": 8.46691,
     "holes": [
@@ -50448,6 +50626,7 @@
     "id": "zierenberg_gut_esche_18",
     "name": "Golfclub Zierenberg Gut Escheberg e.V.",
     "town": "Zierenberg",
+    "country": "DE",
     "latitude": 51.39247,
     "longitude": 9.24594,
     "holes": [
@@ -50635,6 +50814,7 @@
     "id": "sommerfeld_18",
     "name": "Golfclub Lauterbach e.V. Schloss Sickendorf",
     "town": "Lauterbach",
+    "country": "DE",
     "latitude": 50.64121,
     "longitude": 9.34139,
     "holes": [
@@ -50821,6 +51001,7 @@
     "id": "hof_trages_18",
     "name": "Golfpark Trages",
     "town": "Freigericht",
+    "country": "DE",
     "latitude": 50.12094,
     "longitude": 9.08856,
     "holes": [
@@ -51035,6 +51216,7 @@
     "id": "am_katzberg_18",
     "name": "Golf am Katzberg (Golf am Katzberg GmbH)",
     "town": "Langenfeld",
+    "country": "DE",
     "latitude": 51.09884,
     "longitude": 6.93296,
     "holes": [
@@ -51393,6 +51575,7 @@
     "id": "am_kloster_kamp_18",
     "name": "Golfclub Am Kloster Kamp e.V.",
     "town": "Kamp-Lintfort",
+    "country": "DE",
     "latitude": 51.51133,
     "longitude": 6.52131,
     "holes": [
@@ -51679,6 +51862,7 @@
     "id": "auf_der_lausward_18",
     "name": "GSV Golf-Sport-Verein Düsseldorf e.V.",
     "town": "Düsseldorf",
+    "country": "DE",
     "latitude": 51.22413,
     "longitude": 6.73689,
     "holes": [
@@ -51865,6 +52049,7 @@
     "id": "bad_muenstereifel_18",
     "name": "Golf Bad Münstereifel",
     "town": "Bad Münstereifel",
+    "country": "DE",
     "latitude": 50.57173,
     "longitude": 6.72864,
     "holes": [
@@ -52111,6 +52296,7 @@
     "id": "bonn_st_augustin_18",
     "name": "Internationaler Golf Club Bonn e.V. (Golf Course Bonn",
     "town": "St. Augustin",
+    "country": "DE",
     "latitude": 50.75383,
     "longitude": 7.19854,
     "holes": [
@@ -52463,6 +52649,7 @@
     "id": "burg_overbach_18",
     "name": "Golfclub Burg Overbach e.V.",
     "town": "Much",
+    "country": "DE",
     "latitude": 50.91142,
     "longitude": 7.41348,
     "holes": [
@@ -52794,6 +52981,7 @@
     "id": "burg_ziel_18",
     "name": "Golfclub Burg Zievel e.V.",
     "town": "Mechernich",
+    "country": "DE",
     "latitude": 50.61914,
     "longitude": 6.72757,
     "holes": [
@@ -53068,6 +53256,7 @@
     "id": "dreibaeumen_18",
     "name": "Golfclub Dreibäumen e.V.",
     "town": "Hückeswagen",
+    "country": "DE",
     "latitude": 51.13756,
     "longitude": 7.28061,
     "holes": [
@@ -53482,6 +53671,7 @@
     "id": "dueren_18",
     "name": "Golfclub Düren e.V.",
     "town": "Düren",
+    "country": "DE",
     "latitude": 50.78092,
     "longitude": 6.43531,
     "holes": [
@@ -53668,6 +53858,7 @@
     "id": "duesseldorf_grafenbe_18",
     "name": "Golfclub Düsseldorf-Grafenberg e.V.",
     "town": "Düsseldorf",
+    "country": "DE",
     "latitude": 51.25334,
     "longitude": 6.84847,
     "holes": [
@@ -53938,6 +54129,7 @@
     "id": "elfrather_muehle_18",
     "name": "Golf & Country Club Elfrather Mühle e.V.",
     "town": "Krefeld",
+    "country": "DE",
     "latitude": 51.3807,
     "longitude": 6.61066,
     "holes": [
@@ -54296,6 +54488,7 @@
     "id": "erftaue_18",
     "name": "Golfclub Erftaue e.V.",
     "town": "Grevenbroich",
+    "country": "DE",
     "latitude": 51.02825,
     "longitude": 6.57355,
     "holes": [
@@ -54710,6 +54903,7 @@
     "id": "essen_heidhausen_18",
     "name": "Golfclub Essen-Heidhausen e.V.",
     "town": "Essen",
+    "country": "DE",
     "latitude": 51.36659,
     "longitude": 7.03078,
     "holes": [
@@ -54988,6 +55182,7 @@
     "id": "europaeischer_elmpte_18",
     "name": "Europäischer Golfclub Elmpter Wald e.V.",
     "town": "Niederkrüchten",
+    "country": "DE",
     "latitude": 51.1866,
     "longitude": 6.10803,
     "holes": [
@@ -55426,6 +55621,7 @@
     "id": "grenmuehle_18",
     "name": "Golf Club Grevenmühle",
     "town": "Ratingen",
+    "country": "DE",
     "latitude": 51.28299,
     "longitude": 6.93092,
     "holes": [
@@ -55844,6 +56040,7 @@
     "id": "gut_frielinghausen_18",
     "name": "Golfclub Gut Frielinghausen KG",
     "town": "Sprockhövel",
+    "country": "DE",
     "latitude": 51.31468,
     "longitude": 7.23511,
     "holes": [
@@ -56114,6 +56311,7 @@
     "id": "hubbelrath_18",
     "name": "Golf Club Hubbelrath (Land und Golf Club Düsseldorf e.V.)",
     "town": "Düsseldorf",
+    "country": "DE",
     "latitude": 51.25942,
     "longitude": 6.92613,
     "holes": [
@@ -56460,6 +56658,7 @@
     "id": "huenxerwald_18",
     "name": "Golfclub Hünxerwald e.V.",
     "town": "Hünxe",
+    "country": "DE",
     "latitude": 51.6285,
     "longitude": 6.80192,
     "holes": [
@@ -56791,6 +56990,7 @@
     "id": "hummelbachaue_18",
     "name": "Golfanlage Hummelbachaue",
     "town": "Neuss",
+    "country": "DE",
     "latitude": 51.16325,
     "longitude": 6.71641,
     "holes": [
@@ -57226,6 +57426,7 @@
     "id": "meerbusch_18",
     "name": "Golfclub Meerbusch e.V. (Golfpark Meerbusch)",
     "town": "Meerbusch",
+    "country": "DE",
     "latitude": 51.25364,
     "longitude": 6.66634,
     "holes": [
@@ -57392,6 +57593,7 @@
     "id": "mettmann_18",
     "name": "Golfclub Mettmann e.V.",
     "town": "Mettmann",
+    "country": "DE",
     "latitude": 51.27752,
     "longitude": 6.99102,
     "holes": [
@@ -57750,6 +57952,7 @@
     "id": "rittergut_birkhof_18",
     "name": "Golfclub Rittergut Birkhof e.V. (Golfpark Rittergut Birkhof)",
     "town": "Korschenbroich",
+    "country": "DE",
     "latitude": 51.17679,
     "longitude": 6.61287,
     "holes": [
@@ -58113,6 +58316,7 @@
     "id": "roemerhof_18",
     "name": "Golfclub Römerhof e.V.",
     "town": "Bornheim",
+    "country": "DE",
     "latitude": 50.73376,
     "longitude": 6.96328,
     "holes": [
@@ -58387,6 +58591,7 @@
     "id": "roettgersbach_18",
     "name": "Golfclub Röttgersbach e.V.",
     "town": "Duisburg",
+    "country": "DE",
     "latitude": 51.51227,
     "longitude": 6.8003,
     "holes": [
@@ -58546,6 +58751,7 @@
     "id": "schloss_georghausen_18",
     "name": "Golfclub Schloss Georghausen e.V.",
     "town": "Lindlar-Hommerich",
+    "country": "DE",
     "latitude": 50.99033,
     "longitude": 7.26461,
     "holes": [
@@ -58733,6 +58939,7 @@
     "id": "schloss_myllendonk_18",
     "name": "Golfclub Schloss Myllendonk e.V.",
     "town": "Korschenbroich",
+    "country": "DE",
     "latitude": 51.20741,
     "longitude": 6.49443,
     "holes": [
@@ -59176,6 +59383,7 @@
     "id": "und_sportpark_loherh_18",
     "name": "Golf- und Sportpark Loherhof",
     "town": "Geilenkirchen",
+    "country": "DE",
     "latitude": 50.96141,
     "longitude": 6.14753,
     "holes": [
@@ -59334,6 +59542,7 @@
     "id": "velbert_gut_kuhlenda_18",
     "name": "Golfclub Velbert",
     "town": "Velbert",
+    "country": "DE",
     "latitude": 51.32983,
     "longitude": 7.08335,
     "holes": [
@@ -59694,6 +59903,7 @@
     "id": "weselerwald_18",
     "name": "Golfclub Weselerwald e.V.",
     "town": "Schermbeck",
+    "country": "DE",
     "latitude": 51.71395,
     "longitude": 6.7248,
     "holes": [
@@ -59881,6 +60091,7 @@
     "id": "issum_niederrhein_18",
     "name": "Golfclub Issum-Niederrhein e.V.",
     "town": "Issum",
+    "country": "DE",
     "latitude": 51.53205,
     "longitude": 6.45685,
     "holes": [
@@ -60241,6 +60452,7 @@
     "id": "mg_wanlo_18",
     "name": "Golf Club Mönchengladbach-Wanlo e.V.",
     "town": "Mönchengladbach-Wanlo",
+    "country": "DE",
     "latitude": 51.09118,
     "longitude": 6.40359,
     "holes": [
@@ -60457,6 +60669,7 @@
     "id": "rhein_sieg_18",
     "name": "Golfclub Rhein-Sieg e.V.",
     "town": "Hennef (Sieg)",
+    "country": "DE",
     "latitude": 50.7545,
     "longitude": 7.27027,
     "holes": [
@@ -60779,6 +60992,7 @@
     "id": "schmitzhof_18",
     "name": "Golf- und Landclub Schmitzhof e.V.",
     "town": "Wegberg",
+    "country": "DE",
     "latitude": 51.15804,
     "longitude": 6.22152,
     "holes": [
@@ -61049,6 +61263,7 @@
     "id": "marienburger_18",
     "name": "Marienburger Golf-Club e.V.",
     "town": "Köln",
+    "country": "DE",
     "latitude": 50.88985,
     "longitude": 6.97405,
     "holes": [
@@ -61291,6 +61506,7 @@
     "id": "muelheim_an_der_ruhr_18",
     "name": "Golfclub Mülheim an der Ruhr e.V.",
     "town": "Mülheim an der Ruhr",
+    "country": "DE",
     "latitude": 51.36913,
     "longitude": 6.84391,
     "holes": [
@@ -61707,6 +61923,7 @@
     "id": "ahaus_18",
     "name": "Golf- und Landclub Ahaus e.V.",
     "town": "Ahaus-Alstätte",
+    "country": "DE",
     "latitude": 52.11168,
     "longitude": 6.91936,
     "holes": [
@@ -61949,6 +62166,7 @@
     "id": "bad_salzuflen_18",
     "name": "Golf- und Landclub Bad Salzuflen v. 1956 e.V.",
     "town": "Bad Salzuflen",
+    "country": "DE",
     "latitude": 52.10701,
     "longitude": 8.74939,
     "holes": [
@@ -62184,6 +62402,7 @@
     "id": "bielefelder_18",
     "name": "Bielefelder Golfclub e.V.",
     "town": "Bielefeld",
+    "country": "DE",
     "latitude": 52.02752,
     "longitude": 8.45793,
     "holes": [
@@ -62602,6 +62821,7 @@
     "id": "bochumer_18",
     "name": "Bochumer Golf Club e.V.",
     "town": "Bochum-Stiepel",
+    "country": "DE",
     "latitude": 51.42847,
     "longitude": 7.25853,
     "holes": [
@@ -62960,6 +63180,7 @@
     "id": "brilon_18",
     "name": "Golf Club Brilon e.V.",
     "town": "Brilon",
+    "country": "DE",
     "latitude": 51.38455,
     "longitude": 8.58963,
     "holes": [
@@ -63246,6 +63467,7 @@
     "id": "castrop_rauxel_frohl_18",
     "name": "Golfclub Castrop-Rauxel e.V. in Frohlinde",
     "town": "Castrop-Rauxel",
+    "country": "DE",
     "latitude": 51.53492,
     "longitude": 7.34491,
     "holes": [
@@ -63547,6 +63769,7 @@
     "id": "coesfeld_18",
     "name": "Golf- und Landclub Coesfeld e.V.",
     "town": "Coesfeld",
+    "country": "DE",
     "latitude": 51.9116,
     "longitude": 7.11402,
     "holes": [
@@ -63926,6 +64149,7 @@
     "id": "dortmunder_18",
     "name": "Dortmunder Golfclub e.V.",
     "town": "Dortmund",
+    "country": "DE",
     "latitude": 51.43556,
     "longitude": 7.4862,
     "holes": [
@@ -64368,6 +64592,7 @@
     "id": "gelsenkirchener_haus_18",
     "name": "Gelsenkirchener Golfclub Haus Leythe e.V.",
     "town": "Gelsenkirchen-Buer",
+    "country": "DE",
     "latitude": 51.56653,
     "longitude": 7.1015,
     "holes": [
@@ -64554,6 +64779,7 @@
     "id": "gut_berge_18",
     "name": "Golfclub Gut Berge Gevelsberg/Wetter e.V.",
     "town": "Gevelsberg",
+    "country": "DE",
     "latitude": 51.34703,
     "longitude": 7.36453,
     "holes": [
@@ -64884,6 +65110,7 @@
     "id": "gut_hahues_telgte_18",
     "name": "Golfclub Gut Hahues zu Telgte e.V.",
     "town": "Telgte",
+    "country": "DE",
     "latitude": 51.98339,
     "longitude": 7.84046,
     "holes": [
@@ -65168,6 +65395,7 @@
     "id": "hamm_18",
     "name": "Golfplatz Gut Drechen (Golfclub Hamm)",
     "town": "Hamm-Drechen",
+    "country": "DE",
     "latitude": 51.60198,
     "longitude": 7.82185,
     "holes": [
@@ -65470,6 +65698,7 @@
     "id": "heerhof_18",
     "name": "Golfclub Heerhof e.V.",
     "town": "Herford",
+    "country": "DE",
     "latitude": 52.12241,
     "longitude": 8.74277,
     "holes": [
@@ -65729,6 +65958,7 @@
     "id": "herdecke_18",
     "name": "Golfen in Herdecke",
     "town": "Herdecke",
+    "country": "DE",
     "latitude": 51.42555,
     "longitude": 7.44465,
     "holes": [
@@ -66031,6 +66261,7 @@
     "id": "jammertal_18",
     "name": "Golfanlage Jammertal",
     "town": "Datteln-Ahsen",
+    "country": "DE",
     "latitude": 51.68634,
     "longitude": 7.26558,
     "holes": [
@@ -66189,6 +66420,7 @@
     "id": "ladbergen_18",
     "name": "Golfclub Ladbergen e.V.",
     "town": "Ladbergen",
+    "country": "DE",
     "latitude": 52.13158,
     "longitude": 7.7741,
     "holes": [
@@ -66347,6 +66579,7 @@
     "id": "lippstadt_18",
     "name": "Golfclub Lippstadt e.V.",
     "town": "Lippstadt",
+    "country": "DE",
     "latitude": 51.69564,
     "longitude": 8.32787,
     "holes": [
@@ -66754,6 +66987,7 @@
     "id": "moehnesee_18",
     "name": "Golf Gut Köbbinghof (Golfclub Möhnesee)",
     "town": "Möhnesee",
+    "country": "DE",
     "latitude": 51.48904,
     "longitude": 8.19516,
     "holes": [
@@ -67056,6 +67290,7 @@
     "id": "muenster_tinnen_18",
     "name": "Golfclub Münster-Tinnen e.V.",
     "town": "Münster",
+    "country": "DE",
     "latitude": 51.8954,
     "longitude": 7.54564,
     "holes": [
@@ -67328,6 +67563,7 @@
     "id": "muenster_wilkinghege_18",
     "name": "Golfclub Münster-Wilkinghege e.V.",
     "town": "Münster",
+    "country": "DE",
     "latitude": 51.99213,
     "longitude": 7.58325,
     "holes": [
@@ -67630,6 +67866,7 @@
     "id": "paderborner_land_18",
     "name": "Golf Club Paderborner Land e.V.",
     "town": "Salzkotten",
+    "country": "DE",
     "latitude": 51.71417,
     "longitude": 8.60116,
     "holes": [
@@ -67844,6 +68081,7 @@
     "id": "ravensberger_land_18",
     "name": "Golfclub Ravensberger Land e.V.",
     "town": "Enger",
+    "country": "DE",
     "latitude": 52.10755,
     "longitude": 8.55283,
     "holes": [
@@ -68232,6 +68470,7 @@
     "id": "sauerland_18",
     "name": "Golfclub Sauerland e.V.",
     "town": "Arnsberg",
+    "country": "DE",
     "latitude": 51.42454,
     "longitude": 7.98001,
     "holes": [
@@ -68406,6 +68645,7 @@
     "id": "schloss_westerholt_18",
     "name": "Golfclub Schloss Westerholt e.V.",
     "town": "Herten-Westerholt",
+    "country": "DE",
     "latitude": 51.59361,
     "longitude": 7.08824,
     "holes": [
@@ -68877,6 +69117,7 @@
     "id": "schwarze_heide_bottr_18",
     "name": "Golfclub Schwarze Heide Bottrop-Kirchhellen e.V.",
     "town": "Bottrop-Kirchhellen",
+    "country": "DE",
     "latitude": 51.63348,
     "longitude": 6.91868,
     "holes": [
@@ -69208,6 +69449,7 @@
     "id": "senne_gut_welschof_18",
     "name": "Senne Golfclub Gut Welschof e.V.",
     "town": "Schloß Holte-Stukenbrock",
+    "country": "DE",
     "latitude": 51.89323,
     "longitude": 8.69671,
     "holes": [
@@ -69494,6 +69736,7 @@
     "id": "siegerland_18",
     "name": "Golfclub Siegerland e.V.",
     "town": "Kreuztal",
+    "country": "DE",
     "latitude": 50.95102,
     "longitude": 7.94414,
     "holes": [
@@ -69825,6 +70068,7 @@
     "id": "tecklenburgerland_18",
     "name": "Golfclub Tecklenburger Land e.V.",
     "town": "Tecklenburg",
+    "country": "DE",
     "latitude": 52.21795,
     "longitude": 7.78101,
     "holes": [
@@ -69983,6 +70227,7 @@
     "id": "uhlenberg_reken_18",
     "name": "Golfclub Uhlenberg Reken e.V.",
     "town": "Reken",
+    "country": "DE",
     "latitude": 51.81164,
     "longitude": 7.01334,
     "holes": [
@@ -70170,6 +70415,7 @@
     "id": "vestischer_recklingh_18",
     "name": "Vestischer Golfclub Recklinghausen e.V.",
     "town": "Recklinghausen",
+    "country": "DE",
     "latitude": 51.63745,
     "longitude": 7.15079,
     "holes": [
@@ -70501,6 +70747,7 @@
     "id": "wasserburg_anholt_18",
     "name": "Golf Club Wasserburg Anholt e.V.",
     "town": "Isselburg-Anholt",
+    "country": "DE",
     "latitude": 51.83898,
     "longitude": 6.4327,
     "holes": [
@@ -70897,6 +71144,7 @@
     "id": "wasserschloss_wester_18",
     "name": "Golfclub Wasserschloss Westerwinkel e.V.",
     "town": "Ascheberg-Herbern",
+    "country": "DE",
     "latitude": 51.73626,
     "longitude": 7.6414,
     "holes": [
@@ -71199,6 +71447,7 @@
     "id": "werl_18",
     "name": "Golfclub Werl e.V.",
     "town": "Werl",
+    "country": "DE",
     "latitude": 51.51495,
     "longitude": 7.88056,
     "holes": [
@@ -71402,6 +71651,7 @@
     "id": "werne_a_d_lippe_18",
     "name": "Golfplatz Werne a. d. Lippe",
     "town": "Werne",
+    "country": "DE",
     "latitude": 51.69417,
     "longitude": 7.59829,
     "holes": [
@@ -71704,6 +71954,7 @@
     "id": "weserbergland_18",
     "name": "Golfclub Weserbergland e.V.",
     "town": "Polle",
+    "country": "DE",
     "latitude": 51.88257,
     "longitude": 9.34302,
     "holes": [
@@ -72035,6 +72286,7 @@
     "id": "westheim_18",
     "name": "Golfclub Westheim e.V.",
     "town": "Marsberg-Westheim",
+    "country": "DE",
     "latitude": 51.5005,
     "longitude": 8.89393,
     "holes": [
@@ -72413,6 +72665,7 @@
     "id": "widukind_land_18",
     "name": "Golf-Club Widukind-Land e.V.",
     "town": "Bad Oeynhausen",
+    "country": "DE",
     "latitude": 52.16739,
     "longitude": 8.76619,
     "holes": [
@@ -72715,6 +72968,7 @@
     "id": "rheine_mesum_gut_win_18",
     "name": "Golfsportclub Rheine/Mesum e.V. (Gut Winterbrock)",
     "town": "Rheine",
+    "country": "DE",
     "latitude": 52.20873,
     "longitude": 7.46489,
     "holes": [
@@ -73113,6 +73367,7 @@
     "id": "haxterhoehe_18",
     "name": "Universitäts-Golfclub Paderborn e.V.",
     "town": "Paderborn",
+    "country": "DE",
     "latitude": 51.69531,
     "longitude": 8.78235,
     "holes": [
@@ -73539,6 +73794,7 @@
     "id": "an_goehrde_18",
     "name": "Golf Club an der Göhrde e.V.",
     "town": "Zernien",
+    "country": "DE",
     "latitude": 53.07847,
     "longitude": 10.89269,
     "holes": [
@@ -73830,6 +74086,7 @@
     "id": "bad_bevensen_18",
     "name": "Golf Club Bad Bevensen e.V.",
     "town": "Altenmedingen",
+    "country": "DE",
     "latitude": 53.10393,
     "longitude": 10.59422,
     "holes": [
@@ -74273,6 +74530,7 @@
     "id": "bad_salzdetfurth_hil_18",
     "name": "Golf-Club Bad Salzdetfurth-Hildesheim e.V.",
     "town": "Bad Salzdetfurth",
+    "country": "DE",
     "latitude": 52.06639,
     "longitude": 10.05424,
     "holes": [
@@ -74489,6 +74747,7 @@
     "id": "braunschweig_18",
     "name": "Golf-Klub Braunschweig e.V.",
     "town": "Braunschweig",
+    "country": "DE",
     "latitude": 52.24093,
     "longitude": 10.55232,
     "holes": [
@@ -74936,6 +75195,7 @@
     "id": "bremer_lesmona_18",
     "name": "Bremer Golfclub Lesmona e.V.",
     "town": "Bremen",
+    "country": "DE",
     "latitude": 53.15755,
     "longitude": 8.6891,
     "holes": [
@@ -75094,6 +75354,7 @@
     "id": "bremer_schweiz_18",
     "name": "Golf-Club Bremer Schweiz e.V.",
     "town": "Bremen",
+    "country": "DE",
     "latitude": 53.20758,
     "longitude": 8.59691,
     "holes": [
@@ -75309,6 +75570,7 @@
     "id": "buxtehude_18",
     "name": "Golf-Club Buxtehude",
     "town": "Buxtehude",
+    "country": "DE",
     "latitude": 53.42309,
     "longitude": 9.70797,
     "holes": [
@@ -75783,6 +76045,7 @@
     "id": "emstal_18",
     "name": "Golfclub Emstal e.V.",
     "town": "Lingen (Ems)",
+    "country": "DE",
     "latitude": 52.53745,
     "longitude": 7.27653,
     "holes": [
@@ -76141,6 +76404,7 @@
     "id": "euregio_18",
     "name": "Golfclub Euregio Bad Bentheim e.V.",
     "town": "Bad Bentheim",
+    "country": "DE",
     "latitude": 52.27066,
     "longitude": 7.15034,
     "holes": [
@@ -76328,6 +76592,7 @@
     "id": "gifhorn_18",
     "name": "Golfclub Gifhorn e.V.",
     "town": "Gifhorn",
+    "country": "DE",
     "latitude": 52.50457,
     "longitude": 10.49362,
     "holes": [
@@ -76716,6 +76981,7 @@
     "id": "gut_brettberg_18",
     "name": "Golfclub Gut Brettberg Lohne e.V.",
     "town": "Lohne (Oldenburger Münsterland, Niedersachsen)",
+    "country": "DE",
     "latitude": 52.64532,
     "longitude": 8.2347,
     "holes": [
@@ -77103,6 +77369,7 @@
     "id": "gutshof_papenburg_as_18",
     "name": "Golfclub Gutshof e.V. Papenburg-Aschendorf",
     "town": "Papenburg",
+    "country": "DE",
     "latitude": 53.05684,
     "longitude": 7.41716,
     "holes": [
@@ -77289,6 +77556,7 @@
     "id": "harz_18",
     "name": "Golf-Club Harz e.V.",
     "town": "Bad Harzburg",
+    "country": "DE",
     "latitude": 51.88537,
     "longitude": 10.53822,
     "holes": [
@@ -77633,6 +77901,7 @@
     "id": "hockenberg_18",
     "name": "Golf & Country Club Am Hockenberg",
     "town": "Seevetal",
+    "country": "DE",
     "latitude": 53.36806,
     "longitude": 9.97256,
     "holes": [
@@ -78000,6 +78269,7 @@
     "id": "hude_18",
     "name": "Golf in Hude e.V.",
     "town": "Hude",
+    "country": "DE",
     "latitude": 53.10554,
     "longitude": 8.42138,
     "holes": [
@@ -78243,6 +78513,7 @@
     "id": "koenigshof_sittensen_18",
     "name": "Golfclub Königshof Sittensen e.V.",
     "town": "Sittensen",
+    "country": "DE",
     "latitude": 53.2728,
     "longitude": 9.48312,
     "holes": [
@@ -78574,6 +78845,7 @@
     "id": "munster_18",
     "name": "Golf-Club Munster e.V.",
     "town": "Munster",
+    "country": "DE",
     "latitude": 52.99156,
     "longitude": 10.16665,
     "holes": [
@@ -78704,6 +78976,7 @@
     "id": "oldenburger_land_18",
     "name": "Golfclub Oldenburger Land e.V.",
     "town": "Hatten-Dingstede",
+    "country": "DE",
     "latitude": 53.03671,
     "longitude": 8.39398,
     "holes": [
@@ -79138,6 +79411,7 @@
     "id": "rittergut_rothenberg_18",
     "name": "Golfclub Rittergut Rothenberger Haus e.V.",
     "town": "Duderstadt",
+    "country": "DE",
     "latitude": 51.57626,
     "longitude": 10.36988,
     "holes": [
@@ -79380,6 +79654,7 @@
     "id": "salzgitter_liebenbur_18",
     "name": "Golf Club Salzgitter / Liebenburg e.V.",
     "town": "Salzgitter-Bad",
+    "country": "DE",
     "latitude": 52.03732,
     "longitude": 10.40152,
     "holes": [
@@ -79678,6 +79953,7 @@
     "id": "sieben_berge_18",
     "name": "Golfclub Sieben-Berge Rheden e.V.",
     "town": "Rheden / Gronau",
+    "country": "DE",
     "latitude": 52.05381,
     "longitude": 9.78938,
     "holes": [
@@ -79880,6 +80156,7 @@
     "id": "st_dionys_18",
     "name": "Golf Club St. Dionys e.V.",
     "town": "St. Dionys",
+    "country": "DE",
     "latitude": 53.32751,
     "longitude": 10.40624,
     "holes": [
@@ -80295,6 +80572,7 @@
     "id": "tietlingen_18",
     "name": "Golf Club Tietlingen e.V.",
     "town": "Walsrode",
+    "country": "DE",
     "latitude": 52.8711,
     "longitude": 9.65519,
     "holes": [
@@ -80609,6 +80887,7 @@
     "id": "varus_18",
     "name": "Golfclub Varus e.V.",
     "town": "Ostercappeln",
+    "country": "DE",
     "latitude": 52.40811,
     "longitude": 8.15903,
     "holes": [
@@ -80967,6 +81246,7 @@
     "id": "wildeshauser_geest_18",
     "name": "Golf-Club Wildeshauser Geest e.V.",
     "town": "Wildeshausen",
+    "country": "DE",
     "latitude": 52.91483,
     "longitude": 8.38526,
     "holes": [
@@ -81338,6 +81618,7 @@
     "id": "wilhelmshaven_friesl_18",
     "name": "Golfclub Wilhelmshaven-Friesland e.V.",
     "town": "Schortens",
+    "country": "DE",
     "latitude": 53.54936,
     "longitude": 8.03435,
     "holes": [
@@ -81708,6 +81989,7 @@
     "id": "wolfsburg_18",
     "name": "Golfclub Wolfsburg/Boldecker Land e.V.",
     "town": "Bokensdorf",
+    "country": "DE",
     "latitude": 52.4883,
     "longitude": 10.70038,
     "holes": [
@@ -82217,6 +82499,7 @@
     "id": "worpswede_18",
     "name": "Golfclub Worpswede e.V.",
     "town": "Vollersode",
+    "country": "DE",
     "latitude": 53.3558,
     "longitude": 8.90533,
     "holes": [
@@ -82375,6 +82658,7 @@
     "id": "wuemme_18",
     "name": "Golf Club Wümme e.V.",
     "town": "Scheeßel (Westerholz)",
+    "country": "DE",
     "latitude": 53.16202,
     "longitude": 9.3857,
     "holes": [
@@ -82589,6 +82873,7 @@
     "id": "altenhof_18",
     "name": "Golf Club Altenhof e.V.",
     "town": "Altenhof bei Eckernförde",
+    "country": "DE",
     "latitude": 54.43471,
     "longitude": 9.86954,
     "holes": [
@@ -83063,6 +83348,7 @@
     "id": "an_t_diek_18",
     "name": "Golfclub Insel Langeoog e.V.",
     "town": "Langeoog",
+    "country": "DE",
     "latitude": 53.74073,
     "longitude": 7.49779,
     "holes": [
@@ -83269,6 +83555,7 @@
     "id": "brodauer_muehle_18",
     "name": "Golfclub Brodauer Mühle e.V.",
     "town": "Gut Beusloe",
+    "country": "DE",
     "latitude": 54.12388,
     "longitude": 10.8653,
     "holes": [
@@ -83600,6 +83887,7 @@
     "id": "country_brunstorf_18",
     "name": "Golf und Country Club Brunstorf e.V.",
     "town": "Brunstorf",
+    "country": "DE",
     "latitude": 53.50089,
     "longitude": 10.43356,
     "holes": [
@@ -83999,6 +84287,7 @@
     "id": "country_hohwachter_b_18",
     "name": "Golf & Country Club Hohwachter Bucht e.V. (Betreiber: Golfanlage Hohwacht GmbH & Co. KG)",
     "town": "Hohwacht",
+    "country": "DE",
     "latitude": 54.30559,
     "longitude": 10.63412,
     "holes": [
@@ -84377,6 +84666,7 @@
     "id": "curau_18",
     "name": "Golf-Club Curau e.V.",
     "town": "Stockelsdorf-Curau",
+    "country": "DE",
     "latitude": 53.95244,
     "longitude": 10.63462,
     "holes": [
@@ -84676,6 +84966,7 @@
     "id": "deister_18",
     "name": "Golf Park am Deister e.V.",
     "town": "Bad Münder",
+    "country": "DE",
     "latitude": 52.1948,
     "longitude": 9.48446,
     "holes": [
@@ -84921,6 +85212,7 @@
     "id": "escheburg_18",
     "name": "Golf-Club Escheburg e.V.",
     "town": "Escheburg",
+    "country": "DE",
     "latitude": 53.46957,
     "longitude": 10.32242,
     "holes": [
@@ -85252,6 +85544,7 @@
     "id": "foerde_gluecksburg_18",
     "name": "Förde-Golf-Club e.V. Glücksburg",
     "town": "Glücksburg",
+    "country": "DE",
     "latitude": 54.83409,
     "longitude": 9.59332,
     "holes": [
@@ -85535,6 +85828,7 @@
     "id": "golfanlage_gut_wulfs_18",
     "name": "Golfanlage Gut Wulfsmühle",
     "town": "Tangstedt",
+    "country": "DE",
     "latitude": 53.69584,
     "longitude": 9.84635,
     "holes": [
@@ -85778,6 +86072,7 @@
     "id": "golfpark_soltau_18",
     "name": "Golfpark Soltau",
     "town": "Soltau",
+    "country": "DE",
     "latitude": 52.95949,
     "longitude": 9.83496,
     "holes": [
@@ -86008,6 +86303,7 @@
     "id": "golfpark_wagenfeld_18",
     "name": "Golfpark Wagenfeld",
     "town": "Wagenfeld",
+    "country": "DE",
     "latitude": 52.52712,
     "longitude": 8.56612,
     "holes": [
@@ -86252,6 +86548,7 @@
     "id": "green_eagle_18",
     "name": "Green Eagle Golf Courses",
     "town": "Winsen (Luhe)",
+    "country": "DE",
     "latitude": 53.32225,
     "longitude": 10.2286,
     "holes": [
@@ -86596,6 +86893,7 @@
     "id": "gut_uhlenhorst_18",
     "name": "Golf- & LandClub Gut Uhlenhorst gGmbH",
     "town": "Uhlenhorst",
+    "country": "DE",
     "latitude": 54.42168,
     "longitude": 10.14078,
     "holes": [
@@ -86890,6 +87188,7 @@
     "id": "gut_waldshagen_18",
     "name": "Golfclub Gut Waldshagen",
     "town": "Bösdorf",
+    "country": "DE",
     "latitude": 54.12514,
     "longitude": 10.455,
     "holes": [
@@ -87077,6 +87376,7 @@
     "id": "hamburg_ahrensburg_18",
     "name": "Golfclub Hamburg-Ahrensburg e.V.",
     "town": "Ahrensburg",
+    "country": "DE",
     "latitude": 53.67634,
     "longitude": 10.20222,
     "holes": [
@@ -87447,6 +87747,7 @@
     "id": "hamburg_holm_18",
     "name": "Golf Club Hamburg-Holm e.V.",
     "town": "Holm",
+    "country": "DE",
     "latitude": 53.62542,
     "longitude": 9.7094,
     "holes": [
@@ -87753,6 +88054,7 @@
     "id": "hamburg_oberalster_18",
     "name": "Golfclub Hamburg-Oberalster",
     "town": "Tangstedt-Wilstedt",
+    "country": "DE",
     "latitude": 53.74668,
     "longitude": 10.08034,
     "holes": [
@@ -88084,6 +88386,7 @@
     "id": "hamburg_walddoerfer_18",
     "name": "Golfclub Hamburg-Walddörfer e.V.",
     "town": "Ammersbek",
+    "country": "DE",
     "latitude": 53.68333,
     "longitude": 10.18602,
     "holes": [
@@ -88476,6 +88779,7 @@
     "id": "hamburger_land_hittf_18",
     "name": "Hamburger Land- und Golf-Club Hittfeld e.V.",
     "town": "Seevetal (Hittfeld)",
+    "country": "DE",
     "latitude": 53.39749,
     "longitude": 9.95448,
     "holes": [
@@ -88634,6 +88938,7 @@
     "id": "hamelner_18",
     "name": "Hamelner Golfclub e.V.",
     "town": "Aerzen (Schloss Schwöbber)",
+    "country": "DE",
     "latitude": 52.06593,
     "longitude": 9.25667,
     "holes": [
@@ -88850,6 +89155,7 @@
     "id": "hoisdorf_18",
     "name": "Golf-Club Hoisdorf e.V.",
     "town": "Hoisdorf",
+    "country": "DE",
     "latitude": 53.63397,
     "longitude": 10.33955,
     "holes": [
@@ -89137,6 +89443,7 @@
     "id": "jersbek_18",
     "name": "Golf-Club Jersbek e.V.",
     "town": "Jersbek",
+    "country": "DE",
     "latitude": 53.74367,
     "longitude": 10.23398,
     "holes": [
@@ -89491,6 +89798,7 @@
     "id": "kuesten_hohe_klint_c_18",
     "name": "Küsten-Golfclub \"Hohe Klint\" Cuxhaven e.V.",
     "town": "Cuxhaven",
+    "country": "DE",
     "latitude": 53.80284,
     "longitude": 8.59674,
     "holes": [
@@ -89829,6 +90137,7 @@
     "id": "morsum_auf_sylt_18",
     "name": "Golfclub Morsum auf Sylt e.V.",
     "town": "Sylt OT Morsum",
+    "country": "DE",
     "latitude": 54.86591,
     "longitude": 8.4569,
     "holes": [
@@ -90160,6 +90469,7 @@
     "id": "oldenburgischer_18",
     "name": "Oldenburgischer Golfclub e.V.",
     "town": "Rastede",
+    "country": "DE",
     "latitude": 53.27574,
     "longitude": 8.1645,
     "holes": [
@@ -90604,6 +90914,7 @@
     "id": "osnabruecker_18",
     "name": "Osnabrücker Golf Club e.V.",
     "town": "Bissendorf",
+    "country": "DE",
     "latitude": 52.28966,
     "longitude": 8.19854,
     "holes": [
@@ -90927,6 +91238,7 @@
     "id": "reinfeld_18",
     "name": "Golfclub Reinfeld e.V.",
     "town": "Reinfeld",
+    "country": "DE",
     "latitude": 53.84775,
     "longitude": 10.50643,
     "holes": [
@@ -91258,6 +91570,7 @@
     "id": "rethmar_18",
     "name": "Rethmar Golf",
     "town": "Sehnde",
+    "country": "DE",
     "latitude": 52.30251,
     "longitude": 9.99946,
     "holes": [
@@ -91664,6 +91977,7 @@
     "id": "sachsenwald_18",
     "name": "Golf-Club am Sachsenwald e.V.",
     "town": "Dassendorf",
+    "country": "DE",
     "latitude": 53.50193,
     "longitude": 10.37505,
     "holes": [
@@ -91995,6 +92309,7 @@
     "id": "segeberg_gut_wensin_18",
     "name": "Golfclub Segeberg",
     "town": "Wensin",
+    "country": "DE",
     "latitude": 53.98726,
     "longitude": 10.41321,
     "holes": [
@@ -92437,6 +92752,7 @@
     "id": "steinhuder_meer_18",
     "name": "Golf Park Steinhuder Meer e.V.",
     "town": "Neustadt (Rbge.)",
+    "country": "DE",
     "latitude": 52.4985,
     "longitude": 9.28956,
     "holes": [
@@ -92834,6 +93150,7 @@
     "id": "an_schlei_18",
     "name": "Golf-Club an der Schlei e.V.",
     "town": "Güby",
+    "country": "DE",
     "latitude": 54.48974,
     "longitude": 9.667,
     "holes": [
@@ -93277,6 +93594,7 @@
     "id": "golfpark_krogaspe_18",
     "name": "Öffentlicher Golfpark Krogaspe GmbH & Co. KG",
     "town": "Krogaspe",
+    "country": "DE",
     "latitude": 54.11616,
     "longitude": 9.92647,
     "holes": [
@@ -93747,6 +94065,7 @@
     "id": "golfresort_strandgru_18",
     "name": "Golfresort Strandgrün Timmendorfer Strand (Golfanlage Seeschlösschen Timmendorfer Strand GmbH & Co.KG)",
     "town": "Timmendorfer Strand",
+    "country": "DE",
     "latitude": 54.00218,
     "longitude": 10.74872,
     "holes": [
@@ -94125,6 +94444,7 @@
     "id": "gut_waldhof_18",
     "name": "Golfclub Hamburg Gut Waldhof",
     "town": "Kisdorf",
+    "country": "DE",
     "latitude": 53.81339,
     "longitude": 10.0912,
     "holes": [
@@ -94439,6 +94759,7 @@
     "id": "hamburger_falkenstei_18",
     "name": "Hamburger Golf-Club e.V. Falkenstein",
     "town": "Hamburg",
+    "country": "DE",
     "latitude": 53.57355,
     "longitude": 9.76784,
     "holes": [
@@ -94942,6 +95263,7 @@
     "id": "marine_sylt_18",
     "name": "Marine Golf Club Sylt eG",
     "town": "Sylt / Tinnum",
+    "country": "DE",
     "latitude": 54.92438,
     "longitude": 8.34154,
     "holes": [
@@ -95296,6 +95618,7 @@
     "id": "maritim_golfpark_ost_18",
     "name": "Maritim Golfpark Ostsee",
     "town": "Warnsdorf / Ratekau",
+    "country": "DE",
     "latitude": 53.96873,
     "longitude": 10.8077,
     "holes": [
@@ -95594,6 +95917,7 @@
     "id": "mittelholsteinischer_18",
     "name": "Mittelholsteinischer Golf-Club Aukrug e. V.",
     "town": "Aukrug-Bargfeld",
+    "country": "DE",
     "latitude": 54.05842,
     "longitude": 9.78766,
     "holes": [
@@ -95983,6 +96307,7 @@
     "id": "nordseee_sankt_peter_18",
     "name": "Nordsee-Golfclub St. Peter-Ording e.V.",
     "town": "Sankt Peter-Ording",
+    "country": "DE",
     "latitude": 54.28115,
     "longitude": 8.6774,
     "holes": [
@@ -96327,6 +96652,7 @@
     "id": "wentorf_reinbeker_18",
     "name": "Wentorf-Reinbeker Golf-Club e.V.",
     "town": "Wentorf",
+    "country": "DE",
     "latitude": 53.50042,
     "longitude": 10.2659,
     "holes": [
@@ -96679,6 +97005,7 @@
     "id": "wulfener_hals_18",
     "name": "Golf Club Fehmarn e.V. (Golfpark Fehmarn, Wulfener Hals)",
     "town": "Fehmarn",
+    "country": "DE",
     "latitude": 54.40587,
     "longitude": 11.1668,
     "holes": [
@@ -97031,6 +97358,7 @@
     "id": "red_quickborn_18",
     "name": "Red Golf Quickborn",
     "town": "Quickborn",
+    "country": "DE",
     "latitude": 53.72317,
     "longitude": 9.92943,
     "holes": [
@@ -97189,6 +97517,7 @@
     "id": "gut_kaden_18",
     "name": "Gut Kaden Golf und Land Club",
     "town": "Alveslohe",
+    "country": "DE",
     "latitude": 53.78605,
     "longitude": 9.95468,
     "holes": [
@@ -97631,6 +97960,7 @@
     "id": "suelfeld_18",
     "name": "Golf-Park Sülfeld",
     "town": "Sülfeld",
+    "country": "DE",
     "latitude": 53.78736,
     "longitude": 10.22917,
     "holes": [
@@ -97847,6 +98177,7 @@
     "id": "baltic_hills_18",
     "name": "Baltic Hills Golf Usedom",
     "town": "Korswandt",
+    "country": "DE",
     "latitude": 53.91228,
     "longitude": 14.15942,
     "holes": [
@@ -98061,6 +98392,7 @@
     "id": "berliner_gatow_18",
     "name": "Berliner Golf Club Gatow e.V.",
     "town": "Berlin",
+    "country": "DE",
     "latitude": 52.46525,
     "longitude": 13.14742,
     "holes": [
@@ -98476,6 +98808,7 @@
     "id": "berliner_stolper_hei_18",
     "name": "Berliner Golfclub Stolper Heide e.V.",
     "town": "Hohen Neuendorf OT Stolpe",
+    "country": "DE",
     "latitude": 52.64798,
     "longitude": 13.25987,
     "holes": [
@@ -98820,6 +99153,7 @@
     "id": "resort_berlin_pankow_18",
     "name": "Golf Resort Berlin Pankow",
     "town": "Berlin",
+    "country": "DE",
     "latitude": 52.5871,
     "longitude": 13.47063,
     "holes": [
@@ -99090,6 +99424,7 @@
     "id": "fontane_course_18",
     "name": "Märkischer Golfclub Potsdam (Märkische Golfland GmbH)",
     "town": "Werder (OT Kemnitz)",
+    "country": "DE",
     "latitude": 52.41427,
     "longitude": 12.86612,
     "holes": [
@@ -99436,6 +99771,7 @@
     "id": "chemnitz_18",
     "name": "Golfclub Chemnitz e.V.",
     "town": "Chemnitz",
+    "country": "DE",
     "latitude": 50.76686,
     "longitude": 12.89158,
     "holes": [
@@ -99846,6 +100182,7 @@
     "id": "country_schloss_krug_18",
     "name": "Golf- und Country Club Schloss Krugsdorf e.V.",
     "town": "Krugsdorf",
+    "country": "DE",
     "latitude": 53.51748,
     "longitude": 14.07712,
     "holes": [
@@ -100090,6 +100427,7 @@
     "id": "dresden_elbflorenz_18",
     "name": "Golfclub Dresden Elbflorenz e.V.",
     "town": "Bannewitz OT Possendorf",
+    "country": "DE",
     "latitude": 50.9751,
     "longitude": 13.7021,
     "holes": [
@@ -100448,6 +100786,7 @@
     "id": "erfurt_18",
     "name": "Golf Club Erfurt e. V.",
     "town": "Erfurt-Schaderode",
+    "country": "DE",
     "latitude": 51.00841,
     "longitude": 10.9158,
     "holes": [
@@ -100837,6 +101176,7 @@
     "id": "gera_18",
     "name": "Golfclub Gera e.V.",
     "town": "Harth-Pöllnitz OT Burkersdorf",
+    "country": "DE",
     "latitude": 50.78731,
     "longitude": 12.00197,
     "holes": [
@@ -101195,6 +101535,7 @@
     "id": "golfanlage_talsperre_18",
     "name": "Golfclub Talsperre Pöhl e.V.",
     "town": "Pöhl/Möschwitz",
+    "country": "DE",
     "latitude": 50.52275,
     "longitude": 12.1952,
     "holes": [
@@ -101425,6 +101766,7 @@
     "id": "golfanlage_ullersdor_18",
     "name": "Golfanlage Dresden Ullersdorf",
     "town": "Ullersdorf",
+    "country": "DE",
     "latitude": 51.07361,
     "longitude": 13.89691,
     "holes": [
@@ -101756,6 +102098,7 @@
     "id": "golfpark_dessau_18",
     "name": "Golfclub Dessau e. V. (Golf-Park Dessau)",
     "town": "Dessau-Roßlau",
+    "country": "DE",
     "latitude": 51.82667,
     "longitude": 12.20426,
     "holes": [
@@ -102115,6 +102458,7 @@
     "id": "kallin_18",
     "name": "Golfclub Kallin e.V.",
     "town": "Nauen OT Börnicke",
+    "country": "DE",
     "latitude": 52.69617,
     "longitude": 12.9723,
     "holes": [
@@ -102559,6 +102903,7 @@
     "id": "land_berlin_wannsee_18",
     "name": "Golf- und Land-Club Berlin-Wannsee e.V.",
     "town": "Berlin",
+    "country": "DE",
     "latitude": 52.41063,
     "longitude": 13.13002,
     "holes": [
@@ -102993,6 +103338,7 @@
     "id": "magdeburg_18",
     "name": "GCM Golfclub Magdeburg e.V.",
     "town": "Magdeburg",
+    "country": "DE",
     "latitude": 52.15059,
     "longitude": 11.68663,
     "holes": [
@@ -103351,6 +103697,7 @@
     "id": "markkleeberg_see_18",
     "name": "Golfclub Markkleeberg am See e.V.",
     "town": "Markkleeberg",
+    "country": "DE",
     "latitude": 51.27114,
     "longitude": 12.35178,
     "holes": [
@@ -103554,6 +103901,7 @@
     "id": "platz_duebener_heide_18",
     "name": "1. Golfclub Leipzig e.V.",
     "town": "Zschepplin OT Hohenprießnitz",
+    "country": "DE",
     "latitude": 51.52531,
     "longitude": 12.57135,
     "holes": [
@@ -103869,6 +104217,7 @@
     "id": "plauen_18",
     "name": "Golfclub Plauen e.V.",
     "town": "Plauen-Steinsdorf",
+    "country": "DE",
     "latitude": 50.56778,
     "longitude": 12.13626,
     "holes": [
@@ -104168,6 +104517,7 @@
     "id": "prenden_18",
     "name": "Golfclub Berlin Prenden (Golfplatz Prenden AG)",
     "town": "Wandlitz OT Prenden",
+    "country": "DE",
     "latitude": 52.78484,
     "longitude": 13.56809,
     "holes": [
@@ -104450,6 +104800,7 @@
     "id": "resort_semlin_see_18",
     "name": "Golf- und Landclub Semlin am See e.V. (Golfresort Semlin am See)",
     "town": "Semlin",
+    "country": "DE",
     "latitude": 52.64172,
     "longitude": 12.39848,
     "holes": [
@@ -104772,6 +105123,7 @@
     "id": "schloss_ranzow_18",
     "name": "Golf Schloss Ranzow",
     "town": "Lohme/Rügen (OT Ranzow)",
+    "country": "DE",
     "latitude": 54.58012,
     "longitude": 13.62804,
     "holes": [
@@ -105074,6 +105426,7 @@
     "id": "teschow_18",
     "name": "Golfclub Schloss Teschow e.V.",
     "town": "Teschow",
+    "country": "DE",
     "latitude": 53.79376,
     "longitude": 12.63557,
     "holes": [
@@ -105288,6 +105641,7 @@
     "id": "tessin_18",
     "name": "Golfclub Tessin e.V.",
     "town": "Tessin",
+    "country": "DE",
     "latitude": 54.03662,
     "longitude": 12.46981,
     "holes": [
@@ -105619,6 +105973,7 @@
     "id": "wall_18",
     "name": "Golf in Wall",
     "town": "Wall",
+    "country": "DE",
     "latitude": 52.82837,
     "longitude": 12.96354,
     "holes": [
@@ -105825,6 +106180,7 @@
     "id": "mecklenburg_strelitz_18",
     "name": "Golfclub Mecklenburg-Strelitz e. V.",
     "town": "Groß Nemerow OT Tollenseheim",
+    "country": "DE",
     "latitude": 53.47032,
     "longitude": 13.19964,
     "holes": [
@@ -106041,6 +106397,7 @@
     "id": "golfpark_schloss_wil_18",
     "name": "Golfpark Schloss Wilkendorf",
     "town": "Altlandsberg – Wilkendorf",
+    "country": "DE",
     "latitude": 52.61844,
     "longitude": 13.91164,
     "holes": [
@@ -106441,6 +106798,7 @@
     "id": "hanseatischer_greifs_18",
     "name": "Hanseatischer Golfclub Greifswald e.V.",
     "town": "Greifswald",
+    "country": "DE",
     "latitude": 54.10169,
     "longitude": 13.33537,
     "holes": [
@@ -106635,6 +106993,7 @@
     "id": "lausitzer_18",
     "name": "Lausitzer Golfclub e.V.",
     "town": "Neuhausen/Spree (OT Drieschnitz-Kahsel)",
+    "country": "DE",
     "latitude": 51.65983,
     "longitude": 14.4732,
     "holes": [
@@ -106851,6 +107210,7 @@
     "id": "ostsee_resort_witten_18",
     "name": "Ostsee Golf Resort Wittenbeck (Meisterschaftsplatz Eikhof)",
     "town": "Wittenbeck",
+    "country": "DE",
     "latitude": 54.12428,
     "longitude": 11.78275,
     "holes": [
@@ -107209,6 +107569,7 @@
     "id": "potsdamer_18",
     "name": "Potsdamer Golf-Club e.V.",
     "town": "Ketzin (OT Tremmen)",
+    "country": "DE",
     "latitude": 52.50557,
     "longitude": 12.8196,
     "holes": [
@@ -107463,6 +107824,7 @@
     "id": "thueringer_drei_glei_18",
     "name": "Thüringer Golfclub \"Drei Gleichen\" Mühlberg e.V.",
     "town": "Drei Gleichen OT Mühlberg",
+    "country": "DE",
     "latitude": 50.86995,
     "longitude": 10.80128,
     "holes": [
@@ -107794,6 +108156,7 @@
     "id": "winstongolf_18",
     "name": "WINSTONgolf GmbH",
     "town": "Gneven OT Vorbeck",
+    "country": "DE",
     "latitude": 53.65213,
     "longitude": 11.59431,
     "holes": [
@@ -108225,6 +108588,7 @@
     "id": "wissmannshof_18",
     "name": "Gut Wissmannshof Resort Course (Sport- und Golf-Resort Gut Wissmannshof GmbH)",
     "town": "Staufenberg",
+    "country": "DE",
     "latitude": 51.38373,
     "longitude": 9.58227,
     "holes": [
@@ -108525,6 +108889,7 @@
     "id": "nationalpark_18",
     "name": "Golfclub am Nationalpark Bayerischer Wald e.V.",
     "town": "St. Oswald",
+    "country": "DE",
     "latitude": 48.87645,
     "longitude": 13.44399,
     "holes": [
@@ -108739,6 +109104,7 @@
     "id": "passau_rassbach_18",
     "name": "Donau Golf Club Passau-Raßbach e.V.",
     "town": "Thyrnau",
+    "country": "DE",
     "latitude": 48.60789,
     "longitude": 13.55607,
     "holes": [
@@ -109123,6 +109489,7 @@
     "id": "gerhelm_18",
     "name": "Golfclub Gerhelm, Nürnberger Land e.V.",
     "town": "Velden",
+    "country": "DE",
     "latitude": 49.61838,
     "longitude": 11.46022,
     "holes": [
@@ -109483,6 +109850,7 @@
     "id": "isarwinkel_18",
     "name": "Golfclub Isarwinkel e.V.",
     "town": "Bad Tölz",
+    "country": "DE",
     "latitude": 47.75483,
     "longitude": 11.58565,
     "holes": [
@@ -109669,6 +110037,7 @@
     "id": "woerthsee_18",
     "name": "Golfclub Wörthsee e.V.",
     "town": "Wörthsee",
+    "country": "DE",
     "latitude": 48.0807,
     "longitude": 11.21827,
     "holes": [
@@ -110027,6 +110396,7 @@
     "id": "ruhpolding_18",
     "name": "Golfclub Ruhpolding e.V.",
     "town": "Ruhpolding",
+    "country": "DE",
     "latitude": 47.74978,
     "longitude": 12.67006,
     "holes": [
@@ -110442,6 +110812,7 @@
     "id": "geiselwind_18",
     "name": "Golfclub Steigerwald in Geiselwind e.V.",
     "town": "Geiselwind",
+    "country": "DE",
     "latitude": 49.78141,
     "longitude": 10.47408,
     "holes": [
@@ -110772,6 +111143,7 @@
     "id": "rohrenfeld_18",
     "name": "Wittelsbacher Golfclub Rohrenfeld",
     "town": "Neuburg an der Donau",
+    "country": "DE",
     "latitude": 48.72511,
     "longitude": 11.26356,
     "holes": [
@@ -111123,6 +111495,7 @@
     "id": "bamberg_18",
     "name": "Golfanlage Gut Leimershof (OSM: Golfclub Bamberg)",
     "town": "Breitengüßbach",
+    "country": "DE",
     "latitude": 49.98799,
     "longitude": 10.97196,
     "holes": [
@@ -111511,6 +111884,7 @@
     "id": "iffeldorf_18",
     "name": "Golfanlage Iffeldorf",
     "town": "Iffeldorf",
+    "country": "DE",
     "latitude": 47.7739,
     "longitude": 11.35117,
     "holes": [
@@ -111730,6 +112104,7 @@
     "id": "lederbach_18",
     "name": "Golfplatz Lederbach (Quellness & Golf Resort Bad Griesbach)",
     "town": "Bad Griesbach",
+    "country": "DE",
     "latitude": 48.46802,
     "longitude": 13.16964,
     "holes": [
@@ -112088,6 +112463,7 @@
     "id": "deggendorf_18",
     "name": "Deggendorfer Golfclub e.V.",
     "town": "Schaufling",
+    "country": "DE",
     "latitude": 48.87948,
     "longitude": 13.08357,
     "holes": [
@@ -112504,6 +112880,7 @@
     "id": "st_eurach_18",
     "name": "St. Eurach Land- und Golfclub e.V.",
     "town": "Iffeldorf",
+    "country": "DE",
     "latitude": 47.78791,
     "longitude": 11.34104,
     "holes": [
@@ -112910,6 +113287,7 @@
     "id": "rottbach_18",
     "name": "Golfanlage Rottbach (Golfclub Rottbach e.V.)",
     "town": "Rottbach (Maisach, Landkreis Fürstenfeldbruck)",
+    "country": "DE",
     "latitude": 48.2492,
     "longitude": 11.26088,
     "holes": [
@@ -113161,6 +113539,7 @@
     "id": "abenberg_18",
     "name": "Golfclub Abenberg e.V. (Verbands-Nr. 8801)",
     "town": "Abenberg",
+    "country": "DE",
     "latitude": 49.25487,
     "longitude": 10.97428,
     "holes": [
@@ -113491,6 +113870,7 @@
     "id": "gut_huehnerhof_loch_18",
     "name": "Golfpark Gut Hühnerhof (18-Loch-Platz)",
     "town": "Gründau-Gettenbach",
+    "country": "DE",
     "latitude": 50.22646,
     "longitude": 9.13168,
     "holes": [
@@ -113845,6 +114225,7 @@
     "id": "bensheim_18",
     "name": "Golf-Club Bensheim e.V.",
     "town": "Bensheim",
+    "country": "DE",
     "latitude": 49.66601,
     "longitude": 8.59356,
     "holes": [
@@ -114284,6 +114665,7 @@
     "id": "bad_nauheim_18",
     "name": "Golf-Club Bad Nauheim e.V.",
     "town": "Bad Nauheim",
+    "country": "DE",
     "latitude": 50.37527,
     "longitude": 8.73257,
     "holes": [
@@ -114442,6 +114824,7 @@
     "id": "am_donnersberg_18",
     "name": "Golfclub am Donnersberg e.V.",
     "town": "Börrstadt",
+    "country": "DE",
     "latitude": 49.58399,
     "longitude": 7.92551,
     "holes": [
@@ -114712,6 +115095,7 @@
     "id": "weissensberg_18",
     "name": "Golfclub Bodensee Weißensberg e.V.",
     "town": "Weißensberg",
+    "country": "DE",
     "latitude": 47.59584,
     "longitude": 9.72414,
     "holes": [
@@ -115082,6 +115466,7 @@
     "id": "winnerod_18",
     "name": "Golf-Park Winnerod",
     "town": "Winnerod",
+    "country": "DE",
     "latitude": 50.60679,
     "longitude": 8.86522,
     "holes": [
@@ -115516,6 +115901,7 @@
     "id": "velderhof_18",
     "name": "Golf & Country Club Velderhof e.V.",
     "town": "Pulheim",
+    "country": "DE",
     "latitude": 51.04606,
     "longitude": 6.75242,
     "holes": [
@@ -115887,6 +116273,7 @@
     "id": "lohersand_18",
     "name": "Golf Club Lohersand e.V.",
     "town": "Sorgbrück",
+    "country": "DE",
     "latitude": 54.35231,
     "longitude": 9.54381,
     "holes": [
@@ -116301,6 +116688,7 @@
     "id": "grossensee_18",
     "name": "Golf-Club Großensee e.V. (Club-Nr. 2232)",
     "town": "Großensee",
+    "country": "DE",
     "latitude": 53.6077,
     "longitude": 10.32539,
     "holes": [
@@ -116833,6 +117221,7 @@
     "id": "golfresort_weimarer_18",
     "name": "GolfResort Weimarer Land (Spa & GolfResort Weimarer Land)",
     "town": "Blankenhain",
+    "country": "DE",
     "latitude": 50.87725,
     "longitude": 11.34005,
     "holes": [
@@ -117140,6 +117529,7 @@
     "id": "rittergut_hedwigsbur_18",
     "name": "Golfclub Rittergut Hedwigsburg e.V.",
     "town": "Kissenbrück",
+    "country": "DE",
     "latitude": 52.11592,
     "longitude": 10.5867,
     "holes": [
@@ -117450,6 +117840,7 @@
     "id": "golfpark_hainhaus_18",
     "name": "Golfpark Hainhaus",
     "town": "Langenhagen",
+    "country": "DE",
     "latitude": 52.49078,
     "longitude": 9.76621,
     "holes": [
@@ -117666,6 +118057,7 @@
     "id": "marienfeld_18",
     "name": "Golf Club Marienfeld",
     "town": "Marienfeld",
+    "country": "DE",
     "latitude": 51.95478,
     "longitude": 8.25509,
     "holes": [
@@ -117997,6 +118389,7 @@
     "id": "puschendorf_18",
     "name": "Golfanlage Puschendorf",
     "town": "Puschendorf",
+    "country": "DE",
     "latitude": 49.53153,
     "longitude": 10.82535,
     "holes": [
@@ -118268,6 +118661,7 @@
     "id": "oeffentliche_sportan_18",
     "name": "KölnGolf (Öffentliche Golfanlage Roggendorf, Kölner Sportstätten GmbH)",
     "town": "Köln",
+    "country": "DE",
     "latitude": 51.05245,
     "longitude": 6.84179,
     "holes": [
@@ -118655,6 +119049,7 @@
     "id": "borghees_18",
     "name": "Golfclub Borghees e.V. (Golfplatz Borghees GmbH)",
     "town": "Emmerich am Rhein",
+    "country": "DE",
     "latitude": 51.85971,
     "longitude": 6.20495,
     "holes": [
@@ -118842,6 +119237,7 @@
     "id": "buesum_18",
     "name": "Golfclub Büsum Dithmarschen e.V.",
     "town": "Büsum-Warwerort",
+    "country": "DE",
     "latitude": 54.1388,
     "longitude": 8.94469,
     "holes": [
@@ -119200,6 +119596,7 @@
     "id": "kitzeberg_18",
     "name": "Golf-Club Kitzeberg e.V.",
     "town": "Heikendorf",
+    "country": "DE",
     "latitude": 54.35756,
     "longitude": 10.19816,
     "holes": [
@@ -119643,6 +120040,7 @@
     "id": "lutzhorn_18",
     "name": "Golf Club Lutzhorn e.V.",
     "town": "Lutzhorn",
+    "country": "DE",
     "latitude": 53.85294,
     "longitude": 9.78636,
     "holes": [
@@ -119883,6 +120281,7 @@
     "id": "ploener_see_18",
     "name": "Golfplatz Plöner See",
     "town": "Bosau/Thürk",
+    "country": "DE",
     "latitude": 54.10929,
     "longitude": 10.50942,
     "holes": [
@@ -120097,6 +120496,7 @@
     "id": "am_harrl_18",
     "name": "Golfclub Am Harrl e. V.",
     "town": "Bad Eilsen",
+    "country": "DE",
     "latitude": 52.23782,
     "longitude": 9.08535,
     "holes": [
@@ -120367,6 +120767,7 @@
     "id": "einbeck_18",
     "name": "Golf und Country Club Leinetal Einbeck e.V.",
     "town": "Einbeck",
+    "country": "DE",
     "latitude": 51.79064,
     "longitude": 9.8913,
     "holes": [
@@ -120695,6 +121096,7 @@
     "id": "syke_18",
     "name": "Golfclub Syke e.V.",
     "town": "Syke-Okel",
+    "country": "DE",
     "latitude": 52.94176,
     "longitude": 8.85302,
     "holes": [
@@ -120995,6 +121397,7 @@
     "id": "herzogenaurach_18",
     "name": "Golf-Club Herzogenaurach e.V.",
     "town": "Herzogenaurach (Burgstall)",
+    "country": "DE",
     "latitude": 49.55456,
     "longitude": 10.88723,
     "holes": [
@@ -121411,6 +121814,7 @@
     "id": "renneshof_18",
     "name": "Golfpark Renneshof",
     "town": "Willich-Anrath",
+    "country": "DE",
     "latitude": 51.28906,
     "longitude": 6.4835,
     "holes": [
@@ -121626,6 +122030,7 @@
     "id": "ansbach_18",
     "name": "Golfclub Ansbach e.V.",
     "town": "Colmberg",
+    "country": "DE",
     "latitude": 49.36043,
     "longitude": 10.40437,
     "holes": [
@@ -121868,6 +122273,7 @@
     "id": "groemitz_18",
     "name": "Golf Club Ostseebad Grömitz e.V.",
     "town": "Grömitz",
+    "country": "DE",
     "latitude": 54.16258,
     "longitude": 10.97059,
     "holes": [
@@ -122203,6 +122609,7 @@
     "id": "peiner_hof_18",
     "name": "Fairway Peiner Hof Golf & Sport e.V.",
     "town": "Prisdorf",
+    "country": "DE",
     "latitude": 53.67113,
     "longitude": 9.76535,
     "holes": [
@@ -122609,6 +123016,7 @@
     "id": "rickenbach_18",
     "name": "Golfclub Rickenbach e.V.",
     "town": "Rickenbach",
+    "country": "DE",
     "latitude": 47.62649,
     "longitude": 7.99045,
     "holes": [
@@ -123039,6 +123447,7 @@
     "id": "unna_froendenberg_18",
     "name": "Golf-Club Unna-Fröndenberg e.V.",
     "town": "Fröndenberg",
+    "country": "DE",
     "latitude": 51.48634,
     "longitude": 7.76352,
     "holes": [
@@ -123309,6 +123718,7 @@
     "id": "moorfleet_18",
     "name": "Red Golf Moorfleet e.V. (Golf Lounge Resort Moorfleet)",
     "town": "Hamburg",
+    "country": "DE",
     "latitude": 53.50657,
     "longitude": 10.07336,
     "holes": [
