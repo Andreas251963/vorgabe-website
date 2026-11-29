@@ -18424,8 +18424,8 @@
         "id": "gelb",
         "name": "Gelb",
         "gender": "herren",
-        "courseRating": 66.7,
-        "slope": 116,
+        "courseRating": 65.8,
+        "slope": 110,
         "meters": [
           270,
           195,
@@ -18451,9 +18451,66 @@
       {
         "id": "rot",
         "name": "Rot",
+        "gender": "herren",
+        "courseRating": 62.4,
+        "slope": 101,
+        "meters": [
+          241,
+          157,
+          262,
+          299,
+          127,
+          390,
+          261,
+          112,
+          211,
+          151,
+          445,
+          390,
+          281,
+          101,
+          269,
+          327,
+          131,
+          258
+        ],
+        "colorKey": "rot",
+        "par": 67
+      },
+      {
+        "id": "gelb-damen",
+        "name": "Gelb",
         "gender": "damen",
-        "courseRating": 67.6,
-        "slope": 117,
+        "courseRating": 71.2,
+        "slope": 118,
+        "meters": [
+          270,
+          195,
+          287,
+          357,
+          142,
+          451,
+          312,
+          133,
+          248,
+          169,
+          498,
+          437,
+          314,
+          123,
+          298,
+          359,
+          150,
+          317
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "rot-damen",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 66.9,
+        "slope": 111,
         "meters": [
           241,
           157,
@@ -18477,7 +18534,7 @@
         "colorKey": "rot"
       }
     ],
-    "source": "golfanlage-harthausen.de: Scorekarte und Vorgabentabelle (abgerufen 29.11.2026); Positionen von Abschlag und Grün © OpenStreetMap-Mitwirkende"
+    "source": "golfanlage-harthausen.de: Scorekarte 2025 und Course-Handicap-Tabelle (Rating 2025), vom Club per E-Mail vom 29.11.2026 genannt; Positionen von Abschlag und Grün © OpenStreetMap-Mitwirkende"
   },
   {
     "id": "gutrieden_18",
@@ -109420,7 +109477,7 @@
         "colorKey": "rot"
       }
     ],
-    "source": "gerhelm.de: Scorekarte und Vorgabentabelle (abgerufen 29.11.2026); Positionen von Abschlag und Grün © OpenStreetMap-Mitwirkende"
+    "source": "gerhelm.de: Scorekarte; Course-Handicap-Tabelle Stand 29.11.2026 vom Club per E-Mail vom 29.11.2026; Positionen von Abschlag und Grün © OpenStreetMap-Mitwirkende"
   },
   {
     "id": "isarwinkel_18",
