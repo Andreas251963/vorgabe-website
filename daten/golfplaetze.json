@@ -50321,6 +50321,220 @@
     "source": "gc-lauterbach.de: Scorekarte und Vorgabentabelle (abgerufen 29.11.2026)"
   },
   {
+    "id": "hof_trages_18",
+    "name": "Golfpark Trages",
+    "town": "Freigericht",
+    "latitude": 50.12094,
+    "longitude": 9.08856,
+    "holes": [
+      {
+        "number": 1,
+        "par": 4,
+        "strokeIndex": 1
+      },
+      {
+        "number": 2,
+        "par": 3,
+        "strokeIndex": 15
+      },
+      {
+        "number": 3,
+        "par": 5,
+        "strokeIndex": 5
+      },
+      {
+        "number": 4,
+        "par": 4,
+        "strokeIndex": 9
+      },
+      {
+        "number": 5,
+        "par": 5,
+        "strokeIndex": 7
+      },
+      {
+        "number": 6,
+        "par": 3,
+        "strokeIndex": 17
+      },
+      {
+        "number": 7,
+        "par": 5,
+        "strokeIndex": 11
+      },
+      {
+        "number": 8,
+        "par": 3,
+        "strokeIndex": 13
+      },
+      {
+        "number": 9,
+        "par": 4,
+        "strokeIndex": 3
+      },
+      {
+        "number": 10,
+        "par": 5,
+        "strokeIndex": 16
+      },
+      {
+        "number": 11,
+        "par": 4,
+        "strokeIndex": 6
+      },
+      {
+        "number": 12,
+        "par": 5,
+        "strokeIndex": 4
+      },
+      {
+        "number": 13,
+        "par": 4,
+        "strokeIndex": 12
+      },
+      {
+        "number": 14,
+        "par": 4,
+        "strokeIndex": 2
+      },
+      {
+        "number": 15,
+        "par": 3,
+        "strokeIndex": 18
+      },
+      {
+        "number": 16,
+        "par": 4,
+        "strokeIndex": 8
+      },
+      {
+        "number": 17,
+        "par": 4,
+        "strokeIndex": 10
+      },
+      {
+        "number": 18,
+        "par": 3,
+        "strokeIndex": 14
+      }
+    ],
+    "tees": [
+      {
+        "id": "weiss",
+        "name": "Weiß",
+        "gender": "herren",
+        "courseRating": 71.3,
+        "slope": 130,
+        "meters": [
+          377,
+          130,
+          487,
+          383,
+          443,
+          138,
+          475,
+          173,
+          376,
+          464,
+          382,
+          470,
+          298,
+          396,
+          138,
+          308,
+          347,
+          155
+        ],
+        "colorKey": "weiss"
+      },
+      {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 69.2,
+        "slope": 125,
+        "meters": [
+          354,
+          117,
+          450,
+          369,
+          443,
+          114,
+          461,
+          162,
+          351,
+          446,
+          348,
+          449,
+          274,
+          370,
+          130,
+          281,
+          326,
+          138
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "blau",
+        "name": "Blau",
+        "gender": "damen",
+        "courseRating": 73.1,
+        "slope": 128,
+        "meters": [
+          332,
+          117,
+          416,
+          345,
+          377,
+          94,
+          423,
+          146,
+          320,
+          422,
+          335,
+          428,
+          266,
+          350,
+          103,
+          272,
+          311,
+          124
+        ],
+        "colorKey": "blau"
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 71.0,
+        "slope": 126,
+        "meters": [
+          301,
+          105,
+          402,
+          330,
+          377,
+          87,
+          413,
+          124,
+          300,
+          383,
+          311,
+          383,
+          251,
+          331,
+          103,
+          248,
+          295,
+          124
+        ],
+        "colorKey": "rot"
+      }
+    ],
+    "source": "golf-absolute.de/freigericht: Scorekarte und Vorgabentabelle (abgerufen 29.11.2026)"
+  },
+  {
     "id": "liebenstein:liebenstein_gelb+liebenstein_rot",
     "name": "",
     "town": "",
