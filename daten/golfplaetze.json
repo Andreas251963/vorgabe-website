@@ -122225,6 +122225,196 @@
     "source": "gcuf.de: Scorekarte und Vorgabentabelle (abgerufen 29.11.2026)"
   },
   {
+    "id": "moorfleet_18",
+    "name": "Red Golf Moorfleet e.V. (Golf Lounge Resort Moorfleet)",
+    "town": "Hamburg",
+    "latitude": 53.50657,
+    "longitude": 10.07336,
+    "holes": [
+      {
+        "number": 1,
+        "par": 4,
+        "strokeIndex": 7
+      },
+      {
+        "number": 2,
+        "par": 4,
+        "strokeIndex": 1
+      },
+      {
+        "number": 3,
+        "par": 3,
+        "strokeIndex": 11
+      },
+      {
+        "number": 4,
+        "par": 4,
+        "strokeIndex": 13
+      },
+      {
+        "number": 5,
+        "par": 4,
+        "strokeIndex": 5
+      },
+      {
+        "number": 6,
+        "par": 3,
+        "strokeIndex": 9
+      },
+      {
+        "number": 7,
+        "par": 4,
+        "strokeIndex": 15,
+        "green": {
+          "latitude": 53.502042,
+          "longitude": 10.074348
+        },
+        "tee": {
+          "latitude": 53.504171,
+          "longitude": 10.07487
+        }
+      },
+      {
+        "number": 8,
+        "par": 3,
+        "strokeIndex": 17
+      },
+      {
+        "number": 9,
+        "par": 4,
+        "strokeIndex": 3,
+        "green": {
+          "latitude": 53.504956,
+          "longitude": 10.074474
+        },
+        "tee": {
+          "latitude": 53.502897,
+          "longitude": 10.073447
+        }
+      },
+      {
+        "number": 10,
+        "par": 4,
+        "strokeIndex": 8
+      },
+      {
+        "number": 11,
+        "par": 4,
+        "strokeIndex": 2
+      },
+      {
+        "number": 12,
+        "par": 3,
+        "strokeIndex": 12
+      },
+      {
+        "number": 13,
+        "par": 4,
+        "strokeIndex": 14
+      },
+      {
+        "number": 14,
+        "par": 4,
+        "strokeIndex": 6
+      },
+      {
+        "number": 15,
+        "par": 3,
+        "strokeIndex": 10
+      },
+      {
+        "number": 16,
+        "par": 4,
+        "strokeIndex": 16,
+        "green": {
+          "latitude": 53.502042,
+          "longitude": 10.074348
+        },
+        "tee": {
+          "latitude": 53.504171,
+          "longitude": 10.07487
+        }
+      },
+      {
+        "number": 17,
+        "par": 3,
+        "strokeIndex": 18
+      },
+      {
+        "number": 18,
+        "par": 4,
+        "strokeIndex": 4,
+        "green": {
+          "latitude": 53.504956,
+          "longitude": 10.074474
+        },
+        "tee": {
+          "latitude": 53.502897,
+          "longitude": 10.073447
+        }
+      }
+    ],
+    "tees": [
+      {
+        "id": "schwarz",
+        "name": "Schwarz",
+        "gender": "herren",
+        "courseRating": 62.0,
+        "slope": 100,
+        "meters": [
+          248,
+          300,
+          156,
+          224,
+          234,
+          147,
+          239,
+          79,
+          241,
+          248,
+          300,
+          156,
+          224,
+          234,
+          147,
+          239,
+          79,
+          241
+        ],
+        "colorKey": "schwarz"
+      },
+      {
+        "id": "schwarz-damen",
+        "name": "Schwarz",
+        "gender": "damen",
+        "courseRating": 63.8,
+        "slope": 116,
+        "meters": [
+          248,
+          300,
+          156,
+          224,
+          234,
+          147,
+          239,
+          79,
+          241,
+          248,
+          300,
+          156,
+          224,
+          234,
+          147,
+          239,
+          79,
+          241
+        ],
+        "colorKey": "schwarz"
+      }
+    ],
+    "source": "golflounge.de: Scorekarte und Vorgabentabelle (9 Löcher, zweimal gespielt) (abgerufen 29.11.2026); Positionen von Abschlag und Grün © OpenStreetMap-Mitwirkende"
+  },
+  {
     "id": "liebenstein:liebenstein_gelb+liebenstein_rot",
     "name": "",
     "town": "",
