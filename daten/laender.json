@@ -8,5 +8,10 @@
     "code": "AT",
     "plaetze": 104,
     "datei": "plaetze_AT.json"
+  },
+  {
+    "code": "CH",
+    "plaetze": 6,
+    "datei": "plaetze_CH.json"
   }
 ]
