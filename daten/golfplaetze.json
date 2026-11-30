@@ -122156,6 +122156,35 @@
         "par": 72
       },
       {
+        "id": "cyan",
+        "name": "Cyan",
+        "gender": "herren",
+        "courseRating": 70.2,
+        "slope": 133,
+        "meters": [
+          433,
+          324,
+          326,
+          160,
+          442,
+          300,
+          250,
+          117,
+          269,
+          423,
+          292,
+          107,
+          302,
+          491,
+          142,
+          368,
+          297,
+          212
+        ],
+        "colorKey": "cyan",
+        "par": 71
+      },
+      {
         "id": "gelb",
         "name": "Gelb",
         "gender": "herren",
@@ -122239,6 +122268,35 @@
         ],
         "colorKey": "gold",
         "par": 72
+      },
+      {
+        "id": "cyan-damen",
+        "name": "Cyan",
+        "gender": "damen",
+        "courseRating": 76.7,
+        "slope": 134,
+        "meters": [
+          433,
+          324,
+          326,
+          160,
+          442,
+          300,
+          250,
+          117,
+          269,
+          423,
+          292,
+          107,
+          302,
+          491,
+          142,
+          368,
+          297,
+          212
+        ],
+        "colorKey": "cyan",
+        "par": 71
       },
       {
         "id": "gelb-damen",
