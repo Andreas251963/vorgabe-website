@@ -143483,6 +143483,343 @@
     "source": "grazergolf.at: Scorekarte und Vorgabentabelle (abgerufen 30.11.2026); Positionen von Abschlag und Grün © OpenStreetMap-Mitwirkende"
   },
   {
+    "id": "oftersheim_18",
+    "name": "Golfplatz Rheintal",
+    "town": "Oftersheim",
+    "country": "DE",
+    "latitude": 49.35394,
+    "longitude": 8.61206,
+    "holes": [
+      {
+        "number": 1,
+        "par": 4,
+        "strokeIndex": 3,
+        "green": {
+          "latitude": 49.352855,
+          "longitude": 8.61288
+        },
+        "tee": {
+          "latitude": 49.353585,
+          "longitude": 8.607929
+        }
+      },
+      {
+        "number": 2,
+        "par": 3,
+        "strokeIndex": 13,
+        "green": {
+          "latitude": 49.352864,
+          "longitude": 8.615532
+        },
+        "tee": {
+          "latitude": 49.353066,
+          "longitude": 8.613552
+        }
+      },
+      {
+        "number": 3,
+        "par": 4,
+        "strokeIndex": 5,
+        "green": {
+          "latitude": 49.352579,
+          "longitude": 8.609384
+        },
+        "tee": {
+          "latitude": 49.352386,
+          "longitude": 8.614709
+        }
+      },
+      {
+        "number": 4,
+        "par": 3,
+        "strokeIndex": 15
+      },
+      {
+        "number": 5,
+        "par": 4,
+        "strokeIndex": 1,
+        "green": {
+          "latitude": 49.355678,
+          "longitude": 8.606453
+        },
+        "tee": {
+          "latitude": 49.352426,
+          "longitude": 8.605355
+        }
+      },
+      {
+        "number": 6,
+        "par": 5,
+        "strokeIndex": 9,
+        "green": {
+          "latitude": 49.351821,
+          "longitude": 8.604366
+        },
+        "tee": {
+          "latitude": 49.355818,
+          "longitude": 8.60583
+        }
+      },
+      {
+        "number": 7,
+        "par": 3,
+        "strokeIndex": 17,
+        "green": {
+          "latitude": 49.352093,
+          "longitude": 8.603152
+        },
+        "tee": {
+          "latitude": 49.35139,
+          "longitude": 8.604415
+        }
+      },
+      {
+        "number": 8,
+        "par": 5,
+        "strokeIndex": 11,
+        "green": {
+          "latitude": 49.356164,
+          "longitude": 8.605669
+        },
+        "tee": {
+          "latitude": 49.352416,
+          "longitude": 8.602732
+        }
+      },
+      {
+        "number": 9,
+        "par": 4,
+        "strokeIndex": 7
+      },
+      {
+        "number": 10,
+        "par": 4,
+        "strokeIndex": 2,
+        "green": {
+          "latitude": 49.353949,
+          "longitude": 8.613078
+        },
+        "tee": {
+          "latitude": 49.354484,
+          "longitude": 8.608501
+        }
+      },
+      {
+        "number": 11,
+        "par": 4,
+        "strokeIndex": 8,
+        "green": {
+          "latitude": 49.353853,
+          "longitude": 8.617974
+        },
+        "tee": {
+          "latitude": 49.354199,
+          "longitude": 8.613867
+        }
+      },
+      {
+        "number": 12,
+        "par": 3,
+        "strokeIndex": 14,
+        "green": {
+          "latitude": 49.353432,
+          "longitude": 8.62127
+        },
+        "tee": {
+          "latitude": 49.353671,
+          "longitude": 8.618721
+        }
+      },
+      {
+        "number": 13,
+        "par": 4,
+        "strokeIndex": 12
+      },
+      {
+        "number": 14,
+        "par": 5,
+        "strokeIndex": 4,
+        "green": {
+          "latitude": 49.351174,
+          "longitude": 8.610599
+        },
+        "tee": {
+          "latitude": 49.351288,
+          "longitude": 8.617171
+        }
+      },
+      {
+        "number": 15,
+        "par": 3,
+        "strokeIndex": 18,
+        "green": {
+          "latitude": 49.351667,
+          "longitude": 8.611744
+        },
+        "tee": {
+          "latitude": 49.35161,
+          "longitude": 8.610313
+        }
+      },
+      {
+        "number": 16,
+        "par": 5,
+        "strokeIndex": 10,
+        "green": {
+          "latitude": 49.353148,
+          "longitude": 8.617956
+        },
+        "tee": {
+          "latitude": 49.351743,
+          "longitude": 8.612399
+        }
+      },
+      {
+        "number": 17,
+        "par": 4,
+        "strokeIndex": 6,
+        "green": {
+          "latitude": 49.353665,
+          "longitude": 8.613794
+        },
+        "tee": {
+          "latitude": 49.353476,
+          "longitude": 8.61859
+        }
+      },
+      {
+        "number": 18,
+        "par": 4,
+        "strokeIndex": 16,
+        "green": {
+          "latitude": 49.354078,
+          "longitude": 8.609146
+        },
+        "tee": {
+          "latitude": 49.353545,
+          "longitude": 8.613222
+        }
+      }
+    ],
+    "tees": [
+      {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 70.5,
+        "slope": 128,
+        "meters": [
+          370,
+          155,
+          385,
+          117,
+          372,
+          474,
+          132,
+          479,
+          286,
+          342,
+          327,
+          193,
+          322,
+          504,
+          116,
+          443,
+          344,
+          344
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "blau",
+        "name": "Blau",
+        "gender": "herren",
+        "courseRating": 68.0,
+        "slope": 118,
+        "meters": [
+          300,
+          138,
+          385,
+          98,
+          372,
+          474,
+          110,
+          479,
+          286,
+          273,
+          327,
+          193,
+          208,
+          504,
+          97,
+          443,
+          274,
+          304
+        ],
+        "colorKey": "blau",
+        "par": 72
+      },
+      {
+        "id": "blau-damen",
+        "name": "Blau",
+        "gender": "damen",
+        "courseRating": 73.5,
+        "slope": 128,
+        "meters": [
+          300,
+          138,
+          385,
+          98,
+          372,
+          474,
+          110,
+          479,
+          286,
+          273,
+          327,
+          193,
+          208,
+          504,
+          97,
+          443,
+          274,
+          304
+        ],
+        "colorKey": "blau",
+        "par": 72
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 69.3,
+        "slope": 121,
+        "meters": [
+          300,
+          138,
+          306,
+          98,
+          299,
+          396,
+          110,
+          387,
+          237,
+          273,
+          249,
+          119,
+          208,
+          449,
+          97,
+          387,
+          274,
+          304
+        ],
+        "colorKey": "rot"
+      }
+    ],
+    "source": "Scorekarte und Course-Handicap-Tabelle (Stand 28.04.2026) vom Club per E-Mail (30.11.2026); Positionen von Abschlag und Grün © OpenStreetMap-Mitwirkende"
+  },
+  {
     "id": "liebenstein:liebenstein_gelb+liebenstein_rot",
     "name": "",
     "town": "",
