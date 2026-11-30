@@ -126054,14 +126054,22 @@
           "longitude": 13.205032
         },
         "tee": {
-          "latitude": 47.891756,
-          "longitude": 13.200675
+          "latitude": 47.891821,
+          "longitude": 13.201006
         }
       },
       {
         "number": 2,
         "par": 4,
-        "strokeIndex": 11
+        "strokeIndex": 11,
+        "green": {
+          "latitude": 47.892471,
+          "longitude": 13.210155
+        },
+        "tee": {
+          "latitude": 47.892325,
+          "longitude": 13.206042
+        }
       },
       {
         "number": 3,
@@ -126144,12 +126152,28 @@
       {
         "number": 9,
         "par": 5,
-        "strokeIndex": 1
+        "strokeIndex": 1,
+        "green": {
+          "latitude": 47.892057,
+          "longitude": 13.200245
+        },
+        "tee": {
+          "latitude": 47.895297,
+          "longitude": 13.204299
+        }
       },
       {
         "number": 10,
         "par": 3,
-        "strokeIndex": 12
+        "strokeIndex": 12,
+        "green": {
+          "latitude": 47.891721,
+          "longitude": 13.199493
+        },
+        "tee": {
+          "latitude": 47.891569,
+          "longitude": 13.200542
+        }
       },
       {
         "number": 11,
