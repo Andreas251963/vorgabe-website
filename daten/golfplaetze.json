@@ -154239,6 +154239,308 @@
     "source": "gcdonnerskirchen.at: Scorekarte und Vorgabentabelle (abgerufen 30.11.2026)"
   },
   {
+    "id": "bad_abbach_18",
+    "name": "Golfclub Bad Abbach-Deutenhof",
+    "town": "Bad Abbach",
+    "country": "DE",
+    "latitude": 48.90664,
+    "longitude": 11.9965,
+    "holes": [
+      {
+        "number": 1,
+        "par": 4,
+        "strokeIndex": 5
+      },
+      {
+        "number": 2,
+        "par": 4,
+        "strokeIndex": 7
+      },
+      {
+        "number": 3,
+        "par": 3,
+        "strokeIndex": 17
+      },
+      {
+        "number": 4,
+        "par": 4,
+        "strokeIndex": 9
+      },
+      {
+        "number": 5,
+        "par": 3,
+        "strokeIndex": 15
+      },
+      {
+        "number": 6,
+        "par": 5,
+        "strokeIndex": 1
+      },
+      {
+        "number": 7,
+        "par": 4,
+        "strokeIndex": 3
+      },
+      {
+        "number": 8,
+        "par": 4,
+        "strokeIndex": 13
+      },
+      {
+        "number": 9,
+        "par": 5,
+        "strokeIndex": 11
+      },
+      {
+        "number": 10,
+        "par": 4,
+        "strokeIndex": 2
+      },
+      {
+        "number": 11,
+        "par": 3,
+        "strokeIndex": 14
+      },
+      {
+        "number": 12,
+        "par": 4,
+        "strokeIndex": 10
+      },
+      {
+        "number": 13,
+        "par": 5,
+        "strokeIndex": 4
+      },
+      {
+        "number": 14,
+        "par": 4,
+        "strokeIndex": 8
+      },
+      {
+        "number": 15,
+        "par": 4,
+        "strokeIndex": 16
+      },
+      {
+        "number": 16,
+        "par": 3,
+        "strokeIndex": 18
+      },
+      {
+        "number": 17,
+        "par": 5,
+        "strokeIndex": 12
+      },
+      {
+        "number": 18,
+        "par": 4,
+        "strokeIndex": 6
+      }
+    ],
+    "tees": [
+      {
+        "id": "weiss",
+        "name": "Weiß",
+        "gender": "herren",
+        "courseRating": 73.6,
+        "slope": 133,
+        "meters": [
+          371,
+          343,
+          170,
+          366,
+          180,
+          556,
+          382,
+          396,
+          448,
+          416,
+          165,
+          329,
+          503,
+          373,
+          306,
+          139,
+          479,
+          314
+        ],
+        "colorKey": "weiss"
+      },
+      {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 71.4,
+        "slope": 130,
+        "meters": [
+          354,
+          324,
+          134,
+          351,
+          159,
+          540,
+          363,
+          342,
+          431,
+          397,
+          135,
+          298,
+          478,
+          354,
+          284,
+          126,
+          441,
+          306
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "blau",
+        "name": "Blau",
+        "gender": "herren",
+        "courseRating": 69.1,
+        "slope": 127,
+        "meters": [
+          326,
+          303,
+          134,
+          322,
+          159,
+          490,
+          338,
+          321,
+          397,
+          368,
+          135,
+          274,
+          441,
+          329,
+          269,
+          126,
+          408,
+          279
+        ],
+        "colorKey": "blau",
+        "par": 70
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "herren",
+        "courseRating": 67.7,
+        "slope": 121,
+        "meters": [
+          325,
+          287,
+          115,
+          311,
+          139,
+          472,
+          321,
+          300,
+          384,
+          353,
+          123,
+          266,
+          418,
+          317,
+          252,
+          116,
+          390,
+          270
+        ],
+        "colorKey": "rot",
+        "par": 69
+      },
+      {
+        "id": "gelb-damen",
+        "name": "Gelb",
+        "gender": "damen",
+        "courseRating": 77.8,
+        "slope": 134,
+        "meters": [
+          354,
+          324,
+          134,
+          351,
+          159,
+          540,
+          363,
+          342,
+          431,
+          397,
+          135,
+          298,
+          478,
+          354,
+          284,
+          126,
+          441,
+          306
+        ],
+        "colorKey": "gelb",
+        "par": 74
+      },
+      {
+        "id": "blau-damen",
+        "name": "Blau",
+        "gender": "damen",
+        "courseRating": 75.1,
+        "slope": 132,
+        "meters": [
+          326,
+          303,
+          134,
+          322,
+          159,
+          490,
+          338,
+          321,
+          397,
+          368,
+          135,
+          274,
+          441,
+          329,
+          269,
+          126,
+          408,
+          279
+        ],
+        "colorKey": "blau"
+      },
+      {
+        "id": "rot-damen",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 73.3,
+        "slope": 130,
+        "meters": [
+          325,
+          287,
+          115,
+          311,
+          139,
+          472,
+          321,
+          300,
+          384,
+          353,
+          123,
+          266,
+          418,
+          317,
+          252,
+          116,
+          390,
+          270
+        ],
+        "colorKey": "rot"
+      }
+    ],
+    "source": "golf-badabbach.de: Scorekarte (04/25) und Spielvorgabentabelle vom Club per E-Mail (30.11.2026)"
+  },
+  {
     "id": "liebenstein:liebenstein_gelb+liebenstein_rot",
     "name": "",
     "town": "",
