@@ -154657,6 +154657,394 @@
     "source": "golf-badabbach.de: Scorekarte (04/25) und Spielvorgabentabelle vom Club per E-Mail (30.11.2026)"
   },
   {
+    "id": "bad_fuessing_18",
+    "name": "ThermenGolfClub Bad Füssing-Kirchham",
+    "town": "Bad Füssing",
+    "country": "DE",
+    "latitude": 48.34035,
+    "longitude": 13.2833,
+    "holes": [
+      {
+        "number": 1,
+        "par": 4,
+        "strokeIndex": 7,
+        "green": {
+          "latitude": 48.342653,
+          "longitude": 13.28835
+        },
+        "tee": {
+          "latitude": 48.33988,
+          "longitude": 13.287791
+        }
+      },
+      {
+        "number": 2,
+        "par": 4,
+        "strokeIndex": 3,
+        "green": {
+          "latitude": 48.345729,
+          "longitude": 13.289086
+        },
+        "tee": {
+          "latitude": 48.343234,
+          "longitude": 13.288142
+        }
+      },
+      {
+        "number": 3,
+        "par": 5,
+        "strokeIndex": 9,
+        "green": {
+          "latitude": 48.346053,
+          "longitude": 13.283113
+        },
+        "tee": {
+          "latitude": 48.346236,
+          "longitude": 13.289086
+        }
+      },
+      {
+        "number": 4,
+        "par": 4,
+        "strokeIndex": 15,
+        "green": {
+          "latitude": 48.34647,
+          "longitude": 13.277835
+        },
+        "tee": {
+          "latitude": 48.346201,
+          "longitude": 13.282325
+        }
+      },
+      {
+        "number": 5,
+        "par": 4,
+        "strokeIndex": 13,
+        "green": {
+          "latitude": 48.344543,
+          "longitude": 13.277008
+        },
+        "tee": {
+          "latitude": 48.347005,
+          "longitude": 13.277433
+        }
+      },
+      {
+        "number": 6,
+        "par": 3,
+        "strokeIndex": 11,
+        "green": {
+          "latitude": 48.344977,
+          "longitude": 13.279315
+        },
+        "tee": {
+          "latitude": 48.34485,
+          "longitude": 13.277326
+        }
+      },
+      {
+        "number": 7,
+        "par": 5,
+        "strokeIndex": 5,
+        "green": {
+          "latitude": 48.345796,
+          "longitude": 13.286076
+        },
+        "tee": {
+          "latitude": 48.345438,
+          "longitude": 13.279266
+        }
+      },
+      {
+        "number": 8,
+        "par": 3,
+        "strokeIndex": 17,
+        "green": {
+          "latitude": 48.343819,
+          "longitude": 13.28658
+        },
+        "tee": {
+          "latitude": 48.345219,
+          "longitude": 13.285844
+        }
+      },
+      {
+        "number": 9,
+        "par": 4,
+        "strokeIndex": 1,
+        "green": {
+          "latitude": 48.339631,
+          "longitude": 13.286892
+        },
+        "tee": {
+          "latitude": 48.343123,
+          "longitude": 13.287418
+        }
+      },
+      {
+        "number": 10,
+        "par": 5,
+        "strokeIndex": 12,
+        "green": {
+          "latitude": 48.334633,
+          "longitude": 13.29114
+        },
+        "tee": {
+          "latitude": 48.338016,
+          "longitude": 13.286774
+        }
+      },
+      {
+        "number": 11,
+        "par": 3,
+        "strokeIndex": 18,
+        "green": {
+          "latitude": 48.33364,
+          "longitude": 13.291105
+        },
+        "tee": {
+          "latitude": 48.334604,
+          "longitude": 13.291689
+        }
+      },
+      {
+        "number": 12,
+        "par": 4,
+        "strokeIndex": 6,
+        "green": {
+          "latitude": 48.336134,
+          "longitude": 13.287297
+        },
+        "tee": {
+          "latitude": 48.333774,
+          "longitude": 13.290603
+        }
+      },
+      {
+        "number": 13,
+        "par": 4,
+        "strokeIndex": 2,
+        "green": {
+          "latitude": 48.338469,
+          "longitude": 13.284657
+        },
+        "tee": {
+          "latitude": 48.336298,
+          "longitude": 13.286236
+        }
+      },
+      {
+        "number": 14,
+        "par": 4,
+        "strokeIndex": 4,
+        "green": {
+          "latitude": 48.340996,
+          "longitude": 13.281682
+        },
+        "tee": {
+          "latitude": 48.339386,
+          "longitude": 13.285326
+        }
+      },
+      {
+        "number": 15,
+        "par": 3,
+        "strokeIndex": 14,
+        "green": {
+          "latitude": 48.341981,
+          "longitude": 13.284204
+        },
+        "tee": {
+          "latitude": 48.341432,
+          "longitude": 13.282523
+        }
+      },
+      {
+        "number": 16,
+        "par": 4,
+        "strokeIndex": 10,
+        "green": {
+          "latitude": 48.344804,
+          "longitude": 13.280488
+        },
+        "tee": {
+          "latitude": 48.34254,
+          "longitude": 13.283865
+        }
+      },
+      {
+        "number": 17,
+        "par": 5,
+        "strokeIndex": 8,
+        "green": {
+          "latitude": 48.342514,
+          "longitude": 13.285278
+        },
+        "tee": {
+          "latitude": 48.345211,
+          "longitude": 13.28115
+        }
+      },
+      {
+        "number": 18,
+        "par": 4,
+        "strokeIndex": 16,
+        "green": {
+          "latitude": 48.339525,
+          "longitude": 13.285953
+        },
+        "tee": {
+          "latitude": 48.342115,
+          "longitude": 13.284843
+        }
+      }
+    ],
+    "tees": [
+      {
+        "id": "weiss",
+        "name": "Weiß",
+        "gender": "herren",
+        "courseRating": 71.3,
+        "slope": 124,
+        "meters": [
+          330,
+          362,
+          464,
+          343,
+          318,
+          150,
+          531,
+          168,
+          414,
+          494,
+          119,
+          376,
+          327,
+          350,
+          138,
+          381,
+          481,
+          310
+        ],
+        "colorKey": "weiss"
+      },
+      {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 69.4,
+        "slope": 121,
+        "meters": [
+          325,
+          343,
+          454,
+          317,
+          309,
+          145,
+          492,
+          158,
+          384,
+          453,
+          119,
+          346,
+          288,
+          326,
+          138,
+          360,
+          467,
+          300
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "blau",
+        "name": "Blau",
+        "gender": "herren",
+        "courseRating": 65.9,
+        "slope": 107,
+        "meters": [
+          275,
+          299,
+          392,
+          281,
+          262,
+          123,
+          435,
+          139,
+          340,
+          393,
+          104,
+          319,
+          267,
+          289,
+          117,
+          312,
+          395,
+          262
+        ],
+        "colorKey": "blau",
+        "par": 69
+      },
+      {
+        "id": "blau-damen",
+        "name": "Blau",
+        "gender": "damen",
+        "courseRating": 71.0,
+        "slope": 122,
+        "meters": [
+          275,
+          299,
+          392,
+          281,
+          262,
+          123,
+          435,
+          139,
+          340,
+          393,
+          104,
+          319,
+          267,
+          289,
+          117,
+          312,
+          395,
+          262
+        ],
+        "colorKey": "blau"
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 69.4,
+        "slope": 118,
+        "meters": [
+          266,
+          281,
+          375,
+          259,
+          255,
+          119,
+          402,
+          129,
+          316,
+          371,
+          104,
+          294,
+          246,
+          267,
+          117,
+          293,
+          383,
+          252
+        ],
+        "colorKey": "rot"
+      }
+    ],
+    "source": "thermengolf.de: Scorekarte und Course-Handicap-Tabelle (Stand 19.03.25), Zuordnung vom Club per E-Mail bestätigt (30.11.2026); Positionen von Abschlag und Grün © OpenStreetMap-Mitwirkende"
+  },
+  {
     "id": "liebenstein:liebenstein_gelb+liebenstein_rot",
     "name": "",
     "town": "",
