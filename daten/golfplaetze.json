@@ -168021,6 +168021,221 @@
     "source": "golf-celle.de: Scorekarte; Course-Handicap-Tabelle AB 1-18; Bahnbeschreibungen; Positionen von Abschlag und Grün © OpenStreetMap-Mitwirkende"
   },
   {
+    "id": "dachstein_tauern_18",
+    "name": "Golf & Country Club Schladming-Dachstein",
+    "town": "Haus im Ennstal",
+    "country": "AT",
+    "latitude": 47.40884,
+    "longitude": 13.74392,
+    "holes": [
+      {
+        "number": 1,
+        "par": 4,
+        "strokeIndex": 13
+      },
+      {
+        "number": 2,
+        "par": 4,
+        "strokeIndex": 17
+      },
+      {
+        "number": 3,
+        "par": 5,
+        "strokeIndex": 15
+      },
+      {
+        "number": 4,
+        "par": 3,
+        "strokeIndex": 11
+      },
+      {
+        "number": 5,
+        "par": 5,
+        "strokeIndex": 3
+      },
+      {
+        "number": 6,
+        "par": 3,
+        "strokeIndex": 9
+      },
+      {
+        "number": 7,
+        "par": 4,
+        "strokeIndex": 5
+      },
+      {
+        "number": 8,
+        "par": 3,
+        "strokeIndex": 7
+      },
+      {
+        "number": 9,
+        "par": 4,
+        "strokeIndex": 1
+      },
+      {
+        "number": 10,
+        "par": 4,
+        "strokeIndex": 10
+      },
+      {
+        "number": 11,
+        "par": 3,
+        "strokeIndex": 18
+      },
+      {
+        "number": 12,
+        "par": 5,
+        "strokeIndex": 6
+      },
+      {
+        "number": 13,
+        "par": 4,
+        "strokeIndex": 14
+      },
+      {
+        "number": 14,
+        "par": 4,
+        "strokeIndex": 4
+      },
+      {
+        "number": 15,
+        "par": 3,
+        "strokeIndex": 8
+      },
+      {
+        "number": 16,
+        "par": 5,
+        "strokeIndex": 12
+      },
+      {
+        "number": 17,
+        "par": 3,
+        "strokeIndex": 16
+      },
+      {
+        "number": 18,
+        "par": 5,
+        "strokeIndex": 2
+      }
+    ],
+    "tees": [
+      {
+        "id": "weiss",
+        "name": "Weiß",
+        "gender": "herren",
+        "courseRating": 71.3,
+        "slope": 126,
+        "meters": [
+          312,
+          270,
+          455,
+          161,
+          489,
+          139,
+          375,
+          195,
+          405,
+          384,
+          140,
+          517,
+          325,
+          381,
+          186,
+          479,
+          171,
+          504
+        ],
+        "colorKey": "weiss"
+      },
+      {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 69.2,
+        "slope": 129,
+        "meters": [
+          292,
+          270,
+          438,
+          142,
+          481,
+          127,
+          354,
+          171,
+          381,
+          355,
+          132,
+          477,
+          311,
+          357,
+          161,
+          458,
+          165,
+          461
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "herren",
+        "courseRating": 64.9,
+        "slope": 115,
+        "meters": [
+          238,
+          239,
+          410,
+          115,
+          446,
+          93,
+          321,
+          140,
+          324,
+          318,
+          111,
+          385,
+          292,
+          309,
+          102,
+          417,
+          116,
+          404
+        ],
+        "colorKey": "rot"
+      },
+      {
+        "id": "rot-damen",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 70.0,
+        "slope": 125,
+        "meters": [
+          238,
+          239,
+          410,
+          115,
+          446,
+          93,
+          321,
+          140,
+          324,
+          318,
+          111,
+          385,
+          292,
+          309,
+          102,
+          417,
+          116,
+          404
+        ],
+        "colorKey": "rot"
+      }
+    ],
+    "source": "schladming-golf.at: Birdiebook, Lochseiten und Course-Handicap-Tabelle; Loch-Handicaps vom Nutzer bestätigt"
+  },
+  {
     "id": "liebenstein:liebenstein_gelb+liebenstein_rot",
     "name": "",
     "town": "",
