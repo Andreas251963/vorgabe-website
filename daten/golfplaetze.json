@@ -165252,6 +165252,293 @@
     "source": "golfclub-luetetsburg.de: Birdie Book und Course-Rating-Tabellen (abgerufen 30.11.2026)"
   },
   {
+    "id": "gc_schoenbuch_18",
+    "name": "Golfclub Schönbuch",
+    "town": "Holzgerlingen",
+    "country": "DE",
+    "latitude": 48.6134392,
+    "longitude": 9.0204313,
+    "holes": [
+      {
+        "number": 1,
+        "par": 4,
+        "strokeIndex": 5,
+        "green": {
+          "latitude": 48.614714,
+          "longitude": 9.017706
+        },
+        "tee": {
+          "latitude": 48.614867,
+          "longitude": 9.021876
+        }
+      },
+      {
+        "number": 2,
+        "par": 4,
+        "strokeIndex": 13
+      },
+      {
+        "number": 3,
+        "par": 4,
+        "strokeIndex": 3,
+        "green": {
+          "latitude": 48.614976,
+          "longitude": 9.01529
+        },
+        "tee": {
+          "latitude": 48.61231,
+          "longitude": 9.017528
+        }
+      },
+      {
+        "number": 4,
+        "par": 4,
+        "strokeIndex": 17,
+        "green": {
+          "latitude": 48.612885,
+          "longitude": 9.015178
+        },
+        "tee": {
+          "latitude": 48.615218,
+          "longitude": 9.014459
+        }
+      },
+      {
+        "number": 5,
+        "par": 4,
+        "strokeIndex": 11,
+        "green": {
+          "latitude": 48.612025,
+          "longitude": 9.017501
+        },
+        "tee": {
+          "latitude": 48.612992,
+          "longitude": 9.013821
+        }
+      },
+      {
+        "number": 6,
+        "par": 4,
+        "strokeIndex": 1,
+        "green": {
+          "latitude": 48.610363,
+          "longitude": 9.015158
+        },
+        "tee": {
+          "latitude": 48.611989,
+          "longitude": 9.018891
+        }
+      },
+      {
+        "number": 7,
+        "par": 5,
+        "strokeIndex": 7,
+        "green": {
+          "latitude": 48.607199,
+          "longitude": 9.020308
+        },
+        "tee": {
+          "latitude": 48.610108,
+          "longitude": 9.016133
+        }
+      },
+      {
+        "number": 8,
+        "par": 5,
+        "strokeIndex": 9,
+        "green": {
+          "latitude": 48.610753,
+          "longitude": 9.018313
+        },
+        "tee": {
+          "latitude": 48.607082,
+          "longitude": 9.021005
+        }
+      },
+      {
+        "number": 9,
+        "par": 3,
+        "strokeIndex": 15,
+        "green": {
+          "latitude": 48.611692,
+          "longitude": 9.019184
+        },
+        "tee": {
+          "latitude": 48.610565,
+          "longitude": 9.018933
+        }
+      },
+      {
+        "number": 10,
+        "par": 4,
+        "strokeIndex": 4,
+        "green": {
+          "latitude": 48.608912,
+          "longitude": 9.020666
+        },
+        "tee": {
+          "latitude": 48.61203,
+          "longitude": 9.019766
+        }
+      },
+      {
+        "number": 11,
+        "par": 3,
+        "strokeIndex": 14,
+        "green": {
+          "latitude": 48.607489,
+          "longitude": 9.021218
+        },
+        "tee": {
+          "latitude": 48.608807,
+          "longitude": 9.020126
+        }
+      },
+      {
+        "number": 12,
+        "par": 4,
+        "strokeIndex": 8,
+        "green": {
+          "latitude": 48.609495,
+          "longitude": 9.02532
+        },
+        "tee": {
+          "latitude": 48.607486,
+          "longitude": 9.022831
+        }
+      },
+      {
+        "number": 13,
+        "par": 4,
+        "strokeIndex": 18
+      },
+      {
+        "number": 14,
+        "par": 5,
+        "strokeIndex": 6,
+        "green": {
+          "latitude": 48.612165,
+          "longitude": 9.020333
+        },
+        "tee": {
+          "latitude": 48.60787,
+          "longitude": 9.021683
+        }
+      },
+      {
+        "number": 15,
+        "par": 3,
+        "strokeIndex": 12,
+        "green": {
+          "latitude": 48.613529,
+          "longitude": 9.018493
+        },
+        "tee": {
+          "latitude": 48.612717,
+          "longitude": 9.020048
+        }
+      },
+      {
+        "number": 16,
+        "par": 4,
+        "strokeIndex": 16,
+        "green": {
+          "latitude": 48.614212,
+          "longitude": 9.021239
+        },
+        "tee": {
+          "latitude": 48.614187,
+          "longitude": 9.017836
+        }
+      },
+      {
+        "number": 17,
+        "par": 4,
+        "strokeIndex": 2,
+        "green": {
+          "latitude": 48.612127,
+          "longitude": 9.026304
+        },
+        "tee": {
+          "latitude": 48.61271,
+          "longitude": 9.020822
+        }
+      },
+      {
+        "number": 18,
+        "par": 4,
+        "strokeIndex": 10,
+        "green": {
+          "latitude": 48.61434,
+          "longitude": 9.023633
+        },
+        "tee": {
+          "latitude": 48.612278,
+          "longitude": 9.026653
+        }
+      }
+    ],
+    "tees": [
+      {
+        "id": "weiss",
+        "name": "weiss",
+        "gender": "herren",
+        "courseRating": 72.8,
+        "slope": 131,
+        "meters": [],
+        "colorKey": "weiss",
+        "par": 71
+      },
+      {
+        "id": "gelb",
+        "name": "gelb",
+        "gender": "herren",
+        "courseRating": 71.5,
+        "slope": 131,
+        "meters": [],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "blau",
+        "name": "blau",
+        "gender": "herren",
+        "courseRating": 69.4,
+        "slope": 132,
+        "meters": [],
+        "colorKey": "blau"
+      },
+      {
+        "id": "rot",
+        "name": "rot",
+        "gender": "herren",
+        "courseRating": 67.6,
+        "slope": 118,
+        "meters": [],
+        "colorKey": "rot",
+        "par": 71
+      },
+      {
+        "id": "blau-damen",
+        "name": "blau",
+        "gender": "damen",
+        "courseRating": 75.5,
+        "slope": 135,
+        "meters": [],
+        "colorKey": "blau"
+      },
+      {
+        "id": "rot-damen",
+        "name": "rot",
+        "gender": "damen",
+        "courseRating": 72.9,
+        "slope": 128,
+        "meters": [],
+        "colorKey": "rot"
+      }
+    ],
+    "source": "gc-schoenbuch.de (Spielvorgaben-Tabelle Clubplatz 1-18 Stand 25.06.24; Birdiebook; vom Club verlinkte PC-Caddie-Scorekarte); Positionen von Abschlag und Grün © OpenStreetMap-Mitwirkende"
+  },
+  {
     "id": "liebenstein:liebenstein_gelb+liebenstein_rot",
     "name": "",
     "town": "",
