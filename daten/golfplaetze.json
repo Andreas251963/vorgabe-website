@@ -153809,6 +153809,436 @@
     "source": "gc-rheinhessen.de: Course-Handicap-Tabelle (Stand 20.06.2026) und Scorekarte vom Club per E-Mail (30.11.2026); Positionen von Abschlag und Grün © OpenStreetMap-Mitwirkende"
   },
   {
+    "id": "bad_tatzmannsdorf_18",
+    "name": "Reiters Golf & Country Club Bad Tatzmannsdorf",
+    "town": "Bad Tatzmannsdorf",
+    "country": "AT",
+    "latitude": 47.31938,
+    "longitude": 16.23296,
+    "holes": [
+      {
+        "number": 1,
+        "par": 4,
+        "strokeIndex": 17
+      },
+      {
+        "number": 2,
+        "par": 4,
+        "strokeIndex": 13
+      },
+      {
+        "number": 3,
+        "par": 3,
+        "strokeIndex": 11
+      },
+      {
+        "number": 4,
+        "par": 5,
+        "strokeIndex": 5
+      },
+      {
+        "number": 5,
+        "par": 4,
+        "strokeIndex": 1
+      },
+      {
+        "number": 6,
+        "par": 5,
+        "strokeIndex": 7
+      },
+      {
+        "number": 7,
+        "par": 3,
+        "strokeIndex": 15
+      },
+      {
+        "number": 8,
+        "par": 4,
+        "strokeIndex": 9
+      },
+      {
+        "number": 9,
+        "par": 4,
+        "strokeIndex": 3
+      },
+      {
+        "number": 10,
+        "par": 5,
+        "strokeIndex": 18
+      },
+      {
+        "number": 11,
+        "par": 4,
+        "strokeIndex": 6
+      },
+      {
+        "number": 12,
+        "par": 4,
+        "strokeIndex": 10
+      },
+      {
+        "number": 13,
+        "par": 3,
+        "strokeIndex": 4
+      },
+      {
+        "number": 14,
+        "par": 4,
+        "strokeIndex": 12
+      },
+      {
+        "number": 15,
+        "par": 5,
+        "strokeIndex": 8
+      },
+      {
+        "number": 16,
+        "par": 4,
+        "strokeIndex": 2
+      },
+      {
+        "number": 17,
+        "par": 3,
+        "strokeIndex": 14
+      },
+      {
+        "number": 18,
+        "par": 5,
+        "strokeIndex": 16
+      }
+    ],
+    "tees": [
+      {
+        "id": "weiss",
+        "name": "Weiß",
+        "gender": "herren",
+        "courseRating": 73.4,
+        "slope": 131,
+        "meters": [
+          292,
+          375,
+          196,
+          502,
+          414,
+          477,
+          136,
+          328,
+          355,
+          458,
+          306,
+          403,
+          184,
+          342,
+          486,
+          330,
+          152,
+          444
+        ],
+        "colorKey": "weiss"
+      },
+      {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 71.7,
+        "slope": 130,
+        "meters": [
+          276,
+          346,
+          184,
+          483,
+          379,
+          453,
+          128,
+          308,
+          340,
+          441,
+          306,
+          390,
+          173,
+          328,
+          454,
+          312,
+          140,
+          427
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "blau",
+        "name": "Blau",
+        "gender": "damen",
+        "courseRating": 75.0,
+        "slope": 129,
+        "meters": [
+          257,
+          332,
+          177,
+          440,
+          370,
+          420,
+          116,
+          282,
+          318,
+          406,
+          278,
+          356,
+          159,
+          301,
+          426,
+          266,
+          132,
+          392
+        ],
+        "colorKey": "blau"
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 73.3,
+        "slope": 124,
+        "meters": [
+          240,
+          301,
+          167,
+          418,
+          360,
+          402,
+          104,
+          278,
+          301,
+          393,
+          274,
+          345,
+          149,
+          284,
+          412,
+          246,
+          121,
+          377
+        ],
+        "colorKey": "rot"
+      }
+    ],
+    "source": "reitersgolfresort.at: Scorekarte und Vorgabentabelle (abgerufen 30.11.2026)"
+  },
+  {
+    "id": "donnerskirchen_18",
+    "name": "Golfclub Neusiedlersee-Donnerskirchen",
+    "town": "Donnerskirchen",
+    "country": "AT",
+    "latitude": 47.88094,
+    "longitude": 16.66558,
+    "holes": [
+      {
+        "number": 1,
+        "par": 4,
+        "strokeIndex": 15
+      },
+      {
+        "number": 2,
+        "par": 5,
+        "strokeIndex": 1
+      },
+      {
+        "number": 3,
+        "par": 3,
+        "strokeIndex": 11
+      },
+      {
+        "number": 4,
+        "par": 4,
+        "strokeIndex": 9
+      },
+      {
+        "number": 5,
+        "par": 5,
+        "strokeIndex": 3
+      },
+      {
+        "number": 6,
+        "par": 4,
+        "strokeIndex": 5
+      },
+      {
+        "number": 7,
+        "par": 4,
+        "strokeIndex": 13
+      },
+      {
+        "number": 8,
+        "par": 4,
+        "strokeIndex": 7
+      },
+      {
+        "number": 9,
+        "par": 3,
+        "strokeIndex": 17
+      },
+      {
+        "number": 10,
+        "par": 5,
+        "strokeIndex": 6
+      },
+      {
+        "number": 11,
+        "par": 4,
+        "strokeIndex": 8
+      },
+      {
+        "number": 12,
+        "par": 3,
+        "strokeIndex": 16
+      },
+      {
+        "number": 13,
+        "par": 5,
+        "strokeIndex": 2
+      },
+      {
+        "number": 14,
+        "par": 3,
+        "strokeIndex": 12
+      },
+      {
+        "number": 15,
+        "par": 4,
+        "strokeIndex": 4
+      },
+      {
+        "number": 16,
+        "par": 4,
+        "strokeIndex": 10
+      },
+      {
+        "number": 17,
+        "par": 3,
+        "strokeIndex": 18
+      },
+      {
+        "number": 18,
+        "par": 5,
+        "strokeIndex": 14
+      }
+    ],
+    "tees": [
+      {
+        "id": "weiss",
+        "name": "Weiß",
+        "gender": "herren",
+        "courseRating": 72.9,
+        "slope": 130,
+        "meters": [
+          332,
+          526,
+          192,
+          369,
+          489,
+          371,
+          344,
+          400,
+          158,
+          498,
+          340,
+          167,
+          477,
+          143,
+          368,
+          344,
+          165,
+          480
+        ],
+        "colorKey": "weiss"
+      },
+      {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 71.8,
+        "slope": 130,
+        "meters": [
+          318,
+          507,
+          180,
+          360,
+          489,
+          356,
+          332,
+          384,
+          146,
+          476,
+          340,
+          148,
+          477,
+          133,
+          358,
+          344,
+          165,
+          444
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "blau",
+        "name": "Blau",
+        "gender": "damen",
+        "courseRating": 74.4,
+        "slope": 127,
+        "meters": [
+          291,
+          469,
+          159,
+          333,
+          425,
+          334,
+          303,
+          353,
+          135,
+          465,
+          301,
+          139,
+          430,
+          121,
+          328,
+          308,
+          141,
+          444
+        ],
+        "colorKey": "blau"
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 73.9,
+        "slope": 130,
+        "meters": [
+          282,
+          460,
+          159,
+          313,
+          425,
+          334,
+          293,
+          341,
+          117,
+          465,
+          283,
+          119,
+          420,
+          109,
+          328,
+          298,
+          141,
+          398
+        ],
+        "colorKey": "rot"
+      }
+    ],
+    "source": "gcdonnerskirchen.at: Scorekarte und Vorgabentabelle (abgerufen 30.11.2026)"
+  },
+  {
     "id": "liebenstein:liebenstein_gelb+liebenstein_rot",
     "name": "",
     "town": "",
