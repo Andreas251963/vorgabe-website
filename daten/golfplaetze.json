@@ -165693,92 +165693,236 @@
       {
         "number": 1,
         "par": 5,
-        "strokeIndex": 9
+        "strokeIndex": 9,
+        "green": {
+          "latitude": 49.166064,
+          "longitude": 8.776749
+        },
+        "tee": {
+          "latitude": 49.168974,
+          "longitude": 8.780829
+        }
       },
       {
         "number": 2,
         "par": 3,
-        "strokeIndex": 17
+        "strokeIndex": 17,
+        "green": {
+          "latitude": 49.16713,
+          "longitude": 8.776875
+        },
+        "tee": {
+          "latitude": 49.165943,
+          "longitude": 8.776231
+        }
       },
       {
         "number": 3,
         "par": 4,
-        "strokeIndex": 7
+        "strokeIndex": 7,
+        "green": {
+          "latitude": 49.168989,
+          "longitude": 8.779925
+        },
+        "tee": {
+          "latitude": 49.167213,
+          "longitude": 8.775561
+        }
       },
       {
         "number": 4,
         "par": 4,
-        "strokeIndex": 15
+        "strokeIndex": 15,
+        "green": {
+          "latitude": 49.1717,
+          "longitude": 8.78102
+        },
+        "tee": {
+          "latitude": 49.169459,
+          "longitude": 8.779764
+        }
       },
       {
         "number": 5,
         "par": 5,
-        "strokeIndex": 5
+        "strokeIndex": 5,
+        "green": {
+          "latitude": 49.169621,
+          "longitude": 8.775193
+        },
+        "tee": {
+          "latitude": 49.171789,
+          "longitude": 8.780246
+        }
       },
       {
         "number": 6,
         "par": 4,
-        "strokeIndex": 13
+        "strokeIndex": 13,
+        "green": {
+          "latitude": 49.16928,
+          "longitude": 8.770847
+        },
+        "tee": {
+          "latitude": 49.168625,
+          "longitude": 8.774545
+        }
       },
       {
         "number": 7,
         "par": 3,
-        "strokeIndex": 11
+        "strokeIndex": 11,
+        "green": {
+          "latitude": 49.169814,
+          "longitude": 8.768324
+        },
+        "tee": {
+          "latitude": 49.168078,
+          "longitude": 8.769515
+        }
       },
       {
         "number": 8,
         "par": 5,
-        "strokeIndex": 1
+        "strokeIndex": 1,
+        "green": {
+          "latitude": 49.16949,
+          "longitude": 8.774287
+        },
+        "tee": {
+          "latitude": 49.170672,
+          "longitude": 8.767767
+        }
       },
       {
         "number": 9,
         "par": 4,
-        "strokeIndex": 3
+        "strokeIndex": 3,
+        "green": {
+          "latitude": 49.169179,
+          "longitude": 8.779321
+        },
+        "tee": {
+          "latitude": 49.169106,
+          "longitude": 8.774904
+        }
       },
       {
         "number": 10,
         "par": 4,
-        "strokeIndex": 12
+        "strokeIndex": 12,
+        "green": {
+          "latitude": 49.171927,
+          "longitude": 8.781971
+        },
+        "tee": {
+          "latitude": 49.169499,
+          "longitude": 8.781782
+        }
       },
       {
         "number": 11,
         "par": 4,
-        "strokeIndex": 16
+        "strokeIndex": 16,
+        "green": {
+          "latitude": 49.173926,
+          "longitude": 8.785013
+        },
+        "tee": {
+          "latitude": 49.172296,
+          "longitude": 8.782249
+        }
       },
       {
         "number": 12,
         "par": 5,
-        "strokeIndex": 2
+        "strokeIndex": 2,
+        "green": {
+          "latitude": 49.173048,
+          "longitude": 8.790043
+        },
+        "tee": {
+          "latitude": 49.173304,
+          "longitude": 8.784526
+        }
       },
       {
         "number": 13,
         "par": 3,
-        "strokeIndex": 18
+        "strokeIndex": 18,
+        "green": {
+          "latitude": 49.173407,
+          "longitude": 8.788109
+        },
+        "tee": {
+          "latitude": 49.172526,
+          "longitude": 8.790148
+        }
       },
       {
         "number": 14,
         "par": 4,
-        "strokeIndex": 4
+        "strokeIndex": 4,
+        "green": {
+          "latitude": 49.172654,
+          "longitude": 8.783995
+        },
+        "tee": {
+          "latitude": 49.172876,
+          "longitude": 8.788478
+        }
       },
       {
         "number": 15,
         "par": 3,
-        "strokeIndex": 14
+        "strokeIndex": 14,
+        "green": {
+          "latitude": 49.171739,
+          "longitude": 8.78501
+        },
+        "tee": {
+          "latitude": 49.172487,
+          "longitude": 8.78324
+        }
       },
       {
         "number": 16,
         "par": 5,
-        "strokeIndex": 6
+        "strokeIndex": 6,
+        "green": {
+          "latitude": 49.172193,
+          "longitude": 8.790009
+        },
+        "tee": {
+          "latitude": 49.170783,
+          "longitude": 8.784075
+        }
       },
       {
         "number": 17,
         "par": 4,
-        "strokeIndex": 8
+        "strokeIndex": 8,
+        "green": {
+          "latitude": 49.170892,
+          "longitude": 8.786338
+        },
+        "tee": {
+          "latitude": 49.171768,
+          "longitude": 8.790052
+        }
       },
       {
         "number": 18,
         "par": 3,
-        "strokeIndex": 10
+        "strokeIndex": 10,
+        "green": {
+          "latitude": 49.169759,
+          "longitude": 8.782887
+        },
+        "tee": {
+          "latitude": 49.170595,
+          "longitude": 8.785049
+        }
       }
     ],
     "tees": [
