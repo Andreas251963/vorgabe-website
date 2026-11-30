@@ -165539,6 +165539,222 @@
     "source": "gc-schoenbuch.de (Spielvorgaben-Tabelle Clubplatz 1-18 Stand 25.06.24; Birdiebook; vom Club verlinkte PC-Caddie-Scorekarte); Positionen von Abschlag und Grün © OpenStreetMap-Mitwirkende"
   },
   {
+    "id": "heitlinger_18",
+    "name": "Golf Resort Heitlinger Tiefenbach e.V.",
+    "town": "Östringen-Tiefenbach",
+    "country": "DE",
+    "latitude": 49.1695306,
+    "longitude": 8.7783319,
+    "holes": [
+      {
+        "number": 1,
+        "par": 5,
+        "strokeIndex": 9
+      },
+      {
+        "number": 2,
+        "par": 3,
+        "strokeIndex": 17
+      },
+      {
+        "number": 3,
+        "par": 4,
+        "strokeIndex": 7
+      },
+      {
+        "number": 4,
+        "par": 4,
+        "strokeIndex": 15
+      },
+      {
+        "number": 5,
+        "par": 5,
+        "strokeIndex": 5
+      },
+      {
+        "number": 6,
+        "par": 4,
+        "strokeIndex": 13
+      },
+      {
+        "number": 7,
+        "par": 3,
+        "strokeIndex": 11
+      },
+      {
+        "number": 8,
+        "par": 5,
+        "strokeIndex": 1
+      },
+      {
+        "number": 9,
+        "par": 4,
+        "strokeIndex": 3
+      },
+      {
+        "number": 10,
+        "par": 4,
+        "strokeIndex": 12
+      },
+      {
+        "number": 11,
+        "par": 4,
+        "strokeIndex": 16
+      },
+      {
+        "number": 12,
+        "par": 5,
+        "strokeIndex": 2
+      },
+      {
+        "number": 13,
+        "par": 3,
+        "strokeIndex": 18
+      },
+      {
+        "number": 14,
+        "par": 4,
+        "strokeIndex": 4
+      },
+      {
+        "number": 15,
+        "par": 3,
+        "strokeIndex": 14
+      },
+      {
+        "number": 16,
+        "par": 5,
+        "strokeIndex": 6
+      },
+      {
+        "number": 17,
+        "par": 4,
+        "strokeIndex": 8
+      },
+      {
+        "number": 18,
+        "par": 3,
+        "strokeIndex": 10
+      }
+    ],
+    "tees": [
+      {
+        "id": "weiss",
+        "name": "Weiß",
+        "gender": "herren",
+        "courseRating": 72.4,
+        "slope": 136,
+        "meters": [
+          458,
+          143,
+          400,
+          265,
+          490,
+          340,
+          204,
+          514,
+          413,
+          265,
+          269,
+          514,
+          175,
+          344,
+          155,
+          513,
+          299,
+          186
+        ],
+        "colorKey": "weiss"
+      },
+      {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 71.2,
+        "slope": 137,
+        "meters": [
+          440,
+          143,
+          386,
+          265,
+          484,
+          306,
+          204,
+          498,
+          361,
+          265,
+          269,
+          494,
+          175,
+          326,
+          155,
+          465,
+          294,
+          186
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 72.5,
+        "slope": 135,
+        "meters": [
+          368,
+          121,
+          332,
+          248,
+          431,
+          253,
+          163,
+          448,
+          289,
+          239,
+          251,
+          462,
+          132,
+          289,
+          119,
+          424,
+          273,
+          130
+        ],
+        "colorKey": "rot"
+      },
+      {
+        "id": "gelb-damen",
+        "name": "Gelb",
+        "gender": "damen",
+        "courseRating": 77.8,
+        "slope": 137,
+        "meters": [
+          440,
+          143,
+          386,
+          265,
+          484,
+          306,
+          204,
+          498,
+          361,
+          265,
+          269,
+          494,
+          175,
+          326,
+          155,
+          465,
+          294,
+          186
+        ],
+        "colorKey": "gelb",
+        "par": 74
+      }
+    ],
+    "source": "heitlinger.de: Birdiebook mit Scorekarte (PDF; Stand 10/2026)"
+  },
+  {
     "id": "liebenstein:liebenstein_gelb+liebenstein_rot",
     "name": "",
     "town": "",
