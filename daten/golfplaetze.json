@@ -165755,6 +165755,676 @@
     "source": "heitlinger.de: Birdiebook mit Scorekarte (PDF; Stand 10/2026)"
   },
   {
+    "id": "muehlenhof_18",
+    "name": "Mühlenhof Golf & Country Club e.V.",
+    "town": "Kalkar",
+    "country": "DE",
+    "latitude": 51.7438987,
+    "longitude": 6.3659109,
+    "holes": [
+      {
+        "number": 1,
+        "par": 4,
+        "strokeIndex": 11
+      },
+      {
+        "number": 2,
+        "par": 5,
+        "strokeIndex": 5
+      },
+      {
+        "number": 3,
+        "par": 4,
+        "strokeIndex": 9
+      },
+      {
+        "number": 4,
+        "par": 3,
+        "strokeIndex": 17
+      },
+      {
+        "number": 5,
+        "par": 4,
+        "strokeIndex": 3
+      },
+      {
+        "number": 6,
+        "par": 5,
+        "strokeIndex": 1
+      },
+      {
+        "number": 7,
+        "par": 3,
+        "strokeIndex": 15
+      },
+      {
+        "number": 8,
+        "par": 5,
+        "strokeIndex": 7
+      },
+      {
+        "number": 9,
+        "par": 4,
+        "strokeIndex": 13
+      },
+      {
+        "number": 10,
+        "par": 4,
+        "strokeIndex": 18
+      },
+      {
+        "number": 11,
+        "par": 3,
+        "strokeIndex": 16
+      },
+      {
+        "number": 12,
+        "par": 5,
+        "strokeIndex": 4
+      },
+      {
+        "number": 13,
+        "par": 3,
+        "strokeIndex": 14
+      },
+      {
+        "number": 14,
+        "par": 4,
+        "strokeIndex": 12
+      },
+      {
+        "number": 15,
+        "par": 4,
+        "strokeIndex": 2
+      },
+      {
+        "number": 16,
+        "par": 4,
+        "strokeIndex": 8
+      },
+      {
+        "number": 17,
+        "par": 4,
+        "strokeIndex": 10
+      },
+      {
+        "number": 18,
+        "par": 4,
+        "strokeIndex": 6
+      }
+    ],
+    "tees": [
+      {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 73.4,
+        "slope": 134,
+        "meters": [
+          335,
+          457,
+          381,
+          200,
+          393,
+          519,
+          213,
+          437,
+          331,
+          269,
+          145,
+          448,
+          144,
+          255,
+          404,
+          363,
+          327,
+          380
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 75.0,
+        "slope": 134,
+        "meters": [
+          287,
+          369,
+          332,
+          172,
+          327,
+          438,
+          180,
+          423,
+          315,
+          231,
+          130,
+          373,
+          114,
+          230,
+          347,
+          302,
+          291,
+          366
+        ],
+        "colorKey": "rot"
+      }
+    ],
+    "source": "muehlenhof-golf.de: Spielvorgabentabelle (PDF) und eingebettete Scorekarte (scorecard4you)"
+  },
+  {
+    "id": "gut_neuenhof_18",
+    "name": "Golf-Club Gut Neuenhof e.V.",
+    "town": "Fröndenberg",
+    "country": "DE",
+    "latitude": 51.4890523,
+    "longitude": 7.7496199,
+    "holes": [
+      {
+        "number": 1,
+        "par": 4,
+        "strokeIndex": 17
+      },
+      {
+        "number": 2,
+        "par": 3,
+        "strokeIndex": 11
+      },
+      {
+        "number": 3,
+        "par": 4,
+        "strokeIndex": 1
+      },
+      {
+        "number": 4,
+        "par": 5,
+        "strokeIndex": 9
+      },
+      {
+        "number": 5,
+        "par": 3,
+        "strokeIndex": 15
+      },
+      {
+        "number": 6,
+        "par": 4,
+        "strokeIndex": 7
+      },
+      {
+        "number": 7,
+        "par": 4,
+        "strokeIndex": 5
+      },
+      {
+        "number": 8,
+        "par": 3,
+        "strokeIndex": 13
+      },
+      {
+        "number": 9,
+        "par": 5,
+        "strokeIndex": 3
+      },
+      {
+        "number": 10,
+        "par": 4,
+        "strokeIndex": 2
+      },
+      {
+        "number": 11,
+        "par": 3,
+        "strokeIndex": 14
+      },
+      {
+        "number": 12,
+        "par": 4,
+        "strokeIndex": 16
+      },
+      {
+        "number": 13,
+        "par": 5,
+        "strokeIndex": 12
+      },
+      {
+        "number": 14,
+        "par": 4,
+        "strokeIndex": 8
+      },
+      {
+        "number": 15,
+        "par": 5,
+        "strokeIndex": 6
+      },
+      {
+        "number": 16,
+        "par": 4,
+        "strokeIndex": 10
+      },
+      {
+        "number": 17,
+        "par": 3,
+        "strokeIndex": 18
+      },
+      {
+        "number": 18,
+        "par": 4,
+        "strokeIndex": 4
+      }
+    ],
+    "tees": [
+      {
+        "id": "weiss",
+        "name": "Weiß",
+        "gender": "herren",
+        "courseRating": 72.9,
+        "slope": 141,
+        "meters": [
+          339,
+          172,
+          373,
+          463,
+          171,
+          372,
+          404,
+          166,
+          521,
+          427,
+          184,
+          337,
+          510,
+          369,
+          476,
+          342,
+          193,
+          336
+        ],
+        "colorKey": "weiss"
+      },
+      {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 71.1,
+        "slope": 136,
+        "meters": [
+          326,
+          164,
+          360,
+          449,
+          161,
+          359,
+          387,
+          153,
+          463,
+          402,
+          170,
+          313,
+          471,
+          343,
+          447,
+          306,
+          174,
+          324
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "blau",
+        "name": "Blau",
+        "gender": "damen",
+        "courseRating": 74.7,
+        "slope": 130,
+        "meters": [
+          291,
+          153,
+          333,
+          408,
+          149,
+          343,
+          352,
+          143,
+          450,
+          385,
+          160,
+          301,
+          414,
+          328,
+          415,
+          294,
+          154,
+          296
+        ],
+        "colorKey": "blau"
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 72.1,
+        "slope": 129,
+        "meters": [
+          278,
+          145,
+          322,
+          396,
+          131,
+          310,
+          320,
+          133,
+          419,
+          358,
+          145,
+          266,
+          381,
+          303,
+          401,
+          269,
+          133,
+          286
+        ],
+        "colorKey": "rot"
+      }
+    ],
+    "source": "golfclub-gut-neuenhof.de: Scorekarte (PDF; Stand 2021)"
+  },
+  {
+    "id": "kemnader_see_18",
+    "name": "Golfclub am Kemnader See e.V.",
+    "town": "Witten",
+    "country": "DE",
+    "latitude": 51.4312019,
+    "longitude": 7.2877702,
+    "holes": [
+      {
+        "number": 1,
+        "par": 3,
+        "strokeIndex": 15,
+        "green": {
+          "latitude": 51.430782,
+          "longitude": 7.287841
+        },
+        "tee": {
+          "latitude": 51.43014,
+          "longitude": 7.288871
+        }
+      },
+      {
+        "number": 2,
+        "par": 3,
+        "strokeIndex": 7,
+        "green": {
+          "latitude": 51.431553,
+          "longitude": 7.288584
+        },
+        "tee": {
+          "latitude": 51.431217,
+          "longitude": 7.286505
+        }
+      },
+      {
+        "number": 3,
+        "par": 4,
+        "strokeIndex": 13,
+        "green": {
+          "latitude": 51.43161,
+          "longitude": 7.2856
+        },
+        "tee": {
+          "latitude": 51.431706,
+          "longitude": 7.28846
+        }
+      },
+      {
+        "number": 4,
+        "par": 4,
+        "strokeIndex": 3,
+        "green": {
+          "latitude": 51.433852,
+          "longitude": 7.288898
+        },
+        "tee": {
+          "latitude": 51.431812,
+          "longitude": 7.285681
+        }
+      },
+      {
+        "number": 5,
+        "par": 4,
+        "strokeIndex": 9,
+        "green": {
+          "latitude": 51.431932,
+          "longitude": 7.28691
+        },
+        "tee": {
+          "latitude": 51.433697,
+          "longitude": 7.289147
+        }
+      },
+      {
+        "number": 6,
+        "par": 4,
+        "strokeIndex": 11,
+        "green": {
+          "latitude": 51.433459,
+          "longitude": 7.289407
+        },
+        "tee": {
+          "latitude": 51.431755,
+          "longitude": 7.287294
+        }
+      },
+      {
+        "number": 7,
+        "par": 3,
+        "strokeIndex": 1,
+        "green": {
+          "latitude": 51.431889,
+          "longitude": 7.288326
+        },
+        "tee": {
+          "latitude": 51.433375,
+          "longitude": 7.289796
+        }
+      },
+      {
+        "number": 8,
+        "par": 3,
+        "strokeIndex": 5,
+        "green": {
+          "latitude": 51.431488,
+          "longitude": 7.289219
+        },
+        "tee": {
+          "latitude": 51.432431,
+          "longitude": 7.289611
+        }
+      },
+      {
+        "number": 9,
+        "par": 3,
+        "strokeIndex": 17,
+        "green": {
+          "latitude": 51.430208,
+          "longitude": 7.289453
+        },
+        "tee": {
+          "latitude": 51.430957,
+          "longitude": 7.288715
+        }
+      },
+      {
+        "number": 10,
+        "par": 3,
+        "strokeIndex": 16,
+        "green": {
+          "latitude": 51.430782,
+          "longitude": 7.287841
+        },
+        "tee": {
+          "latitude": 51.43014,
+          "longitude": 7.288871
+        }
+      },
+      {
+        "number": 11,
+        "par": 3,
+        "strokeIndex": 8,
+        "green": {
+          "latitude": 51.431553,
+          "longitude": 7.288584
+        },
+        "tee": {
+          "latitude": 51.431217,
+          "longitude": 7.286505
+        }
+      },
+      {
+        "number": 12,
+        "par": 4,
+        "strokeIndex": 14,
+        "green": {
+          "latitude": 51.43161,
+          "longitude": 7.2856
+        },
+        "tee": {
+          "latitude": 51.431706,
+          "longitude": 7.28846
+        }
+      },
+      {
+        "number": 13,
+        "par": 4,
+        "strokeIndex": 4
+      },
+      {
+        "number": 14,
+        "par": 4,
+        "strokeIndex": 10,
+        "green": {
+          "latitude": 51.431932,
+          "longitude": 7.28691
+        },
+        "tee": {
+          "latitude": 51.433697,
+          "longitude": 7.289147
+        }
+      },
+      {
+        "number": 15,
+        "par": 4,
+        "strokeIndex": 12,
+        "green": {
+          "latitude": 51.433459,
+          "longitude": 7.289407
+        },
+        "tee": {
+          "latitude": 51.431755,
+          "longitude": 7.287294
+        }
+      },
+      {
+        "number": 16,
+        "par": 3,
+        "strokeIndex": 2,
+        "green": {
+          "latitude": 51.431889,
+          "longitude": 7.288326
+        },
+        "tee": {
+          "latitude": 51.433375,
+          "longitude": 7.289796
+        }
+      },
+      {
+        "number": 17,
+        "par": 3,
+        "strokeIndex": 6,
+        "green": {
+          "latitude": 51.431488,
+          "longitude": 7.289219
+        },
+        "tee": {
+          "latitude": 51.432431,
+          "longitude": 7.289611
+        }
+      },
+      {
+        "number": 18,
+        "par": 3,
+        "strokeIndex": 18,
+        "green": {
+          "latitude": 51.430208,
+          "longitude": 7.289453
+        },
+        "tee": {
+          "latitude": 51.430957,
+          "longitude": 7.288715
+        }
+      }
+    ],
+    "tees": [
+      {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 62.8,
+        "slope": 108,
+        "meters": [
+          127,
+          175,
+          215,
+          346,
+          291,
+          250,
+          202,
+          107,
+          105,
+          127,
+          175,
+          215,
+          394,
+          291,
+          250,
+          202,
+          107,
+          105
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 65.4,
+        "slope": 114,
+        "meters": [
+          127,
+          175,
+          215,
+          346,
+          291,
+          250,
+          202,
+          107,
+          105,
+          127,
+          175,
+          215,
+          394,
+          291,
+          250,
+          202,
+          107,
+          105
+        ],
+        "colorKey": "rot",
+        "par": 65
+      }
+    ],
+    "source": "golfclub-kemnadersee.de: Scorekarte (PDF; Stand Juni 2024); Positionen von Abschlag und Grün © OpenStreetMap-Mitwirkende"
+  },
+  {
     "id": "liebenstein:liebenstein_gelb+liebenstein_rot",
     "name": "",
     "town": "",
