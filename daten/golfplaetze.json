@@ -122127,6 +122127,35 @@
     ],
     "tees": [
       {
+        "id": "gold",
+        "name": "Gold",
+        "gender": "herren",
+        "courseRating": 70.8,
+        "slope": 133,
+        "meters": [
+          433,
+          324,
+          326,
+          257,
+          442,
+          300,
+          250,
+          117,
+          269,
+          423,
+          292,
+          107,
+          302,
+          491,
+          142,
+          368,
+          297,
+          212
+        ],
+        "colorKey": "gold",
+        "par": 72
+      },
+      {
         "id": "gelb",
         "name": "Gelb",
         "gender": "herren",
@@ -122181,6 +122210,35 @@
           171
         ],
         "colorKey": "blau"
+      },
+      {
+        "id": "gold-damen",
+        "name": "Gold",
+        "gender": "damen",
+        "courseRating": 77.3,
+        "slope": 137,
+        "meters": [
+          433,
+          324,
+          326,
+          257,
+          442,
+          300,
+          250,
+          117,
+          269,
+          423,
+          292,
+          107,
+          302,
+          491,
+          142,
+          368,
+          297,
+          212
+        ],
+        "colorKey": "gold",
+        "par": 72
       },
       {
         "id": "gelb-damen",
