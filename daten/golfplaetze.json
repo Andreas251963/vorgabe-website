@@ -166425,6 +166425,338 @@
     "source": "golfclub-kemnadersee.de: Scorekarte (PDF; Stand Juni 2024); Positionen von Abschlag und Grün © OpenStreetMap-Mitwirkende"
   },
   {
+    "id": "celle_18",
+    "name": "Golfclub Herzogstadt Celle e.V.",
+    "town": "Celle",
+    "country": "DE",
+    "latitude": 52.6594834,
+    "longitude": 10.15703,
+    "holes": [
+      {
+        "number": 1,
+        "par": 4,
+        "strokeIndex": 3,
+        "green": {
+          "latitude": 52.654605,
+          "longitude": 10.151747
+        },
+        "tee": {
+          "latitude": 52.65647,
+          "longitude": 10.15569
+        }
+      },
+      {
+        "number": 2,
+        "par": 4,
+        "strokeIndex": 5,
+        "green": {
+          "latitude": 52.656284,
+          "longitude": 10.154743
+        },
+        "tee": {
+          "latitude": 52.654736,
+          "longitude": 10.149668
+        }
+      },
+      {
+        "number": 3,
+        "par": 4,
+        "strokeIndex": 9,
+        "green": {
+          "latitude": 52.658977,
+          "longitude": 10.151684
+        },
+        "tee": {
+          "latitude": 52.656614,
+          "longitude": 10.153828
+        }
+      },
+      {
+        "number": 4,
+        "par": 4,
+        "strokeIndex": 1,
+        "green": {
+          "latitude": 52.655448,
+          "longitude": 10.150188
+        },
+        "tee": {
+          "latitude": 52.658153,
+          "longitude": 10.151764
+        }
+      },
+      {
+        "number": 5,
+        "par": 4,
+        "strokeIndex": 7,
+        "green": {
+          "latitude": 52.655255,
+          "longitude": 10.146868
+        },
+        "tee": {
+          "latitude": 52.656207,
+          "longitude": 10.150687
+        }
+      },
+      {
+        "number": 6,
+        "par": 3,
+        "strokeIndex": 15,
+        "green": {
+          "latitude": 52.656934,
+          "longitude": 10.146673
+        },
+        "tee": {
+          "latitude": 52.655551,
+          "longitude": 10.146224
+        }
+      },
+      {
+        "number": 7,
+        "par": 4,
+        "strokeIndex": 11,
+        "green": {
+          "latitude": 52.656791,
+          "longitude": 10.151477
+        },
+        "tee": {
+          "latitude": 52.656965,
+          "longitude": 10.147336
+        }
+      },
+      {
+        "number": 8,
+        "par": 4,
+        "strokeIndex": 17,
+        "green": {
+          "latitude": 52.659483,
+          "longitude": 10.150716
+        },
+        "tee": {
+          "latitude": 52.657153,
+          "longitude": 10.150213
+        }
+      },
+      {
+        "number": 9,
+        "par": 4,
+        "strokeIndex": 13,
+        "green": {
+          "latitude": 52.657505,
+          "longitude": 10.154149
+        },
+        "tee": {
+          "latitude": 52.659602,
+          "longitude": 10.152697
+        }
+      },
+      {
+        "number": 10,
+        "par": 3,
+        "strokeIndex": 16,
+        "green": {
+          "latitude": 52.658938,
+          "longitude": 10.156489
+        },
+        "tee": {
+          "latitude": 52.657739,
+          "longitude": 10.155104
+        }
+      },
+      {
+        "number": 11,
+        "par": 5,
+        "strokeIndex": 12,
+        "green": {
+          "latitude": 52.661762,
+          "longitude": 10.164433
+        },
+        "tee": {
+          "latitude": 52.659583,
+          "longitude": 10.158594
+        }
+      },
+      {
+        "number": 12,
+        "par": 4,
+        "strokeIndex": 2,
+        "green": {
+          "latitude": 52.664325,
+          "longitude": 10.167715
+        },
+        "tee": {
+          "latitude": 52.662335,
+          "longitude": 10.163086
+        }
+      },
+      {
+        "number": 13,
+        "par": 4,
+        "strokeIndex": 8,
+        "green": {
+          "latitude": 52.662571,
+          "longitude": 10.164543
+        },
+        "tee": {
+          "latitude": 52.6641,
+          "longitude": 10.168245
+        }
+      },
+      {
+        "number": 14,
+        "par": 4,
+        "strokeIndex": 10,
+        "green": {
+          "latitude": 52.659248,
+          "longitude": 10.166507
+        },
+        "tee": {
+          "latitude": 52.662199,
+          "longitude": 10.165036
+        }
+      },
+      {
+        "number": 15,
+        "par": 4,
+        "strokeIndex": 14,
+        "green": {
+          "latitude": 52.658812,
+          "longitude": 10.160823
+        },
+        "tee": {
+          "latitude": 52.659036,
+          "longitude": 10.164987
+        }
+      },
+      {
+        "number": 16,
+        "par": 4,
+        "strokeIndex": 6,
+        "green": {
+          "latitude": 52.659893,
+          "longitude": 10.164811
+        },
+        "tee": {
+          "latitude": 52.659016,
+          "longitude": 10.15995
+        }
+      },
+      {
+        "number": 17,
+        "par": 3,
+        "strokeIndex": 18,
+        "green": {
+          "latitude": 52.661093,
+          "longitude": 10.164461
+        },
+        "tee": {
+          "latitude": 52.659661,
+          "longitude": 10.165725
+        }
+      },
+      {
+        "number": 18,
+        "par": 5,
+        "strokeIndex": 4,
+        "green": {
+          "latitude": 52.658387,
+          "longitude": 10.158035
+        },
+        "tee": {
+          "latitude": 52.660932,
+          "longitude": 10.163979
+        }
+      }
+    ],
+    "tees": [
+      {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 71.3,
+        "slope": 129,
+        "meters": [
+          342,
+          381,
+          301,
+          379,
+          311,
+          152,
+          278,
+          263,
+          309,
+          161,
+          469,
+          387,
+          300,
+          344,
+          302,
+          365,
+          177,
+          501
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "herren",
+        "courseRating": 68.0,
+        "slope": 115,
+        "meters": [
+          296,
+          336,
+          273,
+          322,
+          276,
+          134,
+          245,
+          224,
+          266,
+          141,
+          414,
+          349,
+          270,
+          296,
+          261,
+          339,
+          156,
+          431
+        ],
+        "colorKey": "rot",
+        "par": 69
+      },
+      {
+        "id": "rot-damen",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 73.2,
+        "slope": 125,
+        "meters": [
+          296,
+          336,
+          273,
+          322,
+          276,
+          134,
+          245,
+          224,
+          266,
+          141,
+          414,
+          349,
+          270,
+          296,
+          261,
+          339,
+          156,
+          431
+        ],
+        "colorKey": "rot"
+      }
+    ],
+    "source": "golf-celle.de: Scorekarte; Course-Handicap-Tabelle AB 1-18; Bahnbeschreibungen; Positionen von Abschlag und Grün © OpenStreetMap-Mitwirkende"
+  },
+  {
     "id": "liebenstein:liebenstein_gelb+liebenstein_rot",
     "name": "",
     "town": "",
