@@ -104777,7 +104777,15 @@
       {
         "number": 2,
         "par": 3,
-        "strokeIndex": 15
+        "strokeIndex": 15,
+        "green": {
+          "latitude": 51.529507,
+          "longitude": 12.570115
+        },
+        "tee": {
+          "latitude": 51.529273,
+          "longitude": 12.572046
+        }
       },
       {
         "number": 3,
@@ -104938,7 +104946,15 @@
       {
         "number": 15,
         "par": 4,
-        "strokeIndex": 10
+        "strokeIndex": 10,
+        "green": {
+          "latitude": 51.521763,
+          "longitude": 12.567385
+        },
+        "tee": {
+          "latitude": 51.522835,
+          "longitude": 12.565374
+        }
       },
       {
         "number": 16,
