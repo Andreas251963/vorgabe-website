@@ -172814,6 +172814,279 @@
     "source": "Club, per E-Mail vom 01.12.2026: Scorekarte 2026/2027 und Course-Handicap-Tabellen AB 1-18; Positionen von Abschlag und Grün © OpenStreetMap-Mitwirkende"
   },
   {
+    "id": "vechta_welpe_18",
+    "name": "Golfclub Vechta-Welpe e. V.",
+    "town": "Vechta",
+    "country": "DE",
+    "latitude": 52.7106,
+    "longitude": 8.3056,
+    "holes": [
+      {
+        "number": 1,
+        "par": 4,
+        "strokeIndex": 7
+      },
+      {
+        "number": 2,
+        "par": 5,
+        "strokeIndex": 1
+      },
+      {
+        "number": 3,
+        "par": 4,
+        "strokeIndex": 17
+      },
+      {
+        "number": 4,
+        "par": 4,
+        "strokeIndex": 9
+      },
+      {
+        "number": 5,
+        "par": 3,
+        "strokeIndex": 11
+      },
+      {
+        "number": 6,
+        "par": 5,
+        "strokeIndex": 5
+      },
+      {
+        "number": 7,
+        "par": 3,
+        "strokeIndex": 15
+      },
+      {
+        "number": 8,
+        "par": 4,
+        "strokeIndex": 13
+      },
+      {
+        "number": 9,
+        "par": 4,
+        "strokeIndex": 3
+      },
+      {
+        "number": 10,
+        "par": 4,
+        "strokeIndex": 2
+      },
+      {
+        "number": 11,
+        "par": 4,
+        "strokeIndex": 10
+      },
+      {
+        "number": 12,
+        "par": 5,
+        "strokeIndex": 8
+      },
+      {
+        "number": 13,
+        "par": 3,
+        "strokeIndex": 18
+      },
+      {
+        "number": 14,
+        "par": 4,
+        "strokeIndex": 6
+      },
+      {
+        "number": 15,
+        "par": 3,
+        "strokeIndex": 16
+      },
+      {
+        "number": 16,
+        "par": 4,
+        "strokeIndex": 4
+      },
+      {
+        "number": 17,
+        "par": 4,
+        "strokeIndex": 12
+      },
+      {
+        "number": 18,
+        "par": 5,
+        "strokeIndex": 14
+      }
+    ],
+    "tees": [
+      {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 72.7,
+        "slope": 133,
+        "meters": [
+          271,
+          553,
+          278,
+          299,
+          173,
+          488,
+          199,
+          333,
+          353,
+          407,
+          314,
+          439,
+          120,
+          364,
+          194,
+          385,
+          342,
+          445
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "blau",
+        "name": "Blau",
+        "gender": "herren",
+        "courseRating": 71.6,
+        "slope": 133,
+        "meters": [
+          271,
+          520,
+          278,
+          299,
+          173,
+          456,
+          186,
+          333,
+          332,
+          386,
+          314,
+          425,
+          120,
+          350,
+          170,
+          367,
+          342,
+          424
+        ],
+        "colorKey": "blau"
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "herren",
+        "courseRating": 69.2,
+        "slope": 124,
+        "meters": [
+          235,
+          486,
+          240,
+          257,
+          154,
+          429,
+          173,
+          293,
+          310,
+          363,
+          280,
+          386,
+          106,
+          321,
+          170,
+          339,
+          300,
+          391
+        ],
+        "colorKey": "rot",
+        "par": 71
+      },
+      {
+        "id": "orange",
+        "name": "Orange",
+        "gender": "herren",
+        "courseRating": 68.3,
+        "slope": 121,
+        "meters": [
+          235,
+          457,
+          240,
+          257,
+          154,
+          402,
+          160,
+          293,
+          294,
+          342,
+          280,
+          374,
+          106,
+          308,
+          152,
+          324,
+          300,
+          375
+        ],
+        "colorKey": "orange",
+        "par": 69
+      },
+      {
+        "id": "rot-damen",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 74.9,
+        "slope": 132,
+        "meters": [
+          235,
+          486,
+          240,
+          257,
+          154,
+          429,
+          173,
+          293,
+          310,
+          363,
+          280,
+          386,
+          106,
+          321,
+          170,
+          339,
+          300,
+          391
+        ],
+        "colorKey": "rot"
+      },
+      {
+        "id": "orange-damen",
+        "name": "Orange",
+        "gender": "damen",
+        "courseRating": 73.7,
+        "slope": 131,
+        "meters": [
+          235,
+          457,
+          240,
+          257,
+          154,
+          402,
+          160,
+          293,
+          294,
+          342,
+          280,
+          374,
+          106,
+          308,
+          152,
+          324,
+          300,
+          375
+        ],
+        "colorKey": "orange"
+      }
+    ],
+    "source": "Scorekarte und Course-Handicap-Tabelle vom Golfclub Vechta-Welpe (per E-Mail, 01.12.2026)"
+  },
+  {
     "id": "liebenstein:liebenstein_gelb+liebenstein_rot",
     "name": "",
     "town": "",
