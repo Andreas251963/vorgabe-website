@@ -169172,6 +169172,460 @@
     "source": "schladming-golf.at: Birdiebook, Lochseiten und Course-Handicap-Tabelle; Loch-Handicaps vom Nutzer bestätigt"
   },
   {
+    "id": "heilbronn_hohenlohe_friedrichsruhe",
+    "name": "Golf-Club Heilbronn-Hohenlohe",
+    "town": "Zweiflingen-Friedrichsruhe",
+    "country": "DE",
+    "latitude": 49.243,
+    "longitude": 9.5162,
+    "holes": [
+      {
+        "number": 1,
+        "par": 4,
+        "strokeIndex": 6,
+        "green": {
+          "latitude": 49.244763,
+          "longitude": 9.516011
+        },
+        "tee": {
+          "latitude": 49.244763,
+          "longitude": 9.520782
+        }
+      },
+      {
+        "number": 2,
+        "par": 4,
+        "strokeIndex": 1,
+        "green": {
+          "latitude": 49.243173,
+          "longitude": 9.510656
+        },
+        "tee": {
+          "latitude": 49.244222,
+          "longitude": 9.515686
+        }
+      },
+      {
+        "number": 3,
+        "par": 3,
+        "strokeIndex": 8,
+        "green": {
+          "latitude": 49.242815,
+          "longitude": 9.511533
+        },
+        "tee": {
+          "latitude": 49.242748,
+          "longitude": 9.509647
+        }
+      },
+      {
+        "number": 4,
+        "par": 5,
+        "strokeIndex": 9,
+        "green": {
+          "latitude": 49.238841,
+          "longitude": 9.508197
+        },
+        "tee": {
+          "latitude": 49.242357,
+          "longitude": 9.510058
+        }
+      },
+      {
+        "number": 5,
+        "par": 3,
+        "strokeIndex": 5,
+        "green": {
+          "latitude": 49.237448,
+          "longitude": 9.507729
+        },
+        "tee": {
+          "latitude": 49.238638,
+          "longitude": 9.508799
+        }
+      },
+      {
+        "number": 6,
+        "par": 5,
+        "strokeIndex": 2,
+        "green": {
+          "latitude": 49.238638,
+          "longitude": 9.514112
+        },
+        "tee": {
+          "latitude": 49.23706,
+          "longitude": 9.508012
+        }
+      },
+      {
+        "number": 7,
+        "par": 4,
+        "strokeIndex": 3,
+        "green": {
+          "latitude": 49.237784,
+          "longitude": 9.509299
+        },
+        "tee": {
+          "latitude": 49.23926,
+          "longitude": 9.513675
+        }
+      },
+      {
+        "number": 8,
+        "par": 4,
+        "strokeIndex": 4,
+        "green": {
+          "latitude": 49.24008,
+          "longitude": 9.513351
+        },
+        "tee": {
+          "latitude": 49.23836,
+          "longitude": 9.509861
+        }
+      },
+      {
+        "number": 9,
+        "par": 5,
+        "strokeIndex": 7,
+        "green": {
+          "latitude": 49.242079,
+          "longitude": 9.520112
+        },
+        "tee": {
+          "latitude": 49.241073,
+          "longitude": 9.513984
+        }
+      }
+    ],
+    "tees": [
+      {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 36.0,
+        "slope": 136,
+        "meters": [
+          350,
+          388,
+          120,
+          419,
+          146,
+          454,
+          355,
+          322,
+          472
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 37.0,
+        "slope": 133,
+        "meters": [
+          307,
+          348,
+          105,
+          358,
+          126,
+          428,
+          313,
+          258,
+          421
+        ],
+        "colorKey": "rot"
+      }
+    ],
+    "source": "golfclub-heilbronn.de: Scorekarten der drei 18-Loch-Kombinationen (scorecard4you/sc4u.app, Stand 2026); 9-Loch-Wertungen der Schleifen aus den drei Kombinationen zurückgerechnet; Positionen von Abschlag und Grün © OpenStreetMap-Mitwirkende",
+    "group": "heilbronn_hohenlohe",
+    "loop": "Friedrichsruhe"
+  },
+  {
+    "id": "heilbronn_hohenlohe_limes",
+    "name": "Golf-Club Heilbronn-Hohenlohe",
+    "town": "Zweiflingen-Friedrichsruhe",
+    "country": "DE",
+    "latitude": 49.243,
+    "longitude": 9.5162,
+    "holes": [
+      {
+        "number": 1,
+        "par": 5,
+        "strokeIndex": 5,
+        "green": {
+          "latitude": 49.24166,
+          "longitude": 9.513961
+        },
+        "tee": {
+          "latitude": 49.242634,
+          "longitude": 9.520747
+        }
+      },
+      {
+        "number": 2,
+        "par": 4,
+        "strokeIndex": 1,
+        "green": {
+          "latitude": 49.23896,
+          "longitude": 9.509589
+        },
+        "tee": {
+          "latitude": 49.240835,
+          "longitude": 9.513569
+        }
+      },
+      {
+        "number": 3,
+        "par": 4,
+        "strokeIndex": 2,
+        "green": {
+          "latitude": 49.241512,
+          "longitude": 9.513024
+        },
+        "tee": {
+          "latitude": 49.239192,
+          "longitude": 9.509145
+        }
+      },
+      {
+        "number": 4,
+        "par": 3,
+        "strokeIndex": 7,
+        "green": {
+          "latitude": 49.242063,
+          "longitude": 9.510373
+        },
+        "tee": {
+          "latitude": 49.241777,
+          "longitude": 9.512583
+        }
+      },
+      {
+        "number": 5,
+        "par": 4,
+        "strokeIndex": 8,
+        "green": {
+          "latitude": 49.244057,
+          "longitude": 9.511642
+        },
+        "tee": {
+          "latitude": 49.242606,
+          "longitude": 9.508804
+        }
+      },
+      {
+        "number": 6,
+        "par": 4,
+        "strokeIndex": 6,
+        "green": {
+          "latitude": 49.244575,
+          "longitude": 9.51495
+        },
+        "tee": {
+          "latitude": 49.244688,
+          "longitude": 9.510021
+        }
+      },
+      {
+        "number": 7,
+        "par": 4,
+        "strokeIndex": 3,
+        "green": {
+          "latitude": 49.242409,
+          "longitude": 9.511907
+        },
+        "tee": {
+          "latitude": 49.244327,
+          "longitude": 9.516497
+        }
+      },
+      {
+        "number": 8,
+        "par": 3,
+        "strokeIndex": 4,
+        "green": {
+          "latitude": 49.243274,
+          "longitude": 9.515516
+        },
+        "tee": {
+          "latitude": 49.242347,
+          "longitude": 9.513447
+        }
+      },
+      {
+        "number": 9,
+        "par": 5,
+        "strokeIndex": 9,
+        "green": {
+          "latitude": 49.244269,
+          "longitude": 9.520897
+        },
+        "tee": {
+          "latitude": 49.242448,
+          "longitude": 9.515179
+        }
+      }
+    ],
+    "tees": [
+      {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 35.9,
+        "slope": 126,
+        "meters": [
+          511,
+          379,
+          366,
+          139,
+          274,
+          339,
+          360,
+          183,
+          455
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 36.5,
+        "slope": 127,
+        "meters": [
+          446,
+          333,
+          320,
+          118,
+          243,
+          300,
+          312,
+          156,
+          401
+        ],
+        "colorKey": "rot"
+      }
+    ],
+    "source": "golfclub-heilbronn.de: Scorekarten der drei 18-Loch-Kombinationen (scorecard4you/sc4u.app, Stand 2026); 9-Loch-Wertungen der Schleifen aus den drei Kombinationen zurückgerechnet; Positionen von Abschlag und Grün © OpenStreetMap-Mitwirkende",
+    "group": "heilbronn_hohenlohe",
+    "loop": "Limes"
+  },
+  {
+    "id": "heilbronn_hohenlohe_schlosspark",
+    "name": "Golf-Club Heilbronn-Hohenlohe",
+    "town": "Zweiflingen-Friedrichsruhe",
+    "country": "DE",
+    "latitude": 49.243,
+    "longitude": 9.5162,
+    "holes": [
+      {
+        "number": 1,
+        "par": 5,
+        "strokeIndex": 8,
+        "green": {
+          "latitude": 49.239469,
+          "longitude": 9.514849
+        },
+        "tee": {
+          "latitude": 49.241113,
+          "longitude": 9.519737
+        }
+      },
+      {
+        "number": 2,
+        "par": 4,
+        "strokeIndex": 3,
+        "green": {
+          "latitude": 49.240385,
+          "longitude": 9.519502
+        },
+        "tee": {
+          "latitude": 49.239019,
+          "longitude": 9.51538
+        }
+      },
+      {
+        "number": 3,
+        "par": 3,
+        "strokeIndex": 5
+      },
+      {
+        "number": 4,
+        "par": 3,
+        "strokeIndex": 9
+      },
+      {
+        "number": 5,
+        "par": 4,
+        "strokeIndex": 6
+      },
+      {
+        "number": 6,
+        "par": 4,
+        "strokeIndex": 7
+      },
+      {
+        "number": 7,
+        "par": 4,
+        "strokeIndex": 1
+      },
+      {
+        "number": 8,
+        "par": 4,
+        "strokeIndex": 4
+      },
+      {
+        "number": 9,
+        "par": 4,
+        "strokeIndex": 2
+      }
+    ],
+    "tees": [
+      {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 35.0,
+        "slope": 130,
+        "meters": [
+          462,
+          389,
+          152,
+          100,
+          348,
+          270,
+          350,
+          353,
+          334
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 36.2,
+        "slope": 127,
+        "meters": [
+          417,
+          345,
+          139,
+          100,
+          317,
+          238,
+          318,
+          316,
+          300
+        ],
+        "colorKey": "rot"
+      }
+    ],
+    "source": "golfclub-heilbronn.de: Scorekarten der drei 18-Loch-Kombinationen (scorecard4you/sc4u.app, Stand 2026); 9-Loch-Wertungen der Schleifen aus den drei Kombinationen zurückgerechnet; Positionen von Abschlag und Grün © OpenStreetMap-Mitwirkende",
+    "group": "heilbronn_hohenlohe",
+    "loop": "Schlosspark"
+  },
+  {
     "id": "liebenstein:liebenstein_gelb+liebenstein_rot",
     "name": "",
     "town": "",
@@ -169386,5 +169840,101 @@
     ],
     "source": "",
     "group": "liebenstein"
+  },
+  {
+    "id": "heilbronn_hohenlohe:heilbronn_hohenlohe_schlosspark+heilbronn_hohenlohe_limes",
+    "name": "",
+    "town": "",
+    "latitude": 0,
+    "longitude": 0,
+    "holes": [],
+    "tees": [
+      {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 70.9,
+        "slope": 128,
+        "meters": [],
+        "colorKey": "gelb",
+        "par": 71
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 72.7,
+        "slope": 127,
+        "meters": [],
+        "colorKey": "rot",
+        "par": 71
+      }
+    ],
+    "source": "",
+    "group": "heilbronn_hohenlohe"
+  },
+  {
+    "id": "heilbronn_hohenlohe:heilbronn_hohenlohe_friedrichsruhe+heilbronn_hohenlohe_schlosspark",
+    "name": "",
+    "town": "",
+    "latitude": 0,
+    "longitude": 0,
+    "holes": [],
+    "tees": [
+      {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 71.0,
+        "slope": 133,
+        "meters": [],
+        "colorKey": "gelb",
+        "par": 72
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 73.2,
+        "slope": 130,
+        "meters": [],
+        "colorKey": "rot",
+        "par": 72
+      }
+    ],
+    "source": "",
+    "group": "heilbronn_hohenlohe"
+  },
+  {
+    "id": "heilbronn_hohenlohe:heilbronn_hohenlohe_limes+heilbronn_hohenlohe_friedrichsruhe",
+    "name": "",
+    "town": "",
+    "latitude": 0,
+    "longitude": 0,
+    "holes": [],
+    "tees": [
+      {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 71.9,
+        "slope": 131,
+        "meters": [],
+        "colorKey": "gelb",
+        "par": 73
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 73.5,
+        "slope": 130,
+        "meters": [],
+        "colorKey": "rot",
+        "par": 73
+      }
+    ],
+    "source": "",
+    "group": "heilbronn_hohenlohe"
   }
 ]
