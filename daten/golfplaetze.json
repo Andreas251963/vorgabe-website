@@ -170594,6 +170594,411 @@
     "source": "Club, per E-Mail vom 01.12.2026: Scorekarte 2026 und 9-Loch-Course-Handicap-Tabelle (CR/Slope 9 Loch × 2); 9 Löcher, zweimal gespielt; Positionen von Abschlag und Grün © OpenStreetMap-Mitwirkende"
   },
   {
+    "id": "urloffen_18",
+    "name": "Golfclub Urloffen",
+    "town": "Appenweier",
+    "country": "DE",
+    "latitude": 48.569,
+    "longitude": 7.9971,
+    "holes": [
+      {
+        "number": 1,
+        "par": 4,
+        "strokeIndex": 7,
+        "green": {
+          "latitude": 48.570928,
+          "longitude": 7.997661
+        },
+        "tee": {
+          "latitude": 48.570278,
+          "longitude": 8.002261
+        }
+      },
+      {
+        "number": 2,
+        "par": 5,
+        "strokeIndex": 9,
+        "green": {
+          "latitude": 48.571204,
+          "longitude": 7.992853
+        },
+        "tee": {
+          "latitude": 48.571506,
+          "longitude": 7.998264
+        }
+      },
+      {
+        "number": 3,
+        "par": 4,
+        "strokeIndex": 15,
+        "green": {
+          "latitude": 48.571359,
+          "longitude": 7.996715
+        },
+        "tee": {
+          "latitude": 48.570756,
+          "longitude": 7.992125
+        }
+      },
+      {
+        "number": 4,
+        "par": 3,
+        "strokeIndex": 11
+      },
+      {
+        "number": 5,
+        "par": 4,
+        "strokeIndex": 5,
+        "green": {
+          "latitude": 48.569264,
+          "longitude": 7.989406
+        },
+        "tee": {
+          "latitude": 48.57064,
+          "longitude": 7.993707
+        }
+      },
+      {
+        "number": 6,
+        "par": 5,
+        "strokeIndex": 13,
+        "green": {
+          "latitude": 48.56676,
+          "longitude": 7.993964
+        },
+        "tee": {
+          "latitude": 48.569043,
+          "longitude": 7.988584
+        }
+      },
+      {
+        "number": 7,
+        "par": 4,
+        "strokeIndex": 3,
+        "green": {
+          "latitude": 48.569647,
+          "longitude": 7.991481
+        },
+        "tee": {
+          "latitude": 48.567352,
+          "longitude": 7.993462
+        }
+      },
+      {
+        "number": 8,
+        "par": 3,
+        "strokeIndex": 17
+      },
+      {
+        "number": 9,
+        "par": 4,
+        "strokeIndex": 1,
+        "green": {
+          "latitude": 48.569933,
+          "longitude": 8.00152
+        },
+        "tee": {
+          "latitude": 48.57024,
+          "longitude": 7.996397
+        }
+      },
+      {
+        "number": 10,
+        "par": 4,
+        "strokeIndex": 12,
+        "green": {
+          "latitude": 48.569601,
+          "longitude": 7.996631
+        },
+        "tee": {
+          "latitude": 48.569586,
+          "longitude": 8.001351
+        }
+      },
+      {
+        "number": 11,
+        "par": 4,
+        "strokeIndex": 14,
+        "green": {
+          "latitude": 48.569003,
+          "longitude": 7.992078
+        },
+        "tee": {
+          "latitude": 48.569877,
+          "longitude": 7.996226
+        }
+      },
+      {
+        "number": 12,
+        "par": 5,
+        "strokeIndex": 8,
+        "green": {
+          "latitude": 48.566119,
+          "longitude": 7.996721
+        },
+        "tee": {
+          "latitude": 48.568571,
+          "longitude": 7.992659
+        }
+      },
+      {
+        "number": 13,
+        "par": 4,
+        "strokeIndex": 6,
+        "green": {
+          "latitude": 48.568424,
+          "longitude": 7.994061
+        },
+        "tee": {
+          "latitude": 48.566283,
+          "longitude": 7.997229
+        }
+      },
+      {
+        "number": 14,
+        "par": 3,
+        "strokeIndex": 18
+      },
+      {
+        "number": 15,
+        "par": 5,
+        "strokeIndex": 16,
+        "green": {
+          "latitude": 48.565857,
+          "longitude": 7.99876
+        },
+        "tee": {
+          "latitude": 48.569311,
+          "longitude": 7.996083
+        }
+      },
+      {
+        "number": 16,
+        "par": 4,
+        "strokeIndex": 10,
+        "green": {
+          "latitude": 48.569108,
+          "longitude": 7.997187
+        },
+        "tee": {
+          "latitude": 48.566906,
+          "longitude": 7.998975
+        }
+      },
+      {
+        "number": 17,
+        "par": 3,
+        "strokeIndex": 2
+      },
+      {
+        "number": 18,
+        "par": 4,
+        "strokeIndex": 4
+      }
+    ],
+    "tees": [
+      {
+        "id": "weiss",
+        "name": "Weiß",
+        "gender": "herren",
+        "courseRating": 72.2,
+        "slope": 127,
+        "meters": [
+          348,
+          449,
+          343,
+          180,
+          379,
+          476,
+          370,
+          162,
+          401,
+          348,
+          345,
+          435,
+          360,
+          159,
+          436,
+          356,
+          198,
+          359
+        ],
+        "colorKey": "weiss"
+      },
+      {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 70.3,
+        "slope": 128,
+        "meters": [
+          318,
+          431,
+          307,
+          166,
+          356,
+          453,
+          344,
+          147,
+          380,
+          329,
+          325,
+          435,
+          335,
+          141,
+          431,
+          329,
+          184,
+          342
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "blau",
+        "name": "Blau",
+        "gender": "herren",
+        "courseRating": 68.3,
+        "slope": 122,
+        "meters": [
+          318,
+          431,
+          307,
+          131,
+          294,
+          453,
+          297,
+          147,
+          318,
+          329,
+          273,
+          435,
+          276,
+          141,
+          431,
+          329,
+          184,
+          292
+        ],
+        "colorKey": "blau"
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "herren",
+        "courseRating": 65.7,
+        "slope": 111,
+        "meters": [
+          269,
+          367,
+          257,
+          131,
+          294,
+          386,
+          297,
+          127,
+          318,
+          252,
+          273,
+          405,
+          276,
+          122,
+          367,
+          284,
+          148,
+          292
+        ],
+        "colorKey": "rot",
+        "par": 68
+      },
+      {
+        "id": "gelb-damen",
+        "name": "Gelb",
+        "gender": "damen",
+        "courseRating": 76.7,
+        "slope": 132,
+        "meters": [
+          318,
+          431,
+          307,
+          166,
+          356,
+          453,
+          344,
+          147,
+          380,
+          329,
+          325,
+          435,
+          335,
+          141,
+          431,
+          329,
+          184,
+          342
+        ],
+        "colorKey": "gelb",
+        "par": 73
+      },
+      {
+        "id": "blau-damen",
+        "name": "Blau",
+        "gender": "damen",
+        "courseRating": 74.1,
+        "slope": 127,
+        "meters": [
+          318,
+          431,
+          307,
+          131,
+          294,
+          453,
+          297,
+          147,
+          318,
+          329,
+          273,
+          435,
+          276,
+          141,
+          431,
+          329,
+          184,
+          292
+        ],
+        "colorKey": "blau"
+      },
+      {
+        "id": "rot-damen",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 70.8,
+        "slope": 126,
+        "meters": [
+          269,
+          367,
+          257,
+          131,
+          294,
+          386,
+          297,
+          127,
+          318,
+          252,
+          273,
+          405,
+          276,
+          122,
+          367,
+          284,
+          148,
+          292
+        ],
+        "colorKey": "rot"
+      }
+    ],
+    "source": "gc-urloffen.de: Bahnen 18-Loch-Platz A+B und Course-Handicap-Tabellen AB; Hcp der Löcher 1, 2, 6, 13, 16 vom Club bestätigt (01.12.2026); Positionen von Abschlag und Grün © OpenStreetMap-Mitwirkende"
+  },
+  {
     "id": "liebenstein:liebenstein_gelb+liebenstein_rot",
     "name": "",
     "town": "",
