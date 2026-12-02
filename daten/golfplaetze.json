@@ -176150,6 +176150,322 @@
     "source": "Scorekarte und ÖGV-Vorgabentabelle 2024 vom Golfclub Guntramsdorf (per E-Mail, 02.12.2026)"
   },
   {
+    "id": "leitershofen_18",
+    "name": "Golfclub Leitershofen e.V.",
+    "town": "Stadtbergen",
+    "country": "DE",
+    "latitude": 48.3664,
+    "longitude": 10.8333,
+    "holes": [
+      {
+        "number": 1,
+        "par": 5,
+        "strokeIndex": 1,
+        "green": {
+          "latitude": 48.36584,
+          "longitude": 10.83624
+        },
+        "tee": {
+          "latitude": 48.364617,
+          "longitude": 10.829482
+        }
+      },
+      {
+        "number": 2,
+        "par": 3,
+        "strokeIndex": 17
+      },
+      {
+        "number": 3,
+        "par": 4,
+        "strokeIndex": 5,
+        "green": {
+          "latitude": 48.369334,
+          "longitude": 10.833971
+        },
+        "tee": {
+          "latitude": 48.367346,
+          "longitude": 10.837425
+        }
+      },
+      {
+        "number": 4,
+        "par": 4,
+        "strokeIndex": 7,
+        "green": {
+          "latitude": 48.366563,
+          "longitude": 10.837286
+        },
+        "tee": {
+          "latitude": 48.369086,
+          "longitude": 10.833684
+        }
+      },
+      {
+        "number": 5,
+        "par": 4,
+        "strokeIndex": 9,
+        "green": {
+          "latitude": 48.368577,
+          "longitude": 10.833946
+        },
+        "tee": {
+          "latitude": 48.366081,
+          "longitude": 10.836871
+        }
+      },
+      {
+        "number": 6,
+        "par": 4,
+        "strokeIndex": 11,
+        "green": {
+          "latitude": 48.366284,
+          "longitude": 10.835995
+        },
+        "tee": {
+          "latitude": 48.368243,
+          "longitude": 10.833335
+        }
+      },
+      {
+        "number": 7,
+        "par": 3,
+        "strokeIndex": 15,
+        "green": {
+          "latitude": 48.365781,
+          "longitude": 10.832738
+        },
+        "tee": {
+          "latitude": 48.36602,
+          "longitude": 10.835108
+        }
+      },
+      {
+        "number": 8,
+        "par": 4,
+        "strokeIndex": 13,
+        "green": {
+          "latitude": 48.367991,
+          "longitude": 10.832757
+        },
+        "tee": {
+          "latitude": 48.365515,
+          "longitude": 10.831591
+        }
+      },
+      {
+        "number": 9,
+        "par": 5,
+        "strokeIndex": 3,
+        "green": {
+          "latitude": 48.365239,
+          "longitude": 10.829116
+        },
+        "tee": {
+          "latitude": 48.368263,
+          "longitude": 10.832111
+        }
+      },
+      {
+        "number": 10,
+        "par": 5,
+        "strokeIndex": 2,
+        "green": {
+          "latitude": 48.36584,
+          "longitude": 10.83624
+        },
+        "tee": {
+          "latitude": 48.364617,
+          "longitude": 10.829482
+        }
+      },
+      {
+        "number": 11,
+        "par": 3,
+        "strokeIndex": 18
+      },
+      {
+        "number": 12,
+        "par": 4,
+        "strokeIndex": 6,
+        "green": {
+          "latitude": 48.369334,
+          "longitude": 10.833971
+        },
+        "tee": {
+          "latitude": 48.367346,
+          "longitude": 10.837425
+        }
+      },
+      {
+        "number": 13,
+        "par": 4,
+        "strokeIndex": 8,
+        "green": {
+          "latitude": 48.366563,
+          "longitude": 10.837286
+        },
+        "tee": {
+          "latitude": 48.369086,
+          "longitude": 10.833684
+        }
+      },
+      {
+        "number": 14,
+        "par": 4,
+        "strokeIndex": 10,
+        "green": {
+          "latitude": 48.368577,
+          "longitude": 10.833946
+        },
+        "tee": {
+          "latitude": 48.366081,
+          "longitude": 10.836871
+        }
+      },
+      {
+        "number": 15,
+        "par": 4,
+        "strokeIndex": 12,
+        "green": {
+          "latitude": 48.366284,
+          "longitude": 10.835995
+        },
+        "tee": {
+          "latitude": 48.368243,
+          "longitude": 10.833335
+        }
+      },
+      {
+        "number": 16,
+        "par": 3,
+        "strokeIndex": 16,
+        "green": {
+          "latitude": 48.365781,
+          "longitude": 10.832738
+        },
+        "tee": {
+          "latitude": 48.36602,
+          "longitude": 10.835108
+        }
+      },
+      {
+        "number": 17,
+        "par": 4,
+        "strokeIndex": 14,
+        "green": {
+          "latitude": 48.367991,
+          "longitude": 10.832757
+        },
+        "tee": {
+          "latitude": 48.365515,
+          "longitude": 10.831591
+        }
+      },
+      {
+        "number": 18,
+        "par": 5,
+        "strokeIndex": 4,
+        "green": {
+          "latitude": 48.365239,
+          "longitude": 10.829116
+        },
+        "tee": {
+          "latitude": 48.368263,
+          "longitude": 10.832111
+        }
+      }
+    ],
+    "tees": [
+      {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 72.4,
+        "slope": 133,
+        "meters": [
+          516,
+          132,
+          347,
+          391,
+          352,
+          330,
+          176,
+          303,
+          455,
+          516,
+          132,
+          347,
+          391,
+          352,
+          330,
+          176,
+          303,
+          455
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "herren",
+        "courseRating": 68.8,
+        "slope": 123,
+        "meters": [
+          458,
+          124,
+          312,
+          343,
+          313,
+          293,
+          159,
+          264,
+          405,
+          458,
+          124,
+          312,
+          343,
+          313,
+          293,
+          159,
+          264,
+          405
+        ],
+        "colorKey": "rot",
+        "par": 70
+      },
+      {
+        "id": "rot-damen",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 75.0,
+        "slope": 132,
+        "meters": [
+          458,
+          124,
+          312,
+          343,
+          313,
+          293,
+          159,
+          264,
+          405,
+          458,
+          124,
+          312,
+          343,
+          313,
+          293,
+          159,
+          264,
+          405
+        ],
+        "colorKey": "rot"
+      }
+    ],
+    "source": "Scorekarte und Course Rating (Version 6, 18 Loch) vom Golfclub Leitershofen (per E-Mail, 02.12.2026); Positionen von Abschlag und Grün © OpenStreetMap-Mitwirkende"
+  },
+  {
     "id": "liebenstein:liebenstein_gelb+liebenstein_rot",
     "name": "",
     "town": "",
