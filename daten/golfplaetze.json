@@ -175963,6 +175963,193 @@
     "source": "Scorekarte und Course-Handicap-Tabelle vom Golfclub Vechta-Welpe (per E-Mail, 01.12.2026)"
   },
   {
+    "id": "guntramsdorf_18",
+    "name": "Golfclub Guntramsdorf",
+    "town": "Guntramsdorf",
+    "country": "AT",
+    "latitude": 48.0359,
+    "longitude": 16.3618,
+    "holes": [
+      {
+        "number": 1,
+        "par": 3,
+        "strokeIndex": 7
+      },
+      {
+        "number": 2,
+        "par": 4,
+        "strokeIndex": 9
+      },
+      {
+        "number": 3,
+        "par": 3,
+        "strokeIndex": 11
+      },
+      {
+        "number": 4,
+        "par": 3,
+        "strokeIndex": 1
+      },
+      {
+        "number": 5,
+        "par": 3,
+        "strokeIndex": 3
+      },
+      {
+        "number": 6,
+        "par": 3,
+        "strokeIndex": 17
+      },
+      {
+        "number": 7,
+        "par": 4,
+        "strokeIndex": 5
+      },
+      {
+        "number": 8,
+        "par": 3,
+        "strokeIndex": 15
+      },
+      {
+        "number": 9,
+        "par": 3,
+        "strokeIndex": 13
+      },
+      {
+        "number": 10,
+        "par": 3,
+        "strokeIndex": 8
+      },
+      {
+        "number": 11,
+        "par": 4,
+        "strokeIndex": 10
+      },
+      {
+        "number": 12,
+        "par": 3,
+        "strokeIndex": 12
+      },
+      {
+        "number": 13,
+        "par": 3,
+        "strokeIndex": 2
+      },
+      {
+        "number": 14,
+        "par": 3,
+        "strokeIndex": 4
+      },
+      {
+        "number": 15,
+        "par": 3,
+        "strokeIndex": 18
+      },
+      {
+        "number": 16,
+        "par": 4,
+        "strokeIndex": 6
+      },
+      {
+        "number": 17,
+        "par": 3,
+        "strokeIndex": 16
+      },
+      {
+        "number": 18,
+        "par": 3,
+        "strokeIndex": 14
+      }
+    ],
+    "tees": [
+      {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 57.2,
+        "slope": 92,
+        "meters": [
+          176,
+          241,
+          143,
+          136,
+          87,
+          96,
+          315,
+          103,
+          91,
+          176,
+          241,
+          143,
+          136,
+          87,
+          96,
+          315,
+          103,
+          91
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "gelb-damen",
+        "name": "Gelb",
+        "gender": "damen",
+        "courseRating": 57.9,
+        "slope": 93,
+        "meters": [
+          176,
+          241,
+          143,
+          136,
+          87,
+          96,
+          315,
+          103,
+          91,
+          176,
+          241,
+          143,
+          136,
+          87,
+          96,
+          315,
+          103,
+          91
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 56.5,
+        "slope": 87,
+        "meters": [
+          138,
+          212,
+          127,
+          122,
+          75,
+          83,
+          278,
+          95,
+          83,
+          138,
+          212,
+          127,
+          122,
+          75,
+          83,
+          278,
+          95,
+          83
+        ],
+        "colorKey": "rot"
+      }
+    ],
+    "source": "Scorekarte und ÖGV-Vorgabentabelle 2024 vom Golfclub Guntramsdorf (per E-Mail, 02.12.2026)"
+  },
+  {
     "id": "liebenstein:liebenstein_gelb+liebenstein_rot",
     "name": "",
     "town": "",
