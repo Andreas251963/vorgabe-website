@@ -176406,9 +176406,67 @@
           375
         ],
         "colorKey": "orange"
+      },
+      {
+        "id": "gruen",
+        "name": "Grün",
+        "gender": "herren",
+        "courseRating": 59.8,
+        "slope": 104,
+        "meters": [
+          120,
+          250,
+          130,
+          257,
+          75,
+          285,
+          100,
+          240,
+          250,
+          240,
+          110,
+          260,
+          106,
+          240,
+          90,
+          220,
+          100,
+          280
+        ],
+        "colorKey": "gruen",
+        "par": 64
+      },
+      {
+        "id": "gruen-damen",
+        "name": "Grün",
+        "gender": "damen",
+        "courseRating": 61.3,
+        "slope": 109,
+        "meters": [
+          120,
+          250,
+          130,
+          257,
+          75,
+          285,
+          100,
+          240,
+          250,
+          240,
+          110,
+          260,
+          106,
+          240,
+          90,
+          220,
+          100,
+          280
+        ],
+        "colorKey": "gruen",
+        "par": 64
       }
     ],
-    "source": "Scorekarte und Course-Handicap-Tabelle vom Golfclub Vechta-Welpe (per E-Mail, 01.12.2026)"
+    "source": "Scorekarte und Course-Handicap-Tabelle vom Golfclub Vechta-Welpe (per E-Mail, 01.12.2026; Grün 04.12.2026)"
   },
   {
     "id": "guntramsdorf_18",
@@ -176912,6 +176970,223 @@
       }
     ],
     "source": "Scorekarte und Course Rating (Version 6, 18 Loch) vom Golfclub Leitershofen (per E-Mail, 02.12.2026); Positionen von Abschlag und Grün © OpenStreetMap-Mitwirkende"
+  },
+  {
+    "id": "stenz_18",
+    "name": "Golfplatz Stenz",
+    "town": "Bernbeuren",
+    "country": "DE",
+    "latitude": 47.743047,
+    "longitude": 10.7921873,
+    "holes": [
+      {
+        "number": 1,
+        "par": 4,
+        "strokeIndex": 17
+      },
+      {
+        "number": 2,
+        "par": 4,
+        "strokeIndex": 11
+      },
+      {
+        "number": 3,
+        "par": 5,
+        "strokeIndex": 1
+      },
+      {
+        "number": 4,
+        "par": 3,
+        "strokeIndex": 15
+      },
+      {
+        "number": 5,
+        "par": 3,
+        "strokeIndex": 7
+      },
+      {
+        "number": 6,
+        "par": 5,
+        "strokeIndex": 5
+      },
+      {
+        "number": 7,
+        "par": 4,
+        "strokeIndex": 3
+      },
+      {
+        "number": 8,
+        "par": 4,
+        "strokeIndex": 13
+      },
+      {
+        "number": 9,
+        "par": 3,
+        "strokeIndex": 9
+      },
+      {
+        "number": 10,
+        "par": 4,
+        "strokeIndex": 18
+      },
+      {
+        "number": 11,
+        "par": 4,
+        "strokeIndex": 12
+      },
+      {
+        "number": 12,
+        "par": 5,
+        "strokeIndex": 2
+      },
+      {
+        "number": 13,
+        "par": 3,
+        "strokeIndex": 16
+      },
+      {
+        "number": 14,
+        "par": 3,
+        "strokeIndex": 8
+      },
+      {
+        "number": 15,
+        "par": 5,
+        "strokeIndex": 6
+      },
+      {
+        "number": 16,
+        "par": 4,
+        "strokeIndex": 4
+      },
+      {
+        "number": 17,
+        "par": 4,
+        "strokeIndex": 14
+      },
+      {
+        "number": 18,
+        "par": 3,
+        "strokeIndex": 10
+      }
+    ],
+    "tees": [
+      {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 67.6,
+        "slope": 118,
+        "meters": [
+          240,
+          249,
+          409,
+          153,
+          228,
+          453,
+          390,
+          239,
+          149,
+          240,
+          249,
+          409,
+          153,
+          228,
+          453,
+          390,
+          239,
+          149
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "herren",
+        "courseRating": 64.2,
+        "slope": 109,
+        "meters": [
+          213,
+          224,
+          379,
+          134,
+          182,
+          380,
+          328,
+          199,
+          126,
+          213,
+          224,
+          379,
+          134,
+          182,
+          380,
+          328,
+          199,
+          126
+        ],
+        "colorKey": "rot",
+        "par": 62
+      },
+      {
+        "id": "gelb-damen",
+        "name": "Gelb",
+        "gender": "damen",
+        "courseRating": 72.0,
+        "slope": 128,
+        "meters": [
+          240,
+          249,
+          409,
+          153,
+          228,
+          453,
+          390,
+          239,
+          149,
+          240,
+          249,
+          409,
+          153,
+          228,
+          453,
+          390,
+          239,
+          149
+        ],
+        "colorKey": "gelb",
+        "par": 74
+      },
+      {
+        "id": "rot-damen",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 68.2,
+        "slope": 117,
+        "meters": [
+          213,
+          224,
+          379,
+          134,
+          182,
+          380,
+          328,
+          199,
+          126,
+          213,
+          224,
+          379,
+          134,
+          182,
+          380,
+          328,
+          199,
+          126
+        ],
+        "colorKey": "rot"
+      }
+    ],
+    "source": "Scorekarte und Course-Handicap-Tabelle (18 Loch) vom Golfplatz Stenz (per E-Mail, 04.12.2026)"
   },
   {
     "id": "liebenstein:liebenstein_gelb+liebenstein_rot",
