@@ -181685,6 +181685,329 @@
     "source": "krefelder-gc.de: Scorekarte und Vorgabentabelle 1-18 (abgerufen 06.12.2026); Positionen von Abschlag und Grün © OpenStreetMap-Mitwirkende"
   },
   {
+    "id": "lichtenau_18",
+    "name": "Golfclub Lichtenau-Weickershof e.V.",
+    "town": "Lichtenau",
+    "country": "DE",
+    "latitude": 49.26671,
+    "longitude": 10.66789,
+    "holes": [
+      {
+        "number": 1,
+        "par": 4,
+        "strokeIndex": 9,
+        "green": {
+          "latitude": 49.261421,
+          "longitude": 10.670803
+        },
+        "tee": {
+          "latitude": 49.264502,
+          "longitude": 10.670212
+        }
+      },
+      {
+        "number": 2,
+        "par": 5,
+        "strokeIndex": 13,
+        "green": {
+          "latitude": 49.265037,
+          "longitude": 10.67157
+        },
+        "tee": {
+          "latitude": 49.261344,
+          "longitude": 10.671308
+        }
+      },
+      {
+        "number": 3,
+        "par": 4,
+        "strokeIndex": 3,
+        "green": {
+          "latitude": 49.267991,
+          "longitude": 10.672215
+        },
+        "tee": {
+          "latitude": 49.264731,
+          "longitude": 10.671961
+        }
+      },
+      {
+        "number": 4,
+        "par": 4,
+        "strokeIndex": 15,
+        "green": {
+          "latitude": 49.266514,
+          "longitude": 10.674102
+        },
+        "tee": {
+          "latitude": 49.269058,
+          "longitude": 10.672035
+        }
+      },
+      {
+        "number": 5,
+        "par": 4,
+        "strokeIndex": 11,
+        "green": {
+          "latitude": 49.26913,
+          "longitude": 10.672734
+        },
+        "tee": {
+          "latitude": 49.266729,
+          "longitude": 10.674457
+        }
+      },
+      {
+        "number": 6,
+        "par": 3,
+        "strokeIndex": 17,
+        "green": {
+          "latitude": 49.270374,
+          "longitude": 10.668605
+        },
+        "tee": {
+          "latitude": 49.270302,
+          "longitude": 10.670414
+        }
+      },
+      {
+        "number": 7,
+        "par": 3,
+        "strokeIndex": 7,
+        "green": {
+          "latitude": 49.272357,
+          "longitude": 10.667075
+        },
+        "tee": {
+          "latitude": 49.270718,
+          "longitude": 10.668014
+        }
+      },
+      {
+        "number": 8,
+        "par": 4,
+        "strokeIndex": 5,
+        "green": {
+          "latitude": 49.269481,
+          "longitude": 10.666056
+        },
+        "tee": {
+          "latitude": 49.27227,
+          "longitude": 10.666304
+        }
+      },
+      {
+        "number": 9,
+        "par": 5,
+        "strokeIndex": 1,
+        "green": {
+          "latitude": 49.265489,
+          "longitude": 10.669127
+        },
+        "tee": {
+          "latitude": 49.269057,
+          "longitude": 10.666115
+        }
+      },
+      {
+        "number": 10,
+        "par": 4,
+        "strokeIndex": 6,
+        "green": {
+          "latitude": 49.266128,
+          "longitude": 10.664622
+        },
+        "tee": {
+          "latitude": 49.265188,
+          "longitude": 10.669441
+        }
+      },
+      {
+        "number": 11,
+        "par": 4,
+        "strokeIndex": 16,
+        "green": {
+          "latitude": 49.264241,
+          "longitude": 10.6672
+        },
+        "tee": {
+          "latitude": 49.266164,
+          "longitude": 10.663926
+        }
+      },
+      {
+        "number": 12,
+        "par": 4,
+        "strokeIndex": 10,
+        "green": {
+          "latitude": 49.265924,
+          "longitude": 10.663402
+        },
+        "tee": {
+          "latitude": 49.263789,
+          "longitude": 10.667287
+        }
+      },
+      {
+        "number": 13,
+        "par": 4,
+        "strokeIndex": 2,
+        "green": {
+          "latitude": 49.268375,
+          "longitude": 10.662229
+        },
+        "tee": {
+          "latitude": 49.264747,
+          "longitude": 10.663197
+        }
+      },
+      {
+        "number": 14,
+        "par": 5,
+        "strokeIndex": 4,
+        "green": {
+          "latitude": 49.263532,
+          "longitude": 10.662762
+        },
+        "tee": {
+          "latitude": 49.268491,
+          "longitude": 10.661499
+        }
+      },
+      {
+        "number": 15,
+        "par": 3,
+        "strokeIndex": 14,
+        "green": {
+          "latitude": 49.263307,
+          "longitude": 10.664656
+        },
+        "tee": {
+          "latitude": 49.263075,
+          "longitude": 10.66243
+        }
+      },
+      {
+        "number": 16,
+        "par": 5,
+        "strokeIndex": 8,
+        "green": {
+          "latitude": 49.260984,
+          "longitude": 10.666704
+        },
+        "tee": {
+          "latitude": 49.263966,
+          "longitude": 10.664394
+        }
+      },
+      {
+        "number": 17,
+        "par": 4,
+        "strokeIndex": 12,
+        "green": {
+          "latitude": 49.26401,
+          "longitude": 10.668195
+        },
+        "tee": {
+          "latitude": 49.261505,
+          "longitude": 10.667193
+        }
+      },
+      {
+        "number": 18,
+        "par": 3,
+        "strokeIndex": 18
+      }
+    ],
+    "tees": [
+      {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 72.4,
+        "slope": 136,
+        "meters": [
+          348,
+          435,
+          398,
+          326,
+          339,
+          131,
+          190,
+          334,
+          475,
+          390,
+          329,
+          390,
+          412,
+          553,
+          163,
+          468,
+          324,
+          111
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "herren",
+        "courseRating": 67.0,
+        "slope": 123,
+        "meters": [
+          317,
+          383,
+          306,
+          278,
+          275,
+          114,
+          154,
+          267,
+          419,
+          332,
+          297,
+          329,
+          308,
+          476,
+          126,
+          390,
+          289,
+          93
+        ],
+        "colorKey": "rot"
+      },
+      {
+        "id": "rot-damen",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 72.8,
+        "slope": 133,
+        "meters": [
+          317,
+          383,
+          306,
+          278,
+          275,
+          114,
+          154,
+          267,
+          419,
+          332,
+          297,
+          329,
+          308,
+          476,
+          126,
+          390,
+          289,
+          93
+        ],
+        "colorKey": "rot"
+      }
+    ],
+    "source": "gclichtenau.de: Spielbahnen (Par, Hcp, Längen je Loch) und Vorgabentabelle 2026 (abgerufen 06.12.2026); Positionen von Abschlag und Grün © OpenStreetMap-Mitwirkende"
+  },
+  {
     "id": "liebenstein:liebenstein_gelb+liebenstein_rot",
     "name": "",
     "town": "",
