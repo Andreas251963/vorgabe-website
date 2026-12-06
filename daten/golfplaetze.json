@@ -181105,6 +181105,333 @@
     "course": "Schlossplatz, 9 Loch (18 Loch)"
   },
   {
+    "id": "freiburger_gc_18",
+    "name": "Freiburger Golfclub",
+    "town": "Kirchzarten",
+    "country": "DE",
+    "latitude": 47.97744,
+    "longitude": 7.92492,
+    "holes": [
+      {
+        "number": 1,
+        "par": 4,
+        "strokeIndex": 7
+      },
+      {
+        "number": 2,
+        "par": 5,
+        "strokeIndex": 13
+      },
+      {
+        "number": 3,
+        "par": 3,
+        "strokeIndex": 15
+      },
+      {
+        "number": 4,
+        "par": 4,
+        "strokeIndex": 3
+      },
+      {
+        "number": 5,
+        "par": 5,
+        "strokeIndex": 11
+      },
+      {
+        "number": 6,
+        "par": 4,
+        "strokeIndex": 9
+      },
+      {
+        "number": 7,
+        "par": 3,
+        "strokeIndex": 17
+      },
+      {
+        "number": 8,
+        "par": 5,
+        "strokeIndex": 5
+      },
+      {
+        "number": 9,
+        "par": 4,
+        "strokeIndex": 1
+      },
+      {
+        "number": 10,
+        "par": 5,
+        "strokeIndex": 4
+      },
+      {
+        "number": 11,
+        "par": 5,
+        "strokeIndex": 10
+      },
+      {
+        "number": 12,
+        "par": 3,
+        "strokeIndex": 14
+      },
+      {
+        "number": 13,
+        "par": 4,
+        "strokeIndex": 12
+      },
+      {
+        "number": 14,
+        "par": 3,
+        "strokeIndex": 16
+      },
+      {
+        "number": 15,
+        "par": 4,
+        "strokeIndex": 2
+      },
+      {
+        "number": 16,
+        "par": 3,
+        "strokeIndex": 18
+      },
+      {
+        "number": 17,
+        "par": 4,
+        "strokeIndex": 8
+      },
+      {
+        "number": 18,
+        "par": 4,
+        "strokeIndex": 6
+      }
+    ],
+    "tees": [
+      {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 71.7,
+        "slope": 128,
+        "meters": [
+          333,
+          464,
+          146,
+          350,
+          444,
+          325,
+          124,
+          429,
+          419,
+          509,
+          444,
+          157,
+          298,
+          168,
+          397,
+          151,
+          341,
+          365
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "blau",
+        "name": "Blau",
+        "gender": "herren",
+        "courseRating": 69.0,
+        "slope": 119,
+        "meters": [
+          333,
+          390,
+          146,
+          275,
+          364,
+          325,
+          124,
+          385,
+          380,
+          441,
+          386,
+          157,
+          262,
+          168,
+          324,
+          151,
+          341,
+          365
+        ],
+        "colorKey": "blau"
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "herren",
+        "courseRating": 66.9,
+        "slope": 112,
+        "meters": [
+          286,
+          390,
+          127,
+          275,
+          364,
+          263,
+          104,
+          385,
+          329,
+          441,
+          386,
+          126,
+          262,
+          129,
+          324,
+          110,
+          290,
+          329
+        ],
+        "colorKey": "rot"
+      },
+      {
+        "id": "orange",
+        "name": "Orange",
+        "gender": "herren",
+        "courseRating": 64.5,
+        "slope": 108,
+        "meters": [
+          286,
+          340,
+          108,
+          235,
+          364,
+          233,
+          104,
+          345,
+          279,
+          391,
+          346,
+          126,
+          262,
+          129,
+          274,
+          110,
+          290,
+          279
+        ],
+        "colorKey": "orange"
+      },
+      {
+        "id": "gelb-damen",
+        "name": "Gelb",
+        "gender": "damen",
+        "courseRating": 77.7,
+        "slope": 136,
+        "meters": [
+          333,
+          464,
+          146,
+          350,
+          444,
+          325,
+          124,
+          429,
+          419,
+          509,
+          444,
+          157,
+          298,
+          168,
+          397,
+          151,
+          341,
+          365
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "blau-damen",
+        "name": "Blau",
+        "gender": "damen",
+        "courseRating": 74.7,
+        "slope": 126,
+        "meters": [
+          333,
+          390,
+          146,
+          275,
+          364,
+          325,
+          124,
+          385,
+          380,
+          441,
+          386,
+          157,
+          262,
+          168,
+          324,
+          151,
+          341,
+          365
+        ],
+        "colorKey": "blau"
+      },
+      {
+        "id": "rot-damen",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 72.0,
+        "slope": 123,
+        "meters": [
+          286,
+          390,
+          127,
+          275,
+          364,
+          263,
+          104,
+          385,
+          329,
+          441,
+          386,
+          126,
+          262,
+          129,
+          324,
+          110,
+          290,
+          329
+        ],
+        "colorKey": "rot"
+      },
+      {
+        "id": "orange-damen",
+        "name": "Orange",
+        "gender": "damen",
+        "courseRating": 69.1,
+        "slope": 119,
+        "meters": [
+          286,
+          340,
+          108,
+          235,
+          364,
+          233,
+          104,
+          345,
+          279,
+          391,
+          346,
+          126,
+          262,
+          129,
+          274,
+          110,
+          290,
+          279
+        ],
+        "colorKey": "orange"
+      }
+    ],
+    "source": "Birdie-Book des Freiburger Golfclubs (Scorekarte, Course Rating und Slope; erhalten 06.12.2026)"
+  },
+  {
     "id": "liebenstein:liebenstein_gelb+liebenstein_rot",
     "name": "",
     "town": "",
