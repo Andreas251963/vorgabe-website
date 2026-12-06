@@ -181432,6 +181432,259 @@
     "source": "Birdie-Book des Freiburger Golfclubs (Scorekarte, Course Rating und Slope; erhalten 06.12.2026)"
   },
   {
+    "id": "krefelder_gc_18",
+    "name": "Krefelder Golf Club e.V.",
+    "town": "Krefeld (Linn)",
+    "country": "DE",
+    "latitude": 51.32879,
+    "longitude": 6.64906,
+    "holes": [
+      {
+        "number": 1,
+        "par": 5,
+        "strokeIndex": 9
+      },
+      {
+        "number": 2,
+        "par": 3,
+        "strokeIndex": 17
+      },
+      {
+        "number": 3,
+        "par": 4,
+        "strokeIndex": 3
+      },
+      {
+        "number": 4,
+        "par": 4,
+        "strokeIndex": 5
+      },
+      {
+        "number": 5,
+        "par": 3,
+        "strokeIndex": 13,
+        "green": {
+          "latitude": 51.330179,
+          "longitude": 6.651658
+        },
+        "tee": {
+          "latitude": 51.329054,
+          "longitude": 6.649998
+        }
+      },
+      {
+        "number": 6,
+        "par": 5,
+        "strokeIndex": 15
+      },
+      {
+        "number": 7,
+        "par": 4,
+        "strokeIndex": 11
+      },
+      {
+        "number": 8,
+        "par": 4,
+        "strokeIndex": 1
+      },
+      {
+        "number": 9,
+        "par": 4,
+        "strokeIndex": 7
+      },
+      {
+        "number": 10,
+        "par": 3,
+        "strokeIndex": 16
+      },
+      {
+        "number": 11,
+        "par": 5,
+        "strokeIndex": 10
+      },
+      {
+        "number": 12,
+        "par": 4,
+        "strokeIndex": 6
+      },
+      {
+        "number": 13,
+        "par": 3,
+        "strokeIndex": 18
+      },
+      {
+        "number": 14,
+        "par": 4,
+        "strokeIndex": 2
+      },
+      {
+        "number": 15,
+        "par": 5,
+        "strokeIndex": 8
+      },
+      {
+        "number": 16,
+        "par": 3,
+        "strokeIndex": 12
+      },
+      {
+        "number": 17,
+        "par": 5,
+        "strokeIndex": 14
+      },
+      {
+        "number": 18,
+        "par": 4,
+        "strokeIndex": 4
+      }
+    ],
+    "tees": [
+      {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 72.3,
+        "slope": 130,
+        "meters": [
+          466,
+          170,
+          394,
+          400,
+          186,
+          447,
+          342,
+          400,
+          336,
+          170,
+          450,
+          345,
+          138,
+          398,
+          461,
+          165,
+          438,
+          376
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "blau",
+        "name": "Blau",
+        "gender": "herren",
+        "courseRating": 71.1,
+        "slope": 124,
+        "meters": [
+          446,
+          170,
+          370,
+          374,
+          170,
+          432,
+          322,
+          382,
+          316,
+          170,
+          432,
+          328,
+          138,
+          378,
+          436,
+          153,
+          438,
+          356
+        ],
+        "colorKey": "blau"
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "herren",
+        "courseRating": 68.5,
+        "slope": 119,
+        "meters": [
+          414,
+          140,
+          351,
+          356,
+          150,
+          396,
+          286,
+          360,
+          282,
+          148,
+          388,
+          314,
+          114,
+          357,
+          407,
+          139,
+          389,
+          330
+        ],
+        "colorKey": "rot",
+        "par": 67
+      },
+      {
+        "id": "blau-damen",
+        "name": "Blau",
+        "gender": "damen",
+        "courseRating": 77.0,
+        "slope": 133,
+        "meters": [
+          446,
+          170,
+          370,
+          374,
+          170,
+          432,
+          322,
+          382,
+          316,
+          170,
+          432,
+          328,
+          138,
+          378,
+          436,
+          153,
+          438,
+          356
+        ],
+        "colorKey": "blau",
+        "par": 76
+      },
+      {
+        "id": "rot-damen",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 73.7,
+        "slope": 128,
+        "meters": [
+          414,
+          140,
+          351,
+          356,
+          150,
+          396,
+          286,
+          360,
+          282,
+          148,
+          388,
+          314,
+          114,
+          357,
+          407,
+          139,
+          389,
+          330
+        ],
+        "colorKey": "rot"
+      }
+    ],
+    "source": "krefelder-gc.de: Scorekarte und Vorgabentabelle 1-18 (abgerufen 06.12.2026); Positionen von Abschlag und Grün © OpenStreetMap-Mitwirkende"
+  },
+  {
     "id": "liebenstein:liebenstein_gelb+liebenstein_rot",
     "name": "",
     "town": "",
