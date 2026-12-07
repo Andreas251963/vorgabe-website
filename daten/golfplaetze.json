@@ -183305,6 +183305,195 @@
     "source": "gcfreudenstadt.de: Birdie Book (Par, Hcp, Längen je Loch) und Course-Handicap-Tabelle 1-18 (abgerufen 07.12.2026); Positionen von Abschlag und Grün © OpenStreetMap-Mitwirkende"
   },
   {
+    "id": "ortenau_18",
+    "name": "Golf Club Ortenau e.V.",
+    "town": "Lahr-Reichenbach",
+    "country": "DE",
+    "latitude": 48.3375,
+    "longitude": 7.946,
+    "holes": [
+      {
+        "number": 1,
+        "par": 5,
+        "strokeIndex": 1
+      },
+      {
+        "number": 2,
+        "par": 3,
+        "strokeIndex": 13
+      },
+      {
+        "number": 3,
+        "par": 4,
+        "strokeIndex": 9
+      },
+      {
+        "number": 4,
+        "par": 5,
+        "strokeIndex": 3
+      },
+      {
+        "number": 5,
+        "par": 3,
+        "strokeIndex": 17
+      },
+      {
+        "number": 6,
+        "par": 3,
+        "strokeIndex": 11
+      },
+      {
+        "number": 7,
+        "par": 4,
+        "strokeIndex": 7
+      },
+      {
+        "number": 8,
+        "par": 4,
+        "strokeIndex": 5
+      },
+      {
+        "number": 9,
+        "par": 3,
+        "strokeIndex": 15
+      },
+      {
+        "number": 10,
+        "par": 4,
+        "strokeIndex": 14
+      },
+      {
+        "number": 11,
+        "par": 3,
+        "strokeIndex": 8
+      },
+      {
+        "number": 12,
+        "par": 4,
+        "strokeIndex": 4
+      },
+      {
+        "number": 13,
+        "par": 4,
+        "strokeIndex": 12
+      },
+      {
+        "number": 14,
+        "par": 4,
+        "strokeIndex": 2
+      },
+      {
+        "number": 15,
+        "par": 3,
+        "strokeIndex": 18
+      },
+      {
+        "number": 16,
+        "par": 3,
+        "strokeIndex": 16
+      },
+      {
+        "number": 17,
+        "par": 4,
+        "strokeIndex": 6
+      },
+      {
+        "number": 18,
+        "par": 5,
+        "strokeIndex": 10
+      }
+    ],
+    "tees": [
+      {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 66.4,
+        "slope": 122,
+        "meters": [
+          434,
+          143,
+          254,
+          433,
+          101,
+          134,
+          293,
+          257,
+          116,
+          245,
+          197,
+          429,
+          344,
+          328,
+          128,
+          170,
+          385,
+          470
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "herren",
+        "courseRating": 64.4,
+        "slope": 114,
+        "meters": [
+          408,
+          126,
+          227,
+          386,
+          101,
+          128,
+          273,
+          207,
+          95,
+          238,
+          188,
+          413,
+          329,
+          309,
+          115,
+          148,
+          342,
+          412
+        ],
+        "colorKey": "rot",
+        "par": 64
+      },
+      {
+        "id": "rot-damen",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 69.1,
+        "slope": 119,
+        "meters": [
+          408,
+          126,
+          227,
+          386,
+          101,
+          128,
+          273,
+          207,
+          95,
+          238,
+          188,
+          413,
+          329,
+          309,
+          115,
+          148,
+          342,
+          412
+        ],
+        "colorKey": "rot",
+        "par": 69
+      }
+    ],
+    "source": "gc-ortenau.de: Scorekarte und Spielvorgabentabelle AB 1-18 (abgerufen 07.12.2026)"
+  },
+  {
     "id": "liebenstein:liebenstein_gelb+liebenstein_rot",
     "name": "",
     "town": "",
