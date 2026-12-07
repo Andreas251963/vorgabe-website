@@ -182944,6 +182944,367 @@
     "source": "gclichtenau.de: Spielbahnen (Par, Hcp, Längen je Loch) und Vorgabentabelle 2026 (abgerufen 06.12.2026); Positionen von Abschlag und Grün © OpenStreetMap-Mitwirkende"
   },
   {
+    "id": "freudenstadt_18",
+    "name": "Golf-Club Freudenstadt e.V.",
+    "town": "Freudenstadt",
+    "country": "DE",
+    "latitude": 48.45426,
+    "longitude": 8.4322,
+    "holes": [
+      {
+        "number": 1,
+        "par": 4,
+        "strokeIndex": 7,
+        "green": {
+          "latitude": 48.452926,
+          "longitude": 8.430571
+        },
+        "tee": {
+          "latitude": 48.456033,
+          "longitude": 8.428627
+        }
+      },
+      {
+        "number": 2,
+        "par": 4,
+        "strokeIndex": 9,
+        "green": {
+          "latitude": 48.454353,
+          "longitude": 8.430302
+        },
+        "tee": {
+          "latitude": 48.452122,
+          "longitude": 8.431599
+        }
+      },
+      {
+        "number": 3,
+        "par": 4,
+        "strokeIndex": 5,
+        "green": {
+          "latitude": 48.454342,
+          "longitude": 8.435918
+        },
+        "tee": {
+          "latitude": 48.454325,
+          "longitude": 8.431487
+        }
+      },
+      {
+        "number": 4,
+        "par": 4,
+        "strokeIndex": 15,
+        "green": {
+          "latitude": 48.454414,
+          "longitude": 8.432765
+        },
+        "tee": {
+          "latitude": 48.454739,
+          "longitude": 8.436659
+        }
+      },
+      {
+        "number": 5,
+        "par": 3,
+        "strokeIndex": 11,
+        "green": {
+          "latitude": 48.455001,
+          "longitude": 8.435822
+        },
+        "tee": {
+          "latitude": 48.454769,
+          "longitude": 8.433298
+        }
+      },
+      {
+        "number": 6,
+        "par": 5,
+        "strokeIndex": 3,
+        "green": {
+          "latitude": 48.45769,
+          "longitude": 8.431636
+        },
+        "tee": {
+          "latitude": 48.455043,
+          "longitude": 8.436421
+        }
+      },
+      {
+        "number": 7,
+        "par": 4,
+        "strokeIndex": 13,
+        "green": {
+          "latitude": 48.458477,
+          "longitude": 8.430283
+        },
+        "tee": {
+          "latitude": 48.457477,
+          "longitude": 8.432955
+        }
+      },
+      {
+        "number": 8,
+        "par": 3,
+        "strokeIndex": 17,
+        "green": {
+          "latitude": 48.458351,
+          "longitude": 8.428138
+        },
+        "tee": {
+          "latitude": 48.458399,
+          "longitude": 8.429781
+        }
+      },
+      {
+        "number": 9,
+        "par": 5,
+        "strokeIndex": 1,
+        "green": {
+          "latitude": 48.456238,
+          "longitude": 8.42665
+        },
+        "tee": {
+          "latitude": 48.459217,
+          "longitude": 8.430074
+        }
+      },
+      {
+        "number": 10,
+        "par": 5,
+        "strokeIndex": 18,
+        "green": {
+          "latitude": 48.452302,
+          "longitude": 8.432058
+        },
+        "tee": {
+          "latitude": 48.455743,
+          "longitude": 8.429779
+        }
+      },
+      {
+        "number": 11,
+        "par": 4,
+        "strokeIndex": 4,
+        "green": {
+          "latitude": 48.453488,
+          "longitude": 8.436132
+        },
+        "tee": {
+          "latitude": 48.452138,
+          "longitude": 8.432362
+        }
+      },
+      {
+        "number": 12,
+        "par": 3,
+        "strokeIndex": 10,
+        "green": {
+          "latitude": 48.451983,
+          "longitude": 8.433329
+        },
+        "tee": {
+          "latitude": 48.453033,
+          "longitude": 8.434821
+        }
+      },
+      {
+        "number": 13,
+        "par": 4,
+        "strokeIndex": 2,
+        "green": {
+          "latitude": 48.449401,
+          "longitude": 8.436918
+        },
+        "tee": {
+          "latitude": 48.451169,
+          "longitude": 8.433098
+        }
+      },
+      {
+        "number": 14,
+        "par": 4,
+        "strokeIndex": 14,
+        "green": {
+          "latitude": 48.450567,
+          "longitude": 8.434204
+        },
+        "tee": {
+          "latitude": 48.449593,
+          "longitude": 8.438358
+        }
+      },
+      {
+        "number": 15,
+        "par": 3,
+        "strokeIndex": 12,
+        "green": {
+          "latitude": 48.450137,
+          "longitude": 8.437805
+        },
+        "tee": {
+          "latitude": 48.450494,
+          "longitude": 8.434948
+        }
+      },
+      {
+        "number": 16,
+        "par": 4,
+        "strokeIndex": 8,
+        "green": {
+          "latitude": 48.450925,
+          "longitude": 8.434038
+        },
+        "tee": {
+          "latitude": 48.450491,
+          "longitude": 8.438838
+        }
+      },
+      {
+        "number": 17,
+        "par": 3,
+        "strokeIndex": 16,
+        "green": {
+          "latitude": 48.451924,
+          "longitude": 8.43192
+        },
+        "tee": {
+          "latitude": 48.450824,
+          "longitude": 8.432915
+        }
+      },
+      {
+        "number": 18,
+        "par": 5,
+        "strokeIndex": 6,
+        "green": {
+          "latitude": 48.455565,
+          "longitude": 8.427089
+        },
+        "tee": {
+          "latitude": 48.452179,
+          "longitude": 8.430667
+        }
+      }
+    ],
+    "tees": [
+      {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 70.7,
+        "slope": 130,
+        "meters": [
+          373,
+          267,
+          345,
+          292,
+          189,
+          471,
+          239,
+          124,
+          495,
+          425,
+          335,
+          169,
+          380,
+          343,
+          217,
+          362,
+          143,
+          467
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "herren",
+        "courseRating": 66.8,
+        "slope": 122,
+        "meters": [
+          339,
+          242,
+          292,
+          270,
+          176,
+          410,
+          222,
+          103,
+          450,
+          370,
+          293,
+          131,
+          332,
+          268,
+          183,
+          317,
+          130,
+          434
+        ],
+        "colorKey": "rot",
+        "par": 70
+      },
+      {
+        "id": "gelb-damen",
+        "name": "Gelb",
+        "gender": "damen",
+        "courseRating": 76.6,
+        "slope": 138,
+        "meters": [
+          373,
+          267,
+          345,
+          292,
+          189,
+          471,
+          239,
+          124,
+          495,
+          425,
+          335,
+          169,
+          380,
+          343,
+          217,
+          362,
+          143,
+          467
+        ],
+        "colorKey": "gelb",
+        "par": 73
+      },
+      {
+        "id": "rot-damen",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 72.4,
+        "slope": 128,
+        "meters": [
+          339,
+          242,
+          292,
+          270,
+          176,
+          410,
+          222,
+          103,
+          450,
+          370,
+          293,
+          131,
+          332,
+          268,
+          183,
+          317,
+          130,
+          434
+        ],
+        "colorKey": "rot"
+      }
+    ],
+    "source": "gcfreudenstadt.de: Birdie Book (Par, Hcp, Längen je Loch) und Course-Handicap-Tabelle 1-18 (abgerufen 07.12.2026); Positionen von Abschlag und Grün © OpenStreetMap-Mitwirkende"
+  },
+  {
     "id": "liebenstein:liebenstein_gelb+liebenstein_rot",
     "name": "",
     "town": "",
