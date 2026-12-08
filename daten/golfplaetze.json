@@ -183598,6 +183598,340 @@
     "source": "gc-ortenau.de: Scorekarte und Spielvorgabentabelle AB 1-18 (abgerufen 07.12.2026)"
   },
   {
+    "id": "lilienthal_18",
+    "name": "Golfclub Lilienthal e.V.",
+    "town": "Lilienthal",
+    "country": "DE",
+    "latitude": 53.1731586,
+    "longitude": 8.949557,
+    "holes": [
+      {
+        "number": 1,
+        "par": 3,
+        "strokeIndex": 15
+      },
+      {
+        "number": 2,
+        "par": 5,
+        "strokeIndex": 3
+      },
+      {
+        "number": 3,
+        "par": 4,
+        "strokeIndex": 7
+      },
+      {
+        "number": 4,
+        "par": 5,
+        "strokeIndex": 1
+      },
+      {
+        "number": 5,
+        "par": 4,
+        "strokeIndex": 5
+      },
+      {
+        "number": 6,
+        "par": 4,
+        "strokeIndex": 9
+      },
+      {
+        "number": 7,
+        "par": 5,
+        "strokeIndex": 13
+      },
+      {
+        "number": 8,
+        "par": 4,
+        "strokeIndex": 11
+      },
+      {
+        "number": 9,
+        "par": 3,
+        "strokeIndex": 17
+      },
+      {
+        "number": 10,
+        "par": 5,
+        "strokeIndex": 2
+      },
+      {
+        "number": 11,
+        "par": 4,
+        "strokeIndex": 4
+      },
+      {
+        "number": 12,
+        "par": 3,
+        "strokeIndex": 16
+      },
+      {
+        "number": 13,
+        "par": 3,
+        "strokeIndex": 18
+      },
+      {
+        "number": 14,
+        "par": 3,
+        "strokeIndex": 14
+      },
+      {
+        "number": 15,
+        "par": 4,
+        "strokeIndex": 8
+      },
+      {
+        "number": 16,
+        "par": 4,
+        "strokeIndex": 12
+      },
+      {
+        "number": 17,
+        "par": 4,
+        "strokeIndex": 6
+      },
+      {
+        "number": 18,
+        "par": 4,
+        "strokeIndex": 10
+      }
+    ],
+    "tees": [
+      {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 69.3,
+        "slope": 125,
+        "meters": [
+          157,
+          433,
+          331,
+          479,
+          365,
+          338,
+          419,
+          333,
+          155,
+          460,
+          397,
+          164,
+          129,
+          168,
+          325,
+          244,
+          327,
+          252
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "blau",
+        "name": "Blau",
+        "gender": "herren",
+        "courseRating": 67.5,
+        "slope": 116,
+        "meters": [
+          157,
+          365,
+          277,
+          411,
+          365,
+          338,
+          365,
+          295,
+          155,
+          382,
+          384,
+          164,
+          80,
+          168,
+          325,
+          244,
+          327,
+          252
+        ],
+        "colorKey": "blau",
+        "par": 68
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "herren",
+        "courseRating": 65.3,
+        "slope": 109,
+        "meters": [
+          133,
+          365,
+          277,
+          411,
+          313,
+          283,
+          365,
+          295,
+          135,
+          382,
+          384,
+          131,
+          80,
+          144,
+          270,
+          201,
+          327,
+          244
+        ],
+        "colorKey": "rot",
+        "par": 67
+      },
+      {
+        "id": "gruen",
+        "name": "Grün",
+        "gender": "herren",
+        "courseRating": 57.7,
+        "slope": 90,
+        "meters": [
+          133,
+          232,
+          138,
+          233,
+          121,
+          131,
+          241,
+          104,
+          155,
+          130,
+          264,
+          131,
+          80,
+          144,
+          135,
+          155,
+          246,
+          130
+        ],
+        "colorKey": "gruen",
+        "par": 59
+      },
+      {
+        "id": "gelb-damen",
+        "name": "Gelb",
+        "gender": "damen",
+        "courseRating": 75.7,
+        "slope": 132,
+        "meters": [
+          157,
+          433,
+          331,
+          479,
+          365,
+          338,
+          419,
+          333,
+          155,
+          460,
+          397,
+          164,
+          129,
+          168,
+          325,
+          244,
+          327,
+          252
+        ],
+        "colorKey": "gelb",
+        "par": 72
+      },
+      {
+        "id": "blau-damen",
+        "name": "Blau",
+        "gender": "damen",
+        "courseRating": 72.8,
+        "slope": 123,
+        "meters": [
+          157,
+          365,
+          277,
+          411,
+          365,
+          338,
+          365,
+          295,
+          155,
+          382,
+          384,
+          164,
+          80,
+          168,
+          325,
+          244,
+          327,
+          252
+        ],
+        "colorKey": "blau",
+        "par": 73
+      },
+      {
+        "id": "rot-damen",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 70.5,
+        "slope": 125,
+        "meters": [
+          133,
+          365,
+          277,
+          411,
+          313,
+          283,
+          365,
+          295,
+          135,
+          382,
+          384,
+          131,
+          80,
+          144,
+          270,
+          201,
+          327,
+          244
+        ],
+        "colorKey": "rot",
+        "par": 72
+      },
+      {
+        "id": "gruen-damen",
+        "name": "Grün",
+        "gender": "damen",
+        "courseRating": 58.5,
+        "slope": 97,
+        "meters": [
+          133,
+          232,
+          138,
+          233,
+          121,
+          131,
+          241,
+          104,
+          155,
+          130,
+          264,
+          131,
+          80,
+          144,
+          135,
+          155,
+          246,
+          130
+        ],
+        "colorKey": "gruen",
+        "par": 59
+      }
+    ],
+    "source": "Golfclub Lilienthal: Scorekarte und Course-Handicap-Tabellen (per E-Mail vom Club, 08.12.2026)"
+  },
+  {
     "id": "liebenstein:liebenstein_gelb+liebenstein_rot",
     "name": "",
     "town": "",
