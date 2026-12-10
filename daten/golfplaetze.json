@@ -184228,7 +184228,631 @@
         "colorKey": "rot"
       }
     ],
-    "source": "Golfclub Lungau: Scorekarte 18 Loch und Course-Handicap-Tabelle 1-18 (per E-Mail vom Club, 10.12.2026)"
+    "source": "Golfclub Lungau: Scorekarte 18 Loch und Course-Handicap-Tabelle 1-18 (per E-Mail vom Club, 10.12.2026)",
+    "course": "18-Loch-Meisterschaftsplatz"
+  },
+  {
+    "id": "lungau_kurz_18",
+    "name": "Golfclub Lungau / Katschberg",
+    "town": "St. Michael im Lungau",
+    "country": "AT",
+    "latitude": 47.0904517,
+    "longitude": 13.6782958,
+    "holes": [
+      {
+        "number": 1,
+        "par": 3,
+        "strokeIndex": 6
+      },
+      {
+        "number": 2,
+        "par": 4,
+        "strokeIndex": 2
+      },
+      {
+        "number": 3,
+        "par": 3,
+        "strokeIndex": 12
+      },
+      {
+        "number": 4,
+        "par": 3,
+        "strokeIndex": 14
+      },
+      {
+        "number": 5,
+        "par": 3,
+        "strokeIndex": 4
+      },
+      {
+        "number": 6,
+        "par": 3,
+        "strokeIndex": 10
+      },
+      {
+        "number": 7,
+        "par": 3,
+        "strokeIndex": 16
+      },
+      {
+        "number": 8,
+        "par": 3,
+        "strokeIndex": 8
+      },
+      {
+        "number": 9,
+        "par": 3,
+        "strokeIndex": 18
+      },
+      {
+        "number": 10,
+        "par": 3,
+        "strokeIndex": 5
+      },
+      {
+        "number": 11,
+        "par": 4,
+        "strokeIndex": 1
+      },
+      {
+        "number": 12,
+        "par": 3,
+        "strokeIndex": 11
+      },
+      {
+        "number": 13,
+        "par": 3,
+        "strokeIndex": 13
+      },
+      {
+        "number": 14,
+        "par": 3,
+        "strokeIndex": 3
+      },
+      {
+        "number": 15,
+        "par": 3,
+        "strokeIndex": 9
+      },
+      {
+        "number": 16,
+        "par": 3,
+        "strokeIndex": 15
+      },
+      {
+        "number": 17,
+        "par": 3,
+        "strokeIndex": 7
+      },
+      {
+        "number": 18,
+        "par": 3,
+        "strokeIndex": 17
+      }
+    ],
+    "tees": [
+      {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 54.8,
+        "slope": 86,
+        "meters": [
+          109,
+          239,
+          145,
+          115,
+          178,
+          89,
+          92,
+          152,
+          132,
+          109,
+          239,
+          145,
+          115,
+          178,
+          89,
+          92,
+          152,
+          132
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "herren",
+        "courseRating": 54.2,
+        "slope": 81,
+        "meters": [
+          95,
+          223,
+          134,
+          103,
+          170,
+          77,
+          83,
+          146,
+          121,
+          95,
+          223,
+          134,
+          103,
+          170,
+          77,
+          83,
+          146,
+          121
+        ],
+        "colorKey": "rot"
+      },
+      {
+        "id": "gelb-damen",
+        "name": "Gelb",
+        "gender": "damen",
+        "courseRating": 57.2,
+        "slope": 84,
+        "meters": [
+          109,
+          239,
+          145,
+          115,
+          178,
+          89,
+          92,
+          152,
+          132,
+          109,
+          239,
+          145,
+          115,
+          178,
+          89,
+          92,
+          152,
+          132
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "rot-damen",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 56.4,
+        "slope": 83,
+        "meters": [
+          95,
+          223,
+          134,
+          103,
+          170,
+          77,
+          83,
+          146,
+          121,
+          95,
+          223,
+          134,
+          103,
+          170,
+          77,
+          83,
+          146,
+          121
+        ],
+        "colorKey": "rot"
+      }
+    ],
+    "source": "Golfclub Lungau: Scorekarte 9 Loch und Course-Handicap-Tabelle Kurzplatz (per E-Mail vom Club, 10.12.2026)",
+    "course": "9-Loch-Kurzplatz (18 Loch)"
+  },
+  {
+    "id": "semmering_18",
+    "name": "Golf Club Semmering",
+    "town": "Semmering",
+    "country": "AT",
+    "latitude": 47.6441146,
+    "longitude": 15.8133545,
+    "holes": [
+      {
+        "number": 1,
+        "par": 4,
+        "strokeIndex": 7
+      },
+      {
+        "number": 2,
+        "par": 4,
+        "strokeIndex": 1
+      },
+      {
+        "number": 3,
+        "par": 3,
+        "strokeIndex": 3
+      },
+      {
+        "number": 4,
+        "par": 3,
+        "strokeIndex": 5
+      },
+      {
+        "number": 5,
+        "par": 4,
+        "strokeIndex": 11,
+        "green": {
+          "latitude": 47.64277,
+          "longitude": 15.815461
+        },
+        "tee": {
+          "latitude": 47.643574,
+          "longitude": 15.812432
+        }
+      },
+      {
+        "number": 6,
+        "par": 3,
+        "strokeIndex": 9,
+        "green": {
+          "latitude": 47.642851,
+          "longitude": 15.81405
+        },
+        "tee": {
+          "latitude": 47.643223,
+          "longitude": 15.815674
+        }
+      },
+      {
+        "number": 7,
+        "par": 3,
+        "strokeIndex": 17
+      },
+      {
+        "number": 8,
+        "par": 4,
+        "strokeIndex": 15
+      },
+      {
+        "number": 9,
+        "par": 4,
+        "strokeIndex": 13
+      },
+      {
+        "number": 10,
+        "par": 4,
+        "strokeIndex": 8
+      },
+      {
+        "number": 11,
+        "par": 4,
+        "strokeIndex": 2
+      },
+      {
+        "number": 12,
+        "par": 3,
+        "strokeIndex": 4
+      },
+      {
+        "number": 13,
+        "par": 3,
+        "strokeIndex": 6
+      },
+      {
+        "number": 14,
+        "par": 4,
+        "strokeIndex": 12,
+        "green": {
+          "latitude": 47.64277,
+          "longitude": 15.815461
+        },
+        "tee": {
+          "latitude": 47.643574,
+          "longitude": 15.812432
+        }
+      },
+      {
+        "number": 15,
+        "par": 3,
+        "strokeIndex": 10,
+        "green": {
+          "latitude": 47.642851,
+          "longitude": 15.81405
+        },
+        "tee": {
+          "latitude": 47.643223,
+          "longitude": 15.815674
+        }
+      },
+      {
+        "number": 16,
+        "par": 3,
+        "strokeIndex": 18
+      },
+      {
+        "number": 17,
+        "par": 4,
+        "strokeIndex": 16
+      },
+      {
+        "number": 18,
+        "par": 4,
+        "strokeIndex": 14
+      }
+    ],
+    "tees": [
+      {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 61.9,
+        "slope": 103,
+        "meters": [
+          260,
+          347,
+          205,
+          167,
+          243,
+          138,
+          105,
+          226,
+          235,
+          260,
+          347,
+          205,
+          167,
+          243,
+          138,
+          105,
+          226,
+          235
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "blau",
+        "name": "Blau",
+        "gender": "herren",
+        "courseRating": 61.2,
+        "slope": 102,
+        "meters": [
+          258,
+          302,
+          200,
+          155,
+          234,
+          138,
+          105,
+          205,
+          228,
+          258,
+          302,
+          200,
+          155,
+          234,
+          138,
+          105,
+          205,
+          228
+        ],
+        "colorKey": "blau"
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 62.0,
+        "slope": 106,
+        "meters": [
+          248,
+          293,
+          163,
+          105,
+          215,
+          133,
+          103,
+          199,
+          228,
+          248,
+          293,
+          163,
+          105,
+          215,
+          133,
+          103,
+          199,
+          228
+        ],
+        "colorKey": "rot"
+      }
+    ],
+    "source": "Golfclub am Semmering: Scorekarte 2026 (per E-Mail vom Club, 10.12.2026); Positionen von Abschlag und Grün © OpenStreetMap-Mitwirkende"
+  },
+  {
+    "id": "jena_18",
+    "name": "Golfpark Jena",
+    "town": "Jena",
+    "country": "DE",
+    "latitude": 50.9261863,
+    "longitude": 11.5119708,
+    "holes": [
+      {
+        "number": 1,
+        "par": 5,
+        "strokeIndex": 13
+      },
+      {
+        "number": 2,
+        "par": 4,
+        "strokeIndex": 11
+      },
+      {
+        "number": 3,
+        "par": 3,
+        "strokeIndex": 17
+      },
+      {
+        "number": 4,
+        "par": 4,
+        "strokeIndex": 15
+      },
+      {
+        "number": 5,
+        "par": 5,
+        "strokeIndex": 1
+      },
+      {
+        "number": 6,
+        "par": 4,
+        "strokeIndex": 7
+      },
+      {
+        "number": 7,
+        "par": 4,
+        "strokeIndex": 5
+      },
+      {
+        "number": 8,
+        "par": 4,
+        "strokeIndex": 3
+      },
+      {
+        "number": 9,
+        "par": 3,
+        "strokeIndex": 9
+      },
+      {
+        "number": 10,
+        "par": 5,
+        "strokeIndex": 14
+      },
+      {
+        "number": 11,
+        "par": 4,
+        "strokeIndex": 12
+      },
+      {
+        "number": 12,
+        "par": 3,
+        "strokeIndex": 18
+      },
+      {
+        "number": 13,
+        "par": 4,
+        "strokeIndex": 16
+      },
+      {
+        "number": 14,
+        "par": 5,
+        "strokeIndex": 2
+      },
+      {
+        "number": 15,
+        "par": 4,
+        "strokeIndex": 8
+      },
+      {
+        "number": 16,
+        "par": 4,
+        "strokeIndex": 6
+      },
+      {
+        "number": 17,
+        "par": 4,
+        "strokeIndex": 4
+      },
+      {
+        "number": 18,
+        "par": 3,
+        "strokeIndex": 10
+      }
+    ],
+    "tees": [
+      {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 72.8,
+        "slope": 133,
+        "meters": [
+          447,
+          295,
+          144,
+          350,
+          450,
+          387,
+          385,
+          412,
+          200,
+          447,
+          295,
+          144,
+          350,
+          450,
+          387,
+          385,
+          412,
+          200
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "herren",
+        "courseRating": 68.8,
+        "slope": 123,
+        "meters": [
+          395,
+          267,
+          110,
+          296,
+          381,
+          341,
+          342,
+          363,
+          177,
+          395,
+          267,
+          110,
+          296,
+          381,
+          341,
+          342,
+          363,
+          177
+        ],
+        "colorKey": "rot",
+        "par": 68
+      },
+      {
+        "id": "rot-damen",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 74.0,
+        "slope": 134,
+        "meters": [
+          395,
+          267,
+          110,
+          296,
+          381,
+          341,
+          342,
+          363,
+          177,
+          395,
+          267,
+          110,
+          296,
+          381,
+          341,
+          342,
+          363,
+          177
+        ],
+        "colorKey": "rot"
+      }
+    ],
+    "source": "Golfpark Jena: Scorekarte und Course-Handicap-Tabellen 9 und 18 Loch (Stand 19.06.24, per E-Mail vom Club, 10.12.2026)"
   },
   {
     "id": "liebenstein:liebenstein_gelb+liebenstein_rot",
