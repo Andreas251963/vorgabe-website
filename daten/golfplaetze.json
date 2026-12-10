@@ -183932,6 +183932,305 @@
     "source": "Golfclub Lilienthal: Scorekarte und Course-Handicap-Tabellen (per E-Mail vom Club, 08.12.2026)"
   },
   {
+    "id": "lungau_18",
+    "name": "Golfclub Lungau / Katschberg",
+    "town": "St. Michael im Lungau",
+    "country": "AT",
+    "latitude": 47.0904517,
+    "longitude": 13.6782958,
+    "holes": [
+      {
+        "number": 1,
+        "par": 4,
+        "strokeIndex": 2
+      },
+      {
+        "number": 2,
+        "par": 4,
+        "strokeIndex": 14
+      },
+      {
+        "number": 3,
+        "par": 3,
+        "strokeIndex": 18
+      },
+      {
+        "number": 4,
+        "par": 4,
+        "strokeIndex": 16
+      },
+      {
+        "number": 5,
+        "par": 4,
+        "strokeIndex": 8
+      },
+      {
+        "number": 6,
+        "par": 4,
+        "strokeIndex": 6
+      },
+      {
+        "number": 7,
+        "par": 5,
+        "strokeIndex": 12
+      },
+      {
+        "number": 8,
+        "par": 4,
+        "strokeIndex": 10
+      },
+      {
+        "number": 9,
+        "par": 4,
+        "strokeIndex": 4
+      },
+      {
+        "number": 10,
+        "par": 4,
+        "strokeIndex": 13
+      },
+      {
+        "number": 11,
+        "par": 5,
+        "strokeIndex": 9
+      },
+      {
+        "number": 12,
+        "par": 4,
+        "strokeIndex": 11
+      },
+      {
+        "number": 13,
+        "par": 3,
+        "strokeIndex": 17
+      },
+      {
+        "number": 14,
+        "par": 4,
+        "strokeIndex": 3
+      },
+      {
+        "number": 15,
+        "par": 4,
+        "strokeIndex": 7
+      },
+      {
+        "number": 16,
+        "par": 4,
+        "strokeIndex": 5
+      },
+      {
+        "number": 17,
+        "par": 3,
+        "strokeIndex": 15
+      },
+      {
+        "number": 18,
+        "par": 5,
+        "strokeIndex": 1
+      }
+    ],
+    "tees": [
+      {
+        "id": "weiss",
+        "name": "Weiß",
+        "gender": "herren",
+        "courseRating": 72.6,
+        "slope": 124,
+        "meters": [
+          381,
+          348,
+          178,
+          323,
+          366,
+          369,
+          496,
+          369,
+          361,
+          349,
+          491,
+          314,
+          167,
+          368,
+          380,
+          433,
+          162,
+          493
+        ],
+        "colorKey": "weiss"
+      },
+      {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 70.8,
+        "slope": 123,
+        "meters": [
+          358,
+          328,
+          147,
+          308,
+          347,
+          332,
+          474,
+          352,
+          337,
+          337,
+          475,
+          305,
+          148,
+          348,
+          347,
+          398,
+          152,
+          479
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "blau",
+        "name": "Blau",
+        "gender": "herren",
+        "courseRating": 68.1,
+        "slope": 115,
+        "meters": [
+          333,
+          288,
+          132,
+          289,
+          322,
+          303,
+          444,
+          341,
+          310,
+          282,
+          435,
+          289,
+          129,
+          328,
+          303,
+          376,
+          143,
+          430
+        ],
+        "colorKey": "blau"
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "herren",
+        "courseRating": 66.6,
+        "slope": 111,
+        "meters": [
+          307,
+          261,
+          131,
+          276,
+          307,
+          287,
+          421,
+          336,
+          293,
+          266,
+          421,
+          275,
+          113,
+          313,
+          281,
+          350,
+          124,
+          417
+        ],
+        "colorKey": "rot"
+      },
+      {
+        "id": "gelb-damen",
+        "name": "Gelb",
+        "gender": "damen",
+        "courseRating": 76.9,
+        "slope": 131,
+        "meters": [
+          358,
+          328,
+          147,
+          308,
+          347,
+          332,
+          474,
+          352,
+          337,
+          337,
+          475,
+          305,
+          148,
+          348,
+          347,
+          398,
+          152,
+          479
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "blau-damen",
+        "name": "Blau",
+        "gender": "damen",
+        "courseRating": 73.8,
+        "slope": 125,
+        "meters": [
+          333,
+          288,
+          132,
+          289,
+          322,
+          303,
+          444,
+          341,
+          310,
+          282,
+          435,
+          289,
+          129,
+          328,
+          303,
+          376,
+          143,
+          430
+        ],
+        "colorKey": "blau"
+      },
+      {
+        "id": "rot-damen",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 71.9,
+        "slope": 122,
+        "meters": [
+          307,
+          261,
+          131,
+          276,
+          307,
+          287,
+          421,
+          336,
+          293,
+          266,
+          421,
+          275,
+          113,
+          313,
+          281,
+          350,
+          124,
+          417
+        ],
+        "colorKey": "rot"
+      }
+    ],
+    "source": "Golfclub Lungau: Scorekarte 18 Loch und Course-Handicap-Tabelle 1-18 (per E-Mail vom Club, 10.12.2026)"
+  },
+  {
     "id": "liebenstein:liebenstein_gelb+liebenstein_rot",
     "name": "",
     "town": "",
