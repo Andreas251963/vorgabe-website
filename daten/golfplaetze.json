@@ -88137,34 +88137,6 @@
     ],
     "tees": [
       {
-        "id": "gelb",
-        "name": "Gelb",
-        "gender": "herren",
-        "courseRating": 71.6,
-        "slope": 123,
-        "meters": [
-          356,
-          434,
-          307,
-          147,
-          385,
-          429,
-          191,
-          322,
-          370,
-          356,
-          434,
-          307,
-          147,
-          385,
-          429,
-          191,
-          322,
-          370
-        ],
-        "colorKey": "gelb"
-      },
-      {
         "id": "blau",
         "name": "Blau",
         "gender": "herren",
@@ -88196,8 +88168,8 @@
         "id": "rot",
         "name": "Rot",
         "gender": "herren",
-        "courseRating": 67.4,
-        "slope": 120,
+        "courseRating": 67.5,
+        "slope": 119,
         "meters": [
           312,
           385,
@@ -88225,8 +88197,8 @@
         "id": "blau-damen",
         "name": "Blau",
         "gender": "damen",
-        "courseRating": 74.2,
-        "slope": 128,
+        "courseRating": 74.3,
+        "slope": 127,
         "meters": [
           312,
           434,
@@ -88253,8 +88225,8 @@
         "id": "rot-damen",
         "name": "Rot",
         "gender": "damen",
-        "courseRating": 72.8,
-        "slope": 127,
+        "courseRating": 72.9,
+        "slope": 126,
         "meters": [
           312,
           385,
@@ -88278,7 +88250,7 @@
         "colorKey": "rot"
       }
     ],
-    "source": "golfclub-wildeshausen.de: Scorekarte und Vorgabentabelle (9 Löcher, zweimal gespielt) (abgerufen 29.11.2026); Positionen von Abschlag und Grün © OpenStreetMap-Mitwirkende"
+    "source": "golfclub-wildeshausen.de: Scorekarte und Course-Handicap-Tabellen 18 Loch (abgerufen 16.12.2026; Abschläge laut Club-Mail vom 15.12.2026); Positionen von Abschlag und Grün © OpenStreetMap-Mitwirkende"
   },
   {
     "id": "wilhelmshaven_friesl_18",
