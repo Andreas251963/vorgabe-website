@@ -88137,6 +88137,34 @@
     ],
     "tees": [
       {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 71.6,
+        "slope": 123,
+        "meters": [
+          356,
+          434,
+          307,
+          147,
+          385,
+          429,
+          191,
+          322,
+          370,
+          356,
+          434,
+          307,
+          147,
+          385,
+          429,
+          191,
+          322,
+          370
+        ],
+        "colorKey": "gelb"
+      },
+      {
         "id": "blau",
         "name": "Blau",
         "gender": "herren",
