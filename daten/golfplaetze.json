@@ -101196,8 +101196,8 @@
     ],
     "tees": [
       {
-        "id": "weiss",
-        "name": "Weiß",
+        "id": "schwarz",
+        "name": "Schwarz",
         "gender": "herren",
         "courseRating": 74.0,
         "slope": 136,
@@ -101221,7 +101221,7 @@
           184,
           420
         ],
-        "colorKey": "weiss"
+        "colorKey": "schwarz"
       },
       {
         "id": "gelb",
