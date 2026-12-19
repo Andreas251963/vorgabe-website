@@ -101336,7 +101336,168 @@
         "colorKey": "rot"
       }
     ],
-    "source": "golfresort-strandgruen.de: Scorekarte und Vorgabentabelle (abgerufen 29.11.2026); Positionen von Abschlag und Grün © OpenStreetMap-Mitwirkende"
+    "source": "golfresort-strandgruen.de: Scorekarte und Vorgabentabelle (abgerufen 29.11.2026); Positionen von Abschlag und Grün © OpenStreetMap-Mitwirkende",
+    "course": "Nordplatz"
+  },
+  {
+    "id": "golfresort_strandgru_sued_18",
+    "name": "Golfresort Strandgrün Timmendorfer Strand (Golfanlage Seeschlösschen Timmendorfer Strand GmbH & Co.KG)",
+    "town": "Timmendorfer Strand",
+    "country": "DE",
+    "latitude": 54.00218,
+    "longitude": 10.74872,
+    "holes": [
+      {
+        "number": 1,
+        "par": 3,
+        "strokeIndex": 9
+      },
+      {
+        "number": 2,
+        "par": 3,
+        "strokeIndex": 5
+      },
+      {
+        "number": 3,
+        "par": 3,
+        "strokeIndex": 1
+      },
+      {
+        "number": 4,
+        "par": 4,
+        "strokeIndex": 7
+      },
+      {
+        "number": 5,
+        "par": 3,
+        "strokeIndex": 13
+      },
+      {
+        "number": 6,
+        "par": 3,
+        "strokeIndex": 15
+      },
+      {
+        "number": 7,
+        "par": 3,
+        "strokeIndex": 17
+      },
+      {
+        "number": 8,
+        "par": 4,
+        "strokeIndex": 3
+      },
+      {
+        "number": 9,
+        "par": 4,
+        "strokeIndex": 11
+      },
+      {
+        "number": 10,
+        "par": 3,
+        "strokeIndex": 8
+      },
+      {
+        "number": 11,
+        "par": 4,
+        "strokeIndex": 2
+      },
+      {
+        "number": 12,
+        "par": 4,
+        "strokeIndex": 12
+      },
+      {
+        "number": 13,
+        "par": 4,
+        "strokeIndex": 14
+      },
+      {
+        "number": 14,
+        "par": 3,
+        "strokeIndex": 16
+      },
+      {
+        "number": 15,
+        "par": 4,
+        "strokeIndex": 4
+      },
+      {
+        "number": 16,
+        "par": 3,
+        "strokeIndex": 18
+      },
+      {
+        "number": 17,
+        "par": 3,
+        "strokeIndex": 10
+      },
+      {
+        "number": 18,
+        "par": 3,
+        "strokeIndex": 6
+      }
+    ],
+    "tees": [
+      {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 61.1,
+        "slope": 108,
+        "meters": [
+          171,
+          169,
+          177,
+          270,
+          131,
+          160,
+          115,
+          310,
+          278,
+          154,
+          342,
+          261,
+          232,
+          131,
+          310,
+          125,
+          146,
+          123
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 61.2,
+        "slope": 103,
+        "meters": [
+          148,
+          154,
+          165,
+          248,
+          121,
+          149,
+          107,
+          281,
+          239,
+          143,
+          302,
+          224,
+          207,
+          122,
+          290,
+          114,
+          136,
+          113
+        ],
+        "colorKey": "rot"
+      }
+    ],
+    "source": "golfresort-strandgruen.de: Scorekarte Nord/Süd (vom Club zugeschickt, 18.12.2026)",
+    "course": "Südplatz"
   },
   {
     "id": "gut_waldhof_18",
