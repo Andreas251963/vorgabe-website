@@ -54917,7 +54917,7 @@
       {
         "number": 1,
         "par": 4,
-        "strokeIndex": 1,
+        "strokeIndex": 3,
         "green": {
           "latitude": 50.276793,
           "longitude": 9.446657
@@ -54969,7 +54969,7 @@
       {
         "number": 5,
         "par": 4,
-        "strokeIndex": 13,
+        "strokeIndex": 11,
         "green": {
           "latitude": 50.278062,
           "longitude": 9.449299
@@ -54982,7 +54982,7 @@
       {
         "number": 6,
         "par": 4,
-        "strokeIndex": 3,
+        "strokeIndex": 1,
         "green": {
           "latitude": 50.274727,
           "longitude": 9.450067
@@ -54995,7 +54995,7 @@
       {
         "number": 7,
         "par": 4,
-        "strokeIndex": 7,
+        "strokeIndex": 13,
         "green": {
           "latitude": 50.276416,
           "longitude": 9.447879
@@ -55021,7 +55021,7 @@
       {
         "number": 9,
         "par": 5,
-        "strokeIndex": 11,
+        "strokeIndex": 7,
         "green": {
           "latitude": 50.274802,
           "longitude": 9.443066
@@ -55034,7 +55034,7 @@
       {
         "number": 10,
         "par": 4,
-        "strokeIndex": 8,
+        "strokeIndex": 6,
         "green": {
           "latitude": 50.271419,
           "longitude": 9.437955
@@ -55060,7 +55060,7 @@
       {
         "number": 12,
         "par": 4,
-        "strokeIndex": 6,
+        "strokeIndex": 8,
         "green": {
           "latitude": 50.270765,
           "longitude": 9.437092
@@ -55073,7 +55073,7 @@
       {
         "number": 13,
         "par": 3,
-        "strokeIndex": 18,
+        "strokeIndex": 16,
         "green": {
           "latitude": 50.271334,
           "longitude": 9.436374
@@ -55099,7 +55099,7 @@
       {
         "number": 15,
         "par": 3,
-        "strokeIndex": 16,
+        "strokeIndex": 18,
         "green": {
           "latitude": 50.269457,
           "longitude": 9.435494
@@ -55151,23 +55151,23 @@
     ],
     "tees": [
       {
-        "id": "gelb",
-        "name": "Gelb",
+        "id": "60",
+        "name": "60",
         "gender": "herren",
         "courseRating": 72.2,
         "slope": 131,
         "meters": [
           402,
-          291,
+          275,
           137,
           448,
           295,
-          378,
+          379,
           335,
           149,
           446,
           347,
-          383,
+          363,
           347,
           159,
           459,
@@ -55176,39 +55176,39 @@
           376,
           516
         ],
-        "colorKey": "gelb"
+        "colorKey": "60"
       },
       {
-        "id": "blau",
-        "name": "Blau",
+        "id": "57",
+        "name": "57",
         "gender": "herren",
         "courseRating": 70.8,
         "slope": 128,
         "meters": [
           387,
-          279,
+          275,
           130,
           441,
           283,
           328,
           321,
           140,
-          438,
+          411,
           327,
           363,
           347,
           136,
           451,
           161,
-          376,
+          328,
           360,
           503
         ],
-        "colorKey": "blau"
+        "colorKey": "57"
       },
       {
-        "id": "rot",
-        "name": "Rot",
+        "id": "53",
+        "name": "53",
         "gender": "herren",
         "courseRating": 68.4,
         "slope": 123,
@@ -55232,11 +55232,11 @@
           351,
           451
         ],
-        "colorKey": "rot"
+        "colorKey": "53"
       },
       {
-        "id": "orange",
-        "name": "Orange",
+        "id": "51",
+        "name": "51",
         "gender": "herren",
         "courseRating": 67.3,
         "slope": 118,
@@ -55260,39 +55260,95 @@
           335,
           436
         ],
-        "colorKey": "orange"
+        "colorKey": "51"
       },
       {
-        "id": "blau-damen",
-        "name": "Blau",
+        "id": "42",
+        "name": "42",
+        "gender": "herren",
+        "courseRating": 63.1,
+        "slope": 104,
+        "meters": [
+          295,
+          184,
+          113,
+          341,
+          213,
+          219,
+          215,
+          131,
+          342,
+          240,
+          269,
+          254,
+          121,
+          340,
+          137,
+          245,
+          233,
+          342
+        ],
+        "colorKey": "42"
+      },
+      {
+        "id": "38",
+        "name": "38",
+        "gender": "herren",
+        "courseRating": 61.8,
+        "slope": 100,
+        "meters": [
+          233,
+          184,
+          86,
+          341,
+          180,
+          189,
+          179,
+          89,
+          342,
+          220,
+          227,
+          222,
+          73,
+          340,
+          102,
+          225,
+          201,
+          342
+        ],
+        "colorKey": "38"
+      },
+      {
+        "id": "57-damen",
+        "name": "57",
         "gender": "damen",
         "courseRating": 77.3,
         "slope": 138,
         "meters": [
           387,
-          279,
+          275,
           130,
           441,
           283,
           328,
           321,
           140,
-          438,
+          411,
           327,
           363,
           347,
           136,
           451,
           161,
-          376,
+          328,
           360,
           503
         ],
-        "colorKey": "blau"
+        "colorKey": "57"
       },
       {
-        "id": "rot-damen",
-        "name": "Rot",
+        "id": "53-damen",
+        "name": "53",
         "gender": "damen",
         "courseRating": 74.3,
         "slope": 131,
@@ -55316,11 +55372,11 @@
           351,
           451
         ],
-        "colorKey": "rot"
+        "colorKey": "53"
       },
       {
-        "id": "orange-damen",
-        "name": "Orange",
+        "id": "51-damen",
+        "name": "51",
         "gender": "damen",
         "courseRating": 72.9,
         "slope": 130,
@@ -55344,10 +55400,66 @@
           335,
           436
         ],
-        "colorKey": "orange"
+        "colorKey": "51"
+      },
+      {
+        "id": "42-damen",
+        "name": "42",
+        "gender": "damen",
+        "courseRating": 67.2,
+        "slope": 116,
+        "meters": [
+          295,
+          184,
+          113,
+          341,
+          213,
+          219,
+          215,
+          131,
+          342,
+          240,
+          269,
+          254,
+          121,
+          340,
+          137,
+          245,
+          233,
+          342
+        ],
+        "colorKey": "42"
+      },
+      {
+        "id": "38-damen",
+        "name": "38",
+        "gender": "damen",
+        "courseRating": 64.8,
+        "slope": 101,
+        "meters": [
+          233,
+          184,
+          86,
+          341,
+          180,
+          189,
+          179,
+          89,
+          342,
+          220,
+          227,
+          222,
+          73,
+          340,
+          102,
+          225,
+          201,
+          342
+        ],
+        "colorKey": "38"
       }
     ],
-    "source": "golf-spessart.de: Scorekarte und Vorgabentabelle (abgerufen 29.11.2026)"
+    "source": "golf-spessart.de: Scorekarte und Vorgabentabelle; neue Scorekarte ab Saison 2027 (Abschläge 60/57/53/51/42/38) vom Club per E-Mail (21.12.2026)"
   },
   {
     "id": "stromberg_schindeldo_18",
@@ -186862,6 +186974,277 @@
       }
     ],
     "source": "Golfpark Jena: Scorekarte und Course-Handicap-Tabellen 9 und 18 Loch (Stand 19.06.24, per E-Mail vom Club, 10.12.2026)"
+  },
+  {
+    "id": "berchtesgaden_18",
+    "name": "Golf-Club Berchtesgaden e.V.",
+    "town": "Berchtesgaden",
+    "country": "DE",
+    "latitude": 47.63636,
+    "longitude": 13.03575,
+    "holes": [
+      {
+        "number": 1,
+        "par": 4,
+        "strokeIndex": 7
+      },
+      {
+        "number": 2,
+        "par": 5,
+        "strokeIndex": 3
+      },
+      {
+        "number": 3,
+        "par": 4,
+        "strokeIndex": 9
+      },
+      {
+        "number": 4,
+        "par": 4,
+        "strokeIndex": 1
+      },
+      {
+        "number": 5,
+        "par": 3,
+        "strokeIndex": 15
+      },
+      {
+        "number": 6,
+        "par": 4,
+        "strokeIndex": 11
+      },
+      {
+        "number": 7,
+        "par": 4,
+        "strokeIndex": 5
+      },
+      {
+        "number": 8,
+        "par": 3,
+        "strokeIndex": 17
+      },
+      {
+        "number": 9,
+        "par": 4,
+        "strokeIndex": 13
+      },
+      {
+        "number": 10,
+        "par": 4,
+        "strokeIndex": 8
+      },
+      {
+        "number": 11,
+        "par": 5,
+        "strokeIndex": 4
+      },
+      {
+        "number": 12,
+        "par": 4,
+        "strokeIndex": 10
+      },
+      {
+        "number": 13,
+        "par": 4,
+        "strokeIndex": 2
+      },
+      {
+        "number": 14,
+        "par": 3,
+        "strokeIndex": 16
+      },
+      {
+        "number": 15,
+        "par": 4,
+        "strokeIndex": 12
+      },
+      {
+        "number": 16,
+        "par": 4,
+        "strokeIndex": 6
+      },
+      {
+        "number": 17,
+        "par": 3,
+        "strokeIndex": 18
+      },
+      {
+        "number": 18,
+        "par": 4,
+        "strokeIndex": 14
+      }
+    ],
+    "tees": [
+      {
+        "id": "gelb",
+        "name": "Gelb",
+        "gender": "herren",
+        "courseRating": 68.2,
+        "slope": 128,
+        "meters": [
+          300,
+          427,
+          310,
+          392,
+          140,
+          327,
+          329,
+          155,
+          265,
+          300,
+          427,
+          310,
+          392,
+          140,
+          327,
+          329,
+          155,
+          241
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "blau",
+        "name": "Blau",
+        "gender": "herren",
+        "courseRating": 66.8,
+        "slope": 128,
+        "meters": [
+          300,
+          427,
+          310,
+          349,
+          140,
+          267,
+          329,
+          155,
+          241,
+          300,
+          427,
+          310,
+          349,
+          140,
+          267,
+          329,
+          155,
+          241
+        ],
+        "colorKey": "blau"
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "herren",
+        "courseRating": 65.1,
+        "slope": 121,
+        "meters": [
+          295,
+          375,
+          273,
+          349,
+          132,
+          267,
+          306,
+          151,
+          228,
+          295,
+          375,
+          273,
+          349,
+          132,
+          267,
+          306,
+          151,
+          228
+        ],
+        "colorKey": "rot"
+      },
+      {
+        "id": "gelb-damen",
+        "name": "Gelb",
+        "gender": "damen",
+        "courseRating": 74.1,
+        "slope": 132,
+        "meters": [
+          300,
+          427,
+          310,
+          392,
+          140,
+          327,
+          329,
+          155,
+          265,
+          300,
+          427,
+          310,
+          392,
+          140,
+          327,
+          329,
+          155,
+          241
+        ],
+        "colorKey": "gelb"
+      },
+      {
+        "id": "blau-damen",
+        "name": "Blau",
+        "gender": "damen",
+        "courseRating": 72.5,
+        "slope": 131,
+        "meters": [
+          300,
+          427,
+          310,
+          349,
+          140,
+          267,
+          329,
+          155,
+          241,
+          300,
+          427,
+          310,
+          349,
+          140,
+          267,
+          329,
+          155,
+          241
+        ],
+        "colorKey": "blau"
+      },
+      {
+        "id": "rot-damen",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 70.4,
+        "slope": 128,
+        "meters": [
+          295,
+          375,
+          273,
+          349,
+          132,
+          267,
+          306,
+          151,
+          228,
+          295,
+          375,
+          273,
+          349,
+          132,
+          267,
+          306,
+          151,
+          228
+        ],
+        "colorKey": "rot"
+      }
+    ],
+    "source": "Scorekarte und Spielvorgabentabellen 2026 vom Club per E-Mail (20.12.2026); 9 Löcher, zweimal gespielt"
   },
   {
     "id": "liebenstein:liebenstein_gelb+liebenstein_rot",
