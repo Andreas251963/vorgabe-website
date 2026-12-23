@@ -88986,9 +88986,37 @@
           161
         ],
         "colorKey": "gelb"
+      },
+      {
+        "id": "rot",
+        "name": "Rot",
+        "gender": "damen",
+        "courseRating": 70.7,
+        "slope": 125,
+        "meters": [
+          223,
+          266,
+          134,
+          251,
+          129,
+          405,
+          383,
+          332,
+          184,
+          223,
+          350,
+          103,
+          253,
+          146,
+          389,
+          383,
+          332,
+          142
+        ],
+        "colorKey": "rot"
       }
     ],
-    "source": "golfclubmunster.de: Scorekarte und Vorgabentabelle (abgerufen 29.11.2026)"
+    "source": "golfclubmunster.de: Scorekarte und Vorgabentabelle (abgerufen 29.11.2026); Damen Rot: DGV-Rating-Festsetzung vom 20.07.2022, vom Club per E-Mail (23.12.2026)"
   },
   {
     "id": "oldenburger_land_18",
